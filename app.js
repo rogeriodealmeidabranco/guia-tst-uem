@@ -232,13 +232,13 @@ function questaoCorrigida(q, i, r, aberta) {
 function vConteudo() {
   const nq = id => doTema(id).length, nc = id => C.cartoes.filter(c => c.n === id).length, normas = Object.keys(C.indice).length;
   const item = t => `<details class="cap-t" data-t="${t.id}"><summary aria-label="Capítulos da ${t.id}"><a href="#/${C.indice[t.id] ? 'norma' : 'tema'}/${t.id}"><b>${t.id}</b> <span class="leve">${esc(t.t)}</span></a></summary>
-      <div class="atalhos">${atalho(`#/tema/${t.id}`, 'Resumo')}${C.indice[t.id] ? atalho(`#/norma/${t.id}`, 'Norma completa') : ''}${nq(t.id) ? `<button class="mini" data-a="treinarTema" data-t="${t.id}">${plural(nq(t.id), 'questão', 'questões')}</button>` : ''}${nc(t.id) ? atalho(`#/cartoes/${t.id}`, plural(nc(t.id), 'cartão', 'cartões')) : ''}</div>
+      <div class="atalhos">${atalho(`#/tema/${t.id}`, 'Resumo')}${C.indice[t.id] ? atalho(`#/norma/${t.id}`, nomeInteira(t.id)) : ''}${nq(t.id) ? `<button class="mini" data-a="treinarTema" data-t="${t.id}">${plural(nq(t.id), 'questão', 'questões')}</button>` : ''}${nc(t.id) ? atalho(`#/cartoes/${t.id}`, plural(nc(t.id), 'cartão', 'cartões')) : ''}</div>
       <ul class="caps">${capitulos(t.id).map(c => `<li class="n${c.nivel}"><a href="${c.h}">${esc(c.t)}</a></li>`).join('')}</ul></details>`;
   return `<h1>Índice do conteúdo</h1>
   <section class="folha"><p>Abra qualquer assunto quando quiser, sem depender do cronograma. Toque no nome para abrir a norma, ou na seta para ver os capítulos.</p>
     <p><label for="buscaIndice" class="pq leve">Buscar norma ou capítulo</label><input type="search" id="buscaIndice" class="busca" placeholder="Ex.: ergonomia, 35.5, escada" autocomplete="off"></p>
     <div class="linha"><button class="bt simples" data-a="abrirIndice">Mostrar todos os capítulos</button></div><div id="indice">${C.temas.map(item).join('')}</div><p id="indiceVazio" hidden>Nenhum capítulo com essas palavras. Para procurar no texto, abra a norma completa e use a busca dela.</p></section>
-  ${normas ? `<section class="folha"><h2>Estudar sem internet</h2><p>${S.offline ? 'As normas já foram guardadas neste aparelho. Toque de novo para atualizar.' : `Guarde as ${normas} normas completas neste aparelho. São cerca de 3 MB.`}</p><div class="linha"><button class="bt" data-a="guardar">${S.offline ? 'Atualizar as normas guardadas' : 'Guardar as normas'}</button></div></section>` : ''}`;
+  ${normas ? `<section class="folha"><h2>Estudar sem internet</h2><p>${S.offline === versao ? 'As normas estão guardadas neste aparelho.' : S.offline ? 'Há normas novas ou atualizadas. Toque para guardar de novo.' : `Guarde os ${normas} textos completos neste aparelho. São cerca de ${C.mb} MB.`}</p><div class="linha"><button class="bt" data-a="guardar">${S.offline ? 'Atualizar as normas guardadas' : 'Guardar as normas'}</button></div></section>` : ''}`;
 }
 const atalho = (h, t) => `<a class="mini" href="${h}">${esc(t)}</a>`;
 // Capítulos da norma completa; onde ela ainda não existe, os tópicos do resumo.
@@ -274,8 +274,8 @@ function topoTema(t, aba) {
   return `<div class="pilha"><p class="pq"><a href="#/conteudo">Índice do conteúdo</a></p><h1>${t.id}: ${esc(t.t)}</h1>
     <div class="linha">${bolhas(qs)}<span class="leve pq num">${n.feitas ? `${n.certas} certas de ${n.feitas} respondidas` : plural(n.total, 'questão disponível', 'questões disponíveis')}</span></div>
     <div class="linha"><button class="bt cheio" data-a="treinarTema" data-t="${id}" ${qs.length ? '' : 'disabled'}>Treinar ${plural(qs.length, 'questão', 'questões')}</button>${ct ? `<a class="bt" href="#/cartoes/${id}">Estudar ${plural(ct, 'cartão', 'cartões')}</a>` : ''}</div>${t.u ? `
-    <p class="pq"><a href="${esc(t.u)}" target="_blank" rel="noopener">${C.indice[id] ? 'Conferir no PDF oficial, no' : `Ler ${id === 'ECA' ? 'a lei completa' : 'a norma completa'} no`} site ${fonte(t.u)}</a></p>` : ''}</div>
-    ${C.indice[id] ? `<nav class="abas" aria-label="${id}"><a href="#/tema/${id}" ${aba === 'resumo' ? 'aria-current="page"' : ''}>Resumo</a><a href="#/norma/${id}" ${aba === 'norma' ? 'aria-current="page"' : ''}>Norma completa</a></nav>` : ''}`;
+    <p class="pq"><a href="${esc(t.u)}" target="_blank" rel="noopener">${C.indice[id] ? `Conferir no texto oficial, no` : `Ler ${id === 'ECA' ? 'a lei completa' : 'a norma completa'} no`} site ${fonte(t.u)}</a></p>` : ''}</div>
+    ${C.indice[id] ? `<nav class="abas" aria-label="${id}"><a href="#/tema/${id}" ${aba === 'resumo' ? 'aria-current="page"' : ''}>Resumo</a><a href="#/norma/${id}" ${aba === 'norma' ? 'aria-current="page"' : ''}>${nomeInteira(id)}</a></nav>` : ''}`;
 }
 function vTema(id) {
   const t = C.temas.find(x => x.id === id); if (!t) return '<h1>Tema não encontrado</h1>';
@@ -291,10 +291,14 @@ async function pegarNorma(id) {
   return NORMAS[id] = await r.json();
 }
 const marcas = s => esc(s).replace(/\[\[(.):(.*?)\]\]/g, (_, k, t) => k === 's' ? `<s>${t}</s>` : k === 'm' ? `<small class="nota-n">${t}</small>` : k === '^' ? `<sup>${t}</sup>` : `<sub>${t}</sub>`);
-const linkItem = (id, ref, pag) => { const m = /\d+(?:\.\d+)+/.exec(ref); return C.indice[id] && (m || pag) ? ` <a href="#/norma/${id}/i${m ? m[0] : ''}@${pag || ''}">Ler na norma</a>` : ''; };
+// Referência citada (item 5.4.2, Art. 18-A, Quadro 1) no formato usado no link.
+const chaveRef = ref => { let m = /^Art(?:igos?|s?\.)\s*(\d+)[º°]?(-[A-Z])?/.exec(ref); if (m) return 'Art' + m[1] + (m[2] || ''); m = /\d+(?:\.\d+)+/.exec(ref) || /^\d+$/.exec(ref); if (m) return m[0]; m = /^(Quadro|Tabela) (\d+)/.exec(ref); return m ? m[1] + m[2] : ''; };
+const chaveBloco = b => b.n ? b.n.replace(/\.$/, '').replace(/^Art\. /, 'Art') : /^(Quadro|Tabela) \d+/.test(b.x || '') ? chaveRef(b.x) : '';
+const nomeInteira = id => id === 'ECA' ? 'Lei completa' : 'Norma completa';
+const linkItem = (id, ref, pag) => { const c = chaveRef(ref); return C.indice[id] && (c || pag) ? ` <a href="#/norma/${id}/i${c}@${pag || ''}">Ler na ${id === 'ECA' ? 'lei' : 'norma'}</a>` : ''; };
 function blocoHtml(b, i, id, ant) {
   const pag = ant && b.p !== ant.p ? `<p class="pag">página ${b.p}</p>` : '', a = `id="b${i}"`;
-  if (b.k === 'tb') { const l = (c, g) => `<${g}${c[1] > 1 ? ` colspan="${c[1]}"` : ''}${c[2] > 1 ? ` rowspan="${c[2]}"` : ''}>${marcas(c[0])}</${g}>`; return `${pag}<div class="rola" ${a} tabindex="0"><table>${b.l.map((r, k) => `<tr>${r.map(c => l(c, k || b.cont ? 'td' : 'th')).join('')}</tr>`).join('')}</table></div>`; }
+  if (b.k === 'tb') { let cob = 0; const fixa = b.l.some(r => r.reduce((x, c) => x + c[1], 0) > 5), l = (c, g, p) => `<${g}${p ? ' class="fixa"' : ''}${c[1] > 1 ? ` colspan="${c[1]}"` : ''}${c[2] > 1 ? ` rowspan="${c[2]}"` : ''}>${marcas(c[0])}</${g}>`; return `${pag}<div class="rola" ${a} tabindex="0"><table${fixa ? ' class="larga-t"' : ''}>${b.l.map((r, k) => `<tr>${r.map((c, q) => { const p = fixa && !q && !cob && c[1] < 3; if (!q) cob = cob ? cob - 1 : c[2] - 1; return l(c, k || b.cont ? 'td' : 'th', p); }).join('')}</tr>`).join('')}</table></div>`; }
   if (b.k === 'f') return `${pag}<div class="rola fig" ${a} tabindex="0"><img src="dados/normas/fig/${b.s}" loading="lazy" width="${b.w}" height="${b.h}" ${b.w > 520 ? 'class="larga"' : ''} alt="Figura ou quadro da página ${b.p} da ${id}"></div>`;
   if (b.k[0] === 'h') return `${pag}<h${+b.k[1] + 1} ${a}>${marcas(b.x)}</h${+b.k[1] + 1}>`;
   const cl = [b.k === 'a' && 'alinea', b.nv && 'nova-r'].filter(Boolean).join(' '), x = b.n && b.x.startsWith(b.n) ? `<b>${b.n}</b>${marcas(b.x.slice(b.n.length))}` : marcas(b.x);
@@ -309,7 +313,9 @@ function parteDaNorma(id, j, n) {
     ini.push(k); ac += s[k++][2];
   }
   const a = ini[j - 1], z = Math.max(a, (ini[j] ?? T) - 1), curto = t => (/^(\d+(\.\d+)*)/.exec(t) || /^(anexo\s+(n[º°o.]*\s*)?\S+?)(?=[\s:,]|$)/i.exec(t) || [0, t.split(/[:(]/)[0].trim()])[1];
-  let ax = ''; const nome = i => { const t = curto(s[i][1]); if (s[i][3] === 1) return t; for (ax = '', i--; i >= 0; i--) if (s[i][3] === 1) { ax = curto(s[i][1]); break; } return ax ? `${ax}, item ${t}` : t; };
+  let ax = ''; const nome = i => { const t = curto(s[i][1]); if (s[i][3] === 1) return t; for (ax = '', i--; i >= 0; i--) if (s[i][3] === 1) { ax = curto(s[i][1]); break; } return ax && !/^\d/.test(ax) ? `${ax}, ${/^\d/.test(t) ? 'item ' : ''}${t}` : t; };
+  const arts = s.slice(a, z + 1).map(c => /\(arts?\. (\S+?)(?: [ae] (\S+?))?\)$/.exec(c[1])).filter(Boolean);
+  if (arts.length) { const u = arts[arts.length - 1], i = arts[0][1], f = u[2] || u[1], tab = s.slice(a, z + 1).filter(c => /^TABELA/.test(c[1])); return { b0: s[a][0], b1: z + 1 < T ? s[z + 1][0] : Infinity, rot: (i === f ? `art. ${i}` : `arts. ${i} a ${f}`) + (tab.length ? ' e tabelas' : '') }; }
   return { b0: s[a][0], b1: z + 1 < T ? s[z + 1][0] : Infinity, rot: a === z ? nome(a) : `${nome(a)} a ${nome(z)}` };
 }
 let naNorma = null; // norma e trecho que estão na tela, para só rolar quando o destino é o mesmo
@@ -326,19 +332,19 @@ function vNorma(id, alvo = '') {
   if (P) {
     const tar = S.plano && cronograma().flatMap(d => d.tarefas).find(x => x.tema === id && x.volta === 1 && x.j === +m[1] && partesDe(x) === +m[2]), j = +m[1], n = +m[2];
     return `${topoTema(t, 'norma')}<section class="folha hoje-n"><h2>${n > 1 ? `Parte ${j} de ${n}: ` : 'Conteúdo do dia: '}${esc(P.rot)}</h2><div class="atalhos">${atalho(`#/tema/${id}`, 'Resumo')}${j > 1 ? atalho(`#/norma/${id}/p${j - 1}-${n}`, 'Parte anterior') : ''}${j < n ? atalho(`#/norma/${id}/p${j + 1}-${n}`, 'Próxima parte') : ''}${atalho(`#/norma/${id}`, 'Norma inteira')}</div></section>
-      <article class="folha texto norma">${corpo}</article>
+      <article class="folha texto norma">${corpo}${N.fonte ? `<p class="pag">Fonte: ${esc(N.fonte)}</p>` : ''}</article>
       <section class="folha"><h2>Fim do conteúdo do dia</h2>${tar ? tarefaHtml(tar, false) : ''}<div class="linha"><button class="bt cheio" data-a="treinarTema" data-t="${id}" ${doTema(id).length ? '' : 'disabled'}>Treinar questões da ${id}</button><a class="bt" href="#/cartoes/${id}">Estudar cartões</a><a class="bt" href="#/plano">Voltar ao cronograma</a></div></section>`;
   }
-  return `${topoTema(t, 'norma')}<section class="folha"><p><label for="buscaNorma" class="pq leve">Buscar palavra ou item na ${id}</label><input type="search" id="buscaNorma" class="busca" placeholder="Ex.: ${esc(C.indice[id].find(c => /^\d+\.\d/.test(c[1]))?.[1].split(' ')[0] || 'prazo')} ou uma palavra" autocomplete="off"></p><div id="achados" aria-live="polite"></div>
+  return `${topoTema(t, 'norma')}<section class="folha"><p><label for="buscaNorma" class="pq leve">Buscar palavra ou item na ${id}</label><input type="search" id="buscaNorma" class="busca" placeholder="Ex.: ${esc(C.indice[id].find(c => /^\d+\.\d/.test(c[1]))?.[1].split(' ')[0] || (id === 'ECA' || id === 'CSCIP' ? 'art. 18' : 'prazo'))} ou uma palavra" autocomplete="off"></p><div id="achados" aria-live="polite"></div>
     <details class="sumario"><summary><b>Capítulos</b></summary><ul class="caps">${capitulos(id).map(c => `<li class="n${c.nivel}"><a href="${c.h}">${esc(c.t)}</a></li>`).join('')}</ul></details>
-    <p class="pq leve">O texto riscado é a redação antiga, que não vale mais.${N.b.some(b => b.nv) ? ' Os trechos com barra azul são redação nova: confira a data em que passam a valer.' : ''} Figuras e quadros grandes são recortes do PDF oficial.</p></section>
+    <p class="pq leve">${N.b.some(b => /\[\[s:/.test(b.x || '')) ? 'O texto riscado é a redação antiga, que não vale mais.' : ''}${N.b.some(b => b.nv) ? ' Os trechos com barra azul são redação nova: confira a data em que passam a valer.' : ''}${N.b.some(b => b.k === 'f') ? ' Figuras e quadros grandes são recortes do PDF oficial.' : ''}${N.fonte ? ` Fonte: ${esc(N.fonte)}` : ''}</p></section>
   <article class="folha texto norma" data-n="${id}">${corpo}</article><a class="bt subir" href="#/norma/${id}/topo">Capítulos</a>`;
 }
 function rolarPara(id, alvo) {
-  let el = null; const N = NORMAS[id], m = /^i([\d.]*)@(\d*)$/.exec(alvo || '');
+  let el = null; const N = NORMAS[id], m = /^i([\w.-]*)@(\d*)$/.exec(alvo || '');
   if (m) {
-    const pg = +m[2], n = b => (b.n || '').replace(/\.$/, ''), velho = b => /^\S*\s*\[\[s:/.test(b.x);
-    const c = N.b.map((b, i) => ({ b, i, d: pg ? Math.abs(b.p - pg) : 0 })).filter(x => m[1] ? n(x.b) === m[1] : x.b.p === pg).sort((a, z) => a.d - z.d || (a.b.x ? velho(a.b) : 0) - (z.b.x ? velho(z.b) : 0));
+    const pg = +m[2], n = chaveBloco, velho = b => /^\S*\s*\[\[s:/.test(b.x);
+    const c = N.b.map((b, i) => ({ b, i, d: pg ? Math.abs(b.p - pg) : 0 })).filter(x => m[1] ? n(x.b) === m[1] && x.d < 2 : x.b.p === pg).sort((a, z) => a.d - z.d || (a.b.x ? velho(a.b) : 0) - (z.b.x ? velho(z.b) : 0));
     const i = c.length ? c[0].i : N.b.findIndex(b => b.p >= pg); el = document.getElementById('b' + i);
   } else if (/^b\d+$/.test(alvo || '')) el = document.getElementById(alvo);
   if (alvo === 'topo') { const s = $('.sumario'); if (s) { s.open = true; s.scrollIntoView(); s.querySelector('summary').focus({ preventScroll: true }); } return true; }
@@ -348,8 +354,8 @@ function rolarPara(id, alvo) {
 function buscarNaNorma(id, v) {
   const p = semAcento(v.trim()).split(/\s+/).filter(Boolean), out = $('#achados'); if (v.trim().length < 2) { out.innerHTML = ''; return; }
   const limpo = b => (b.x || (b.l || []).flat().map(c => c[0]).join(' ')).replace(/\[\[.:|\]\]/g, '');
-  const num = /^\d+(\.\d+)*\.?$/.test(v.trim()) && v.trim().replace(/\.$/, '');
-  const r = NORMAS[id].b.map((b, i) => ({ b, i, t: limpo(b) })).filter(x => num && num.includes('.') ? (x.b.n || '').replace(/\.$/, '') === num || (x.b.n || '').startsWith(num + '.') : p.every(w => semAcento(x.t).includes(w)));
+  const art = /^art(?:igo|\.)?\s*(\d+)[º°]?(-[a-z])?$/i.exec(v.trim()), num = art ? `Art. ${art[1]}${(art[2] || '').toUpperCase()}` : /^\d+(\.\d+)*\.?$/.test(v.trim()) && v.trim().replace(/\.$/, '');
+  const r = NORMAS[id].b.map((b, i) => ({ b, i, t: limpo(b) })).filter(x => num && num.includes('.') ? art ? x.b.n === num || (x.b.n || '').startsWith(num + '-') : (x.b.n || '').replace(/\.$/, '') === num || (x.b.n || '').startsWith(num + '.') : p.every(w => semAcento(x.t).includes(w)));
   out.innerHTML = `<p class="pq leve">${r.length ? plural(r.length, 'trecho', 'trechos') : 'Nenhum trecho encontrado'}${r.length > 40 ? ', mostrando os 40 primeiros' : ''}</p><ul class="caps">${r.slice(0, 40).map(x => { const k = Math.max(0, (p.length ? semAcento(x.t).indexOf(p[0]) : 0) - 50), ini = num ? 0 : k; return `<li><a href="#/norma/${id}/b${x.i}">${ini ? '…' : ''}${esc(x.t.slice(ini, ini + 150))}${x.t.length > ini + 150 ? '…' : ''}</a> <span class="pq leve">p. ${x.b.p}</span></li>`; }).join('')}</ul>`;
 }
 async function guardarNormas(bt) {
@@ -456,9 +462,9 @@ const partesDe = t => t.n === 1 ? 1 : t.n - 1; // o último dia de um tema fica 
 function atalhosDe(t) {
   if (t.sim) return atalho('#/questoes', 'Abrir simulado'); if (t.rev) return atalho('#/questoes', 'Refazer erradas') + atalho('#/cartoes', 'Cartões'); if (!t.tema) return atalho('#/cartoes', 'Cartões');
   const id = t.tema, tem = C.indice[id], q = doTema(id).length ? `<button class="mini" data-a="treinarTema" data-t="${id}">Questões</button>` : '', res = atalho(`#/tema/${id}`, 'Resumo');
-  if (t.volta === 2) return q + res + (tem ? atalho(`#/norma/${id}`, 'Norma completa') : '');
+  if (t.volta === 2) return q + res + (tem ? atalho(`#/norma/${id}`, nomeInteira(id)) : '');
   if (t.n > 1 && t.j === t.n) return q + atalho(`#/cartoes/${id}`, 'Cartões') + res;
-  return (t.j === 1 || !tem ? res : '') + (tem ? atalho(`#/norma/${id}/p${t.j}-${partesDe(t)}`, `Norma: ${parteDaNorma(id, t.j, partesDe(t)).rot}`) : '') + (t.n === 1 ? q : '');
+  return (t.j === 1 || !tem ? res : '') + (tem ? atalho(`#/norma/${id}/p${t.j}-${partesDe(t)}`, `${id === 'ECA' ? 'Lei' : 'Norma'}: ${parteDaNorma(id, t.j, partesDe(t)).rot}`) : '') + (t.n === 1 ? q : '');
 }
 const tarefaHtml = (t, links = true) => `<div class="tarefa"><label class="marcar"><input type="checkbox" data-a="feito" data-k="${esc(t.k)}" ${S.feitos[t.k] ? 'checked' : ''}><span>${t.tema ? `<a href="#/tema/${t.tema}">${t.tema}</a>${t.volta === 2 ? ' (2ª volta)' : ''}: ` : ''}${t.sim ? `<a href="#/questoes">${esc(t.tx)}</a>` : esc(textoTarefa(t))}</span></label>${links ? `<div class="atalhos">${atalhosDe(t)}</div>` : ''}</div>`;
 function lerPlano(form) {

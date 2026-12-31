@@ -3248,6 +3248,1632 @@
 }
 ],
 "indice": {
+"CSCIP": [
+[
+0,
+"CAPÍTULO I: Disposições Preliminares (arts. 1º a 3º)",
+993,
+1
+],
+[
+9,
+"CAPÍTULO II: Da Aplicação (arts. 4º e 5º)",
+1340,
+1
+],
+[
+24,
+"CAPÍTULO III: Do serviço de Prevenção contra Incêndios e Desastres (arts. 6º e 7º)",
+1072,
+1
+],
+[
+37,
+"CAPÍTULO IV: Dos Procedimentos Administrativos (arts. 8º a 15)",
+3995,
+1
+],
+[
+56,
+"CAPÍTULO V: Das Responsabilidades (arts. 16 a 18)",
+1021,
+1
+],
+[
+62,
+"CAPÍTULO VI: Da Altura e Área das Edificações (arts. 19 a 21)",
+2258,
+1
+],
+[
+81,
+"CAPÍTULO VII: Da Ocupação e da Carga de Incêndio das Edificações (arts. 22 a 24)",
+2983,
+1
+],
+[
+99,
+"CAPÍTULO VIII: Da Classificação das Edificações e Áreas de Risco (art. 25)",
+348,
+1
+],
+[
+104,
+"CAPÍTULO IX: Das Medidas de Segurança contra Incêndio (art. 26)",
+1416,
+1
+],
+[
+132,
+"CAPÍTULO X: Do Cumprimento das Medidas de Segurança Contra Incêndio (arts. 27 a 34)",
+2058,
+1
+],
+[
+142,
+"CAPÍTULO XI: Das Disposições Finais (art. 35)",
+307,
+1
+],
+[
+147,
+"TABELA 1 - CLASSIFICAÇÃO DAS EDIFICAÇÕES E ÁREAS DE RISCO QUANTO À OCUPAÇÃO",
+1275,
+1
+],
+[
+152,
+"TABELA 2 – CLASSIFICAÇÃO DAS EDIFICAÇÕES QUANTO À ALTURA",
+356,
+1
+],
+[
+154,
+"TABELA 3 – CLASSIFICAÇÃO DAS EDIFICAÇÕES E ÁREAS DE RISCO QUANTO A CARGA DE INCÊNDIO",
+384,
+1
+],
+[
+156,
+"TABELA 4 – EXIGÊNCIAS PARA EDIFICAÇÕES ANTIGAS E EXISTENTES",
+359,
+1
+],
+[
+158,
+"TABELA 5: EXIGÊNCIAS PARA EDIFICAÇÕES",
+2295,
+1
+],
+[
+178,
+"TABELA 6A: EXIGÊNCIAS PARA EDIFICAÇÕES DO GRUPO “A”",
+1327,
+1
+],
+[
+192,
+"TABELA 6B: EXIGÊNCIAS PARA EDIFICAÇÕES DO GRUPO “B”",
+480,
+1
+],
+[
+196,
+"TABELA 6C: EXIGÊNCIAS PARA EDIFICAÇÕES DO GRUPO “C”",
+2262,
+1
+],
+[
+210,
+"TABELA 6D: EXIGÊNCIAS PARA EDIFICAÇÕES DO GRUPO “D”",
+709,
+1
+],
+[
+218,
+"TABELA 6E: EXIGÊNCIAS PARA EDIFICAÇÕES DO GRUPO “E”",
+480,
+1
+],
+[
+222,
+"TABELA 6F.1: EXIGÊNCIAS PARA EDIFICAÇÕES DO GRUPO “F” - DIVISÃO “F-1” E “F-2”",
+753,
+1
+],
+[
+230,
+"TABELA 6F.2: EXIGÊNCIAS PARA EDIFICAÇÕES DO GRUPO “F” - DIVISÃO “F-3”, “F-4” E “F-9”",
+884,
+1
+],
+[
+239,
+"TABELA 6F.3: EXIGÊNCIAS PARA EDIFICAÇÕES DO GRUPO “F”- DIVISÃO“F-5”,“F-6”,“F-8” E “F-11”",
+1705,
+1
+],
+[
+251,
+"TABELA 6F.4: EXIGÊNCIAS PARA EDIFICAÇÕES DO GRUPO “F” - DIVISÃO “F-7” E “F-10”",
+947,
+1
+],
+[
+258,
+"TABELA 6G.1: EXIGÊNCIAS PARA EDIFICAÇÕES DO GRUPO “G” - DIVISÃO “G-1” E “G-2”",
+506,
+1
+],
+[
+262,
+"TABELA 6G.2: EXIGÊNCIAS PARA EDIFICAÇÕES DO GRUPO “G” - DIVISÃO “G-3” E “G-4”",
+506,
+1
+],
+[
+266,
+"TABELA 6G.3: EXIGÊNCIAS PARA EDIFICAÇÕES DO GRUPO “G” - DIVISÃO “G-5” E “G-6”",
+524,
+1
+],
+[
+270,
+"TABELA 6H.1: EXIGÊNCIAS PARA EDIFICAÇÕES DO GRUPO “H” - DIVISÃO “H-1” E “H-2”",
+735,
+1
+],
+[
+278,
+"TABELA 6H.2: EXIGÊNCIAS PARA EDIFICAÇÕES DO GRUPO “H” - DIVISÃO “H-3” E “H-4”",
+735,
+1
+],
+[
+286,
+"TABELA 6H.3: EXIGÊNCIAS PARA EDIFICAÇÕES DO GRUPO “H” - DIVISÃO “H-5” E “H-6”",
+735,
+1
+],
+[
+294,
+"TABELA 6I.1: EXIGÊNCIAS PARA EDIFICAÇÕES DO GRUPO “I” - DIVISÃO “I-1” E “I-2”",
+506,
+1
+],
+[
+298,
+"TABELA 6I.2: EXIGÊNCIAS PARA EDIFICAÇÕES DO GRUPO “I” - DIVISÃO “I-3”",
+498,
+1
+],
+[
+302,
+"TABELA 6J.1: EXIGÊNCIAS PARA EDIFICAÇÕES DO GRUPO “J” - DIVISÃO “J-1” E “J-2”",
+506,
+1
+],
+[
+306,
+"TABELA 6J.2: EXIGÊNCIAS PARA EDIFICAÇÕES DO GRUPO “J” - DIVISÃO “J-3” E “J-4”",
+1333,
+1
+],
+[
+315,
+"TABELA 6M.1: EXIGÊNCIAS PARA EDIFICAÇÕES E ÁREAS DE RISCO “M” - DIVISÃO “M-1”",
+377,
+1
+],
+[
+317,
+"TABELA 6M.2: EXIGÊNCIAS PARA EDIFICAÇÕES E ÁREAS DE RISCO “M” - DIVISÃO “M-2”",
+377,
+1
+],
+[
+319,
+"TABELA 6M.3: EXIGÊNCIAS PARA EDIFICAÇÕES DO GRUPO “M” - DIVISÃO “M-3”",
+498,
+1
+],
+[
+323,
+"TABELA 6M.4: EXIGÊNCIAS PARA EDIFICAÇÕES DO GRUPO “M” - DIVISÃO “M-4” E “M-7”",
+377,
+1
+],
+[
+325,
+"TABELA 6M.5: EXIGÊNCIAS PARA EDIFICAÇÕES E ÁREAS DE RISCO “M” - DIVISÃO “M-5”",
+622,
+1
+],
+[
+330,
+"TABELA 7: EXIGÊNCIAS ADICIONAIS PARA OCUPAÇÕES EM SUBSOLOS DIFERENTES DE ESTACIONAMENTO",
+1516,
+1
+]
+],
+"ECA": [
+[
+0,
+"LIVRO I: PARTE GERAL",
+20,
+1
+],
+[
+1,
+"TÍTULO I: DAS DISPOSIÇÕES PRELIMINARES (arts. 1º a 6º)",
+3700,
+1
+],
+[
+21,
+"TÍTULO II: DOS DIREITOS FUNDAMENTAIS",
+36,
+1
+],
+[
+22,
+"CAPÍTULO I: DO DIREITO À VIDA E À SAÚDE (arts. 7º a 14-A)",
+15402,
+2
+],
+[
+91,
+"CAPÍTULO II: DO DIREITO À LIBERDADE, AO RESPEITO E À DIGNIDADE (arts. 15 a 18-B)",
+3578,
+2
+],
+[
+120,
+"CAPÍTULO III: DO DIREITO À CONVIVÊNCIA FAMILIAR E COMUNITÁRIA",
+61,
+2
+],
+[
+121,
+"Seção I: Disposições Gerais (arts. 19 a 24)",
+10408,
+2
+],
+[
+155,
+"Seção II: Da Família Natural (arts. 25 a 27)",
+1116,
+2
+],
+[
+161,
+"Seção III: Da Família Substituta Subseção I Disposições Gerais (arts. 28 a 52-D)",
+40131,
+2
+],
+[
+310,
+"CAPÍTULO IV: DO DIREITO À EDUCAÇÃO, À CULTURA, AO ESPORTE E AO LAZER (arts. 53 a 59-A)",
+4924,
+2
+],
+[
+341,
+"CAPÍTULO V: DO DIREITO À PROFISSIONALIZAÇÃO E À PROTEÇÃO NO TRABALHO (arts. 60 a 69)",
+2352,
+2
+],
+[
+363,
+"TÍTULO III: DA PREVENÇÃO",
+24,
+1
+],
+[
+364,
+"CAPÍTULO I: DISPOSIÇÕES GERAIS (arts. 70 a 73)",
+7424,
+2
+],
+[
+386,
+"CAPÍTULO II: DA PREVENÇÃO ESPECIAL",
+34,
+2
+],
+[
+387,
+"Seção I: Da Informação, Cultura, Lazer, Esportes, Diversões e Espetáculos (arts. 74 a 80)",
+2560,
+2
+],
+[
+400,
+"Seção II: Dos Produtos e Serviços (arts. 81 e 82)",
+690,
+2
+],
+[
+409,
+"Seção III: Da Autorização para Viajar (arts. 83 a 85)",
+1521,
+2
+],
+[
+421,
+"LIVRO II: PARTE ESPECIAL",
+24,
+1
+],
+[
+422,
+"TÍTULO I: DA POLÍTICA DE ATENDIMENTO",
+36,
+1
+],
+[
+423,
+"CAPÍTULO I: DISPOSIÇÕES GERAIS (arts. 86 a 89-A)",
+7543,
+2
+],
+[
+458,
+"CAPÍTULO II: DAS ENTIDADES DE ATENDIMENTO",
+41,
+2
+],
+[
+459,
+"Seção I: Disposições Gerais (arts. 90 a 94-A)",
+12432,
+2
+],
+[
+527,
+"Seção II: Da Fiscalização das Entidades (arts. 95 a 97)",
+1786,
+2
+],
+[
+543,
+"TÍTULO II: DAS MEDIDAS DE PROTEÇÃO",
+34,
+1
+],
+[
+544,
+"CAPÍTULO I: DISPOSIÇÕES GERAIS (art. 98)",
+315,
+2
+],
+[
+549,
+"CAPÍTULO II: DAS MEDIDAS ESPECÍFICAS DE PROTEÇÃO (arts. 99 a 102)",
+14585,
+2
+],
+[
+601,
+"TÍTULO III: DA PRÁTICA DE ATO INFRACIONAL",
+41,
+1
+],
+[
+602,
+"CAPÍTULO I: DISPOSIÇÕES GERAIS (arts. 103 a 105)",
+429,
+2
+],
+[
+607,
+"CAPÍTULO II: DOS DIREITOS INDIVIDUAIS (arts. 106 a 109)",
+1135,
+2
+],
+[
+615,
+"CAPÍTULO III: DAS GARANTIAS PROCESSUAIS (arts. 110 e 111)",
+726,
+2
+],
+[
+624,
+"CAPÍTULO IV: DAS MEDIDAS SÓCIO-EDUCATIVAS",
+41,
+2
+],
+[
+625,
+"Seção I: Disposições Gerais (arts. 112 a 114)",
+1191,
+2
+],
+[
+641,
+"Seção II: Da Advertência (art. 115)",
+119,
+2
+],
+[
+643,
+"Seção III: Da Obrigação de Reparar o Dano (art. 116)",
+382,
+2
+],
+[
+646,
+"Seção IV: Da Prestação de Serviços à Comunidade (art. 117)",
+622,
+2
+],
+[
+649,
+"Seção V: Da Liberdade Assistida (arts. 118 e 119)",
+1100,
+2
+],
+[
+658,
+"Seção VI: Do Regime de Semiliberdade (art. 120)",
+503,
+2
+],
+[
+662,
+"Seção VII: Da Internação (arts. 121 a 125)",
+3780,
+2
+],
+[
+699,
+"CAPÍTULO V: DA REMISSÃO (arts. 126 a 128)",
+1005,
+2
+],
+[
+704,
+"TÍTULO IV: DAS MEDIDAS PERTINENTES AOS PAIS OU RESPONSÁVEL (arts. 129 e 130)",
+1672,
+1
+],
+[
+719,
+"TÍTULO V: DO CONSELHO TUTELAR",
+29,
+1
+],
+[
+720,
+"CAPÍTULO I: DISPOSIÇÕES GERAIS (arts. 131 a 135)",
+2078,
+2
+],
+[
+735,
+"CAPÍTULO II: DAS ATRIBUIÇÕES DO CONSELHO (arts. 136 e 137)",
+5691,
+2
+],
+[
+761,
+"CAPÍTULO III: DA COMPETÊNCIA (art. 138)",
+113,
+2
+],
+[
+763,
+"CAPÍTULO IV: DA ESCOLHA DOS CONSELHEIROS (art. 139)",
+1088,
+2
+],
+[
+768,
+"CAPÍTULO V: DOS IMPEDIMENTOS (art. 140)",
+493,
+2
+],
+[
+771,
+"TÍTULO VI: DO ACESSO À JUSTIÇA",
+30,
+1
+],
+[
+772,
+"CAPÍTULO I: DISPOSIÇÕES GERAIS (arts. 141 a 144)",
+1593,
+2
+],
+[
+781,
+"CAPÍTULO II: DA JUSTIÇA DA INFÂNCIA E DA JUVENTUDE",
+50,
+2
+],
+[
+782,
+"Seção I: Disposições Gerais (art. 145)",
+313,
+2
+],
+[
+784,
+"Seção II: Do Juiz (arts. 146 a 149)",
+3935,
+2
+],
+[
+827,
+"Seção III: Dos Serviços Auxiliares (arts. 150 e 151)",
+1135,
+2
+],
+[
+831,
+"CAPÍTULO III: DOS PROCEDIMENTOS",
+31,
+2
+],
+[
+832,
+"Seção I: Disposições Gerais (arts. 152 a 154)",
+1402,
+2
+],
+[
+839,
+"Seção II: Da Perda e da Suspensão do Poder Familiar (Expressão \"pátrio poder\" substituída… (arts. 155 a 163)",
+8072,
+2
+],
+[
+872,
+"Seção III: Da Destituição da Tutela (art. 164)",
+204,
+2
+],
+[
+874,
+"Seção IV: Da Colocação em Família Substituta (arts. 165 a 170)",
+5605,
+2
+],
+[
+899,
+"Seção V: Da apuração de Ato Infracional Atribuído a Adolescente (arts. 171 a 190)",
+9214,
+2
+],
+[
+954,
+"Seção V-A: Da Infiltração de Agentes de Polícia para a Investigação de Crimes contra a… (arts. 190-A a 190-F)",
+6725,
+2
+],
+[
+978,
+"Seção VI: Da Apuração de Irregularidades em Entidade de Atendimento (arts. 191 a 193)",
+1556,
+2
+],
+[
+987,
+"Seção VII: Da Apuração de Infração Administrativa às Normas de Proteção à Criança e ao… (arts. 194 a 197)",
+1939,
+2
+],
+[
+999,
+"Seção VIII: Da Habilitação de Pretendentes à Adoção (arts. 197-A a 197-F)",
+6351,
+2
+],
+[
+1026,
+"CAPÍTULO IV: DOS RECURSOS (arts. 198 a 199-E)",
+3786,
+2
+],
+[
+1043,
+"CAPÍTULO V: DO MINISTÉRIO PÚBLICO (arts. 200 a 205)",
+5015,
+2
+],
+[
+1074,
+"CAPÍTULO VI: DO ADVOGADO (arts. 206 e 207)",
+1092,
+2
+],
+[
+1081,
+"CAPÍTULO VII: DA PROTEÇÃO JUDICIAL DOS INTERESSES INDIVIDUAIS, DIFUSOS E COLETIVOS (arts. 208 a 224)",
+9480,
+2
+],
+[
+1132,
+"TÍTULO VII: DOS CRIMES E DAS INFRAÇÕES ADMINISTRATIVAS",
+54,
+1
+],
+[
+1133,
+"CAPÍTULO I: DOS CRIMES",
+22,
+2
+],
+[
+1134,
+"Seção I: Disposições Gerais (arts. 225 a 227-C)",
+3828,
+2
+],
+[
+1148,
+"Seção II: Dos Crimes em Espécie (arts. 228 a 244-C)",
+17797,
+2
+],
+[
+1246,
+"CAPÍTULO II: DAS INFRAÇÕES ADMINISTRATIVAS (arts. 245 a 267)",
+25085,
+2
+]
+],
+"NHO-08": [
+[
+0,
+"1 INTRODUÇÃO",
+1012,
+1
+],
+[
+3,
+"2 OBJETIVO",
+234,
+1
+],
+[
+5,
+"3 CAMPO DE APLICAÇÃO",
+252,
+1
+],
+[
+8,
+"4 REFERÊNCIAS NORMATIVAS",
+733,
+1
+],
+[
+18,
+"5 DEFINIÇÕES E CONCEITOS",
+113,
+1
+],
+[
+20,
+"5.1 Bomba de amostragem",
+307,
+2
+],
+[
+22,
+"5.2 Dispositivo de coleta",
+148,
+2
+],
+[
+24,
+"5.3 Exposição ocupacional",
+136,
+2
+],
+[
+26,
+"5.4 Filtro de membrana",
+157,
+2
+],
+[
+28,
+"5.5 Grupo de exposição similar (GES)",
+268,
+2
+],
+[
+30,
+"5.6 Jornada de trabalho",
+203,
+2
+],
+[
+32,
+"5.7 Local de trabalho",
+86,
+2
+],
+[
+34,
+"5.8 Material particulado",
+156,
+2
+],
+[
+36,
+"5.9 Particulado inalável",
+397,
+2
+],
+[
+38,
+"5.10 Particulado torácico",
+421,
+2
+],
+[
+40,
+"5.11 Particulado respirável",
+286,
+2
+],
+[
+42,
+"5.12 Particulado total",
+390,
+2
+],
+[
+44,
+"5.13 Partículas não especificadas de outra maneira (PNOS)",
+608,
+2
+],
+[
+46,
+"5.14 Porta-filtro",
+118,
+2
+],
+[
+48,
+"5.15 Registro de campo",
+279,
+2
+],
+[
+50,
+"5.16 Risco ocupacional",
+266,
+2
+],
+[
+52,
+"5.17 Separador de partículas",
+146,
+2
+],
+[
+54,
+"5.18 Sistema de coleta",
+98,
+2
+],
+[
+56,
+"5.19 Suporte do filtro",
+223,
+2
+],
+[
+58,
+"5.20 Vazão de ar",
+118,
+2
+],
+[
+60,
+"5.21 Zona respiratória",
+112,
+2
+],
+[
+62,
+"6 SÍMBOLOS E ABREVIATURAS",
+630,
+1
+],
+[
+65,
+"7 PROCEDIMENTOS",
+766,
+1
+],
+[
+68,
+"7.1 Reconhecimento de riscos",
+2719,
+2
+],
+[
+92,
+"7.2 Estabelecimento do objetivo da avaliação quantitativa",
+599,
+2
+],
+[
+100,
+"7.3 Planejamento da coleta",
+7027,
+2
+],
+[
+150,
+"7.4 Coleta das amostras",
+1517,
+2
+],
+[
+161,
+"7.5 CÁLCULOS",
+2208,
+2
+],
+[
+186,
+"8 RESULTADOS",
+851,
+1
+],
+[
+190,
+"9 RELATÓRIO",
+3264,
+1
+],
+[
+201,
+"Anexo A – Posicionamento do sistema de coleta",
+1097,
+1
+],
+[
+209,
+"Anexo B – Procedimento para obtenção de um subgrupo de um grupo de exposição similar (GES)",
+973,
+1
+],
+[
+216,
+"Anexo C – Diagrama representativo do número e tipo de amostras, segundo o período de coleta",
+456,
+1
+],
+[
+220,
+"Anexo D – Parâmetros para coleta e análise de material particulado suspenso no ar",
+981,
+1
+],
+[
+224,
+"Anexo E – Exemplos de dispositivos de coleta",
+1275,
+1
+],
+[
+230,
+"Anexo F – Eficiência de coleta, em massa, para as diferentes frações de material particulado",
+1229,
+1
+],
+[
+241,
+"Anexo G – Modelo de formulário para registro de dados",
+353,
+1
+],
+[
+243,
+"Anexo H – Modelos de caixas para transporte de porta-filtros contendo amostras de…",
+898,
+1
+]
+],
+"NHO-09": [
+[
+0,
+"1 Objetivo",
+303,
+1
+],
+[
+2,
+"2 Aplicação",
+205,
+1
+],
+[
+4,
+"3 Referências normativas",
+502,
+1
+],
+[
+8,
+"4 Definições, símbolos, abreviaturas e correlações",
+50,
+1
+],
+[
+9,
+"4.1 Definições, símbolos e abreviaturas",
+10618,
+2
+],
+[
+79,
+"4.2 Principais correlações entre as terminologias e os símbolos em português e em inglês…",
+521,
+2
+],
+[
+84,
+"5 Critério de avaliação da exposição ocupacional à vibração",
+1079,
+1
+],
+[
+89,
+"5.1 Parâmetros a serem utilizados na avaliação",
+3817,
+2
+],
+[
+108,
+"6 Procedimentos de avaliação",
+28,
+1
+],
+[
+109,
+"6.1 Abordagem dos locais e das condições de trabalho",
+1256,
+2
+],
+[
+115,
+"6.2 Análise preliminar da exposição",
+2985,
+2
+],
+[
+133,
+"6.3 Avaliação quantitativa da exposição",
+26994,
+2
+],
+[
+255,
+"6.4 Determinação da exposição diária",
+3681,
+2
+],
+[
+285,
+"6.5 Interpretação dos resultados",
+1624,
+2
+],
+[
+293,
+"6.6 Conjunto mínimo de medidas preventivas e corretivas",
+3896,
+2
+],
+[
+315,
+"6.7 Exemplo de aplicação da norma",
+44577,
+2
+],
+[
+486,
+"7 Relatório",
+1018,
+1
+],
+[
+497,
+"8 Referências",
+718,
+1
+],
+[
+502,
+"9 Bibliografia",
+2895,
+1
+]
+],
+"NHO-10": [
+[
+0,
+"1 Objetivo",
+272,
+1
+],
+[
+2,
+"2 Aplicação",
+117,
+1
+],
+[
+4,
+"3 Referências normativas",
+692,
+1
+],
+[
+9,
+"4 Definições, símbolos, abreviaturas e correlações",
+50,
+1
+],
+[
+10,
+"4.1 Definições, símbolos e abreviaturas",
+8302,
+2
+],
+[
+59,
+"4.2 Principais correlações entre as terminologias e símbolos em português e em inglês…",
+667,
+2
+],
+[
+65,
+"5 Critério de avaliação da exposição ocupacional à vibração",
+2876,
+1
+],
+[
+81,
+"6 Procedimentos de avaliação",
+28,
+1
+],
+[
+82,
+"6.1 Abordagem dos locais e das condições de trabalho",
+1014,
+2
+],
+[
+87,
+"6.2 Análise preliminar da exposição",
+2558,
+2
+],
+[
+104,
+"6.3 Avaliação quantitativa da exposição",
+35905,
+2
+],
+[
+241,
+"6.4 Determinação da exposição diária",
+2205,
+2
+],
+[
+260,
+"6.5 Interpretação dos resultados",
+1367,
+2
+],
+[
+268,
+"6.6 Conjunto mínimo de medidas preventivas e corretivas",
+3470,
+2
+],
+[
+291,
+"6.7 Exemplos de aplicação da norma",
+18960,
+2
+],
+[
+366,
+"7 Relatório",
+1110,
+1
+],
+[
+377,
+"8 Referências",
+922,
+1
+],
+[
+383,
+"9 Bibliografia",
+2750,
+1
+]
+],
+"NHO-11": [
+[
+0,
+"1. Objetivos",
+264,
+1
+],
+[
+3,
+"2. Aplicação",
+251,
+1
+],
+[
+5,
+"3. Referências técnicas",
+618,
+1
+],
+[
+12,
+"4. Definições",
+2258,
+1
+],
+[
+42,
+"5. Critério de avaliação",
+2168,
+1
+],
+[
+51,
+"5.1 Escala de iluminância mínima",
+947,
+2
+],
+[
+60,
+"6. procedimentos de avaliação",
+29,
+1
+],
+[
+61,
+"6.1 Avaliação preliminar",
+525,
+2
+],
+[
+64,
+"6.2 Abordagem dos locais e das condições de trabalho",
+1008,
+2
+],
+[
+69,
+"6.3 Equipamentos de medição",
+1080,
+2
+],
+[
+74,
+"6.4 Procedimento de medição",
+998,
+2
+],
+[
+78,
+"7. Manutenção do sistema de iluminação",
+371,
+1
+],
+[
+80,
+"8. Relatório",
+1152,
+1
+],
+[
+91,
+"9. Níveis de iluminamento mínimo E (lux)",
+8395,
+1
+],
+[
+119,
+"10. Bibliografia",
+961,
+1
+],
+[
+125,
+"Anexo 1 – Procedimentos para determinação da iluminância média",
+6482,
+1
+],
+[
+181,
+"Anexo 2 – Aspectos a serem verificados na análise preliminar",
+4425,
+1
+],
+[
+201,
+"Anexo 3 – Verificação do sistema de iluminação",
+1253,
+1
+],
+[
+207,
+"Anexo 4 – Exemplo de medição de iluminância",
+4510,
+1
+]
+],
+"NPT-016": [
+[
+0,
+"1 OBJETIVO",
+511,
+1
+],
+[
+4,
+"2 APLICAÇÃO",
+565,
+1
+],
+[
+7,
+"3 REFERÊNCIAS NORMATIVAS E BIBLIOGRÁFICAS",
+1292,
+1
+],
+[
+18,
+"4 DEFINIÇÕES E CONCEITOS",
+166,
+1
+],
+[
+20,
+"5 PLANO DE EMERGÊNCIA CONTRA INCÊNDIO",
+37,
+1
+],
+[
+21,
+"5.1 Elaboração do Plano de emergência contra incêndio",
+4646,
+2
+],
+[
+50,
+"5.2 Divulgação e Treinamento do Plano de Emergência contra Incêndio",
+1179,
+2
+],
+[
+56,
+"5.3 Exercícios simulados",
+799,
+2
+],
+[
+69,
+"5.4 Manutenção do Plano de Emergência contra Incêndio",
+1153,
+2
+],
+[
+83,
+"5.5 Revisão do Plano de emergência contra incêndio",
+1055,
+2
+],
+[
+90,
+"5.6 Auditoria do plano",
+363,
+2
+],
+[
+92,
+"6 PLANILHA DE INFORMAÇÕES OPERACIONAIS",
+856,
+1
+],
+[
+98,
+"7 PLANTA DE RISCO",
+1367,
+1
+],
+[
+115,
+"8 PROCEDIMENTOS PARA VISTORIA DO CORPO DE BOMBEIROS",
+900,
+1
+],
+[
+119,
+"Anexo A: Fluxograma de procedimento de emergência contra incêndio",
+431,
+1
+],
+[
+122,
+"Anexo B: Modelo de plano de emergência contra incêndio",
+54,
+1
+],
+[
+123,
+"B.1 Descrição da edificação ou área de risco",
+1772,
+2
+],
+[
+136,
+"B.2 Procedimentos básicos de emergência contra incêndio",
+2697,
+2
+],
+[
+155,
+"Anexo C: Exemplo de plano de emergência contra incêndio",
+55,
+1
+],
+[
+156,
+"C.1 Descrição da edificação ou área de risco",
+2192,
+2
+],
+[
+182,
+"C.2 Procedimentos básicos de emergência contra incêndio",
+4258,
+2
+],
+[
+201,
+"Anexo D: Modelo de Planilha de informações operacionais",
+1774,
+1
+],
+[
+246,
+"Anexo E – Modelo de planta de risco de incêndio",
+347,
+1
+]
+],
+"NPT-017": [
+[
+0,
+"1 OBJETIVOS",
+381,
+1
+],
+[
+3,
+"2 APLICAÇÃO",
+401,
+1
+],
+[
+5,
+"3 REFERÊNCIAS NORMATIVAS E BIBLIOGRÁFICAS",
+401,
+1
+],
+[
+13,
+"4 DEFINIÇÕES",
+515,
+1
+],
+[
+17,
+"5 EXIGÊNCIA",
+1000,
+1
+],
+[
+23,
+"6 DIMENSIONAMENTO",
+3434,
+1
+],
+[
+43,
+"7 CAPACITAÇÃO",
+1013,
+1
+],
+[
+49,
+"7.3 Programa do curso de brigada orgânico",
+1875,
+2
+],
+[
+59,
+"8 RESPONSABILIDADES",
+19,
+1
+],
+[
+60,
+"8.1 Proprietário/Responsável pelo uso:",
+1091,
+2
+],
+[
+67,
+"8.2 Brigadistas:",
+857,
+2
+],
+[
+72,
+"9 FISCALIZAÇÃO",
+1164,
+1
+],
+[
+80,
+"10 IMPLANTAÇÃO",
+85,
+1
+],
+[
+82,
+"10.2 Organização da brigada",
+1121,
+2
+],
+[
+90,
+"10.3 Ações da brigada de incêndio",
+616,
+2
+],
+[
+105,
+"10.4 Procedimentos básicos de emergência",
+1947,
+2
+],
+[
+127,
+"10.5 Controle do programa de brigada de incêndio",
+1519,
+2
+],
+[
+150,
+"10.6 Procedimentos complementares",
+2130,
+2
+],
+[
+166,
+"ANEXO A: MODELO DE DECLARAÇÃO DE BRIGADA DE INCÊNDIO",
+1189,
+1
+],
+[
+179,
+"ANEXO B",
+7,
+1
+],
+[
+180,
+"TABELA B1: SUGESTÃO DE CONTEÚDO PROGRAMÁTICO PARA CURSO DE BRIGADISTAS ORGÂNICOS",
+980,
+2
+],
+[
+184,
+"TABELA B2: SUGESTÃO DE CONTEÚDO PROGRAMÁTICO COMPLEMENTAR PARA BRIGADISTAS ORGÂNICOS",
+384,
+2
+],
+[
+186,
+"TABELA B3: CARGA HORÁRIA SUGERIDA PARA FORMAÇÃO DE BRIGADISTAS ORGÂNICOS",
+372,
+2
+],
+[
+188,
+"ANEXO C: ETAPAS PARA IMPLANTAÇÃO DA BRIGADA DE INCÊNDIO",
+355,
+1
+],
+[
+190,
+"ANEXO D: EXEMPLOS DE ORGANOGRAMAS DE BRIGADAS DE INCÊNDIO",
+806,
+1
+],
+[
+195,
+"ANEXO E: FLUXOGRAMA DE PROCEDIMENTO DE EMERGÊNCIA DA BRIGADA DE INCÊNDIO (RECOMENDAÇÃO)",
+387,
+1
+]
+],
+"NPT-021": [
+[
+0,
+"1 OBJETIVO",
+323,
+1
+],
+[
+2,
+"2 APLICAÇÃO",
+194,
+1
+],
+[
+4,
+"3 REFERÊNCIAS NORMATIVAS E BIBLIOGRÁFICAS",
+479,
+1
+],
+[
+11,
+"4 DEFINIÇÕES",
+154,
+1
+],
+[
+13,
+"5 PROCEDIMENTOS",
+15,
+1
+],
+[
+14,
+"5.1 Capacidade extintora",
+2031,
+2
+],
+[
+34,
+"5.2 Instalação e Sinalização",
+5633,
+2
+],
+[
+73,
+"5.3 Certificação, validade e garantia",
+468,
+2
+]
+],
 "NR-01": [
 [
 0,
@@ -5886,5 +7512,6 @@
 1
 ]
 ]
-}
+},
+"mb": 6
 }

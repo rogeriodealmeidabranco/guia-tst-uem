@@ -173,6 +173,8 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .norma [id]{scroll-margin-top:1rem}
 .norma .alvo{background:var(--alerta-fundo);box-shadow:0 0 0 .5rem var(--alerta-fundo);border-radius:2px}
 .norma table{font-size:.9rem}.norma td,.norma th{border:1px solid var(--linha)}
+.norma .fixa{position:sticky;left:0;background:var(--folha);min-width:7.5rem;z-index:1}
+.norma .larga-t td:not(.fixa),.norma .larga-t th:not(.fixa){min-width:4.2rem}
 .fig img{display:block;max-width:100%;height:auto;background:#fff;border-radius:4px}.fig .larga{max-width:none;width:max(100%,600px)}
 @media (min-width:760px){.fig .larga{width:auto;max-width:100%}}
 .subir{position:sticky;bottom:calc(5rem + env(safe-area-inset-bottom));justify-self:end;background:var(--folha)}
