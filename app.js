@@ -250,12 +250,14 @@ function texto(md) {
   }
   return out.join('');
 }
+const fonte = u => u.includes('fundacentro') ? 'da Fundacentro' : u.includes('bombeiros.pr') ? 'dos Bombeiros do Paraná' : u.includes('camara.leg') ? 'da Câmara dos Deputados' : 'do Ministério do Trabalho';
 function vTema(id) {
   const t = C.temas.find(x => x.id === id); if (!t) return '<h1>Tema não encontrado</h1>';
   const qs = doTema(id), n = numeros(qs), ct = C.cartoes.filter(c => c.n === id).length;
   return `<div class="pilha"><p class="pq"><a href="#/conteudo">Conteúdo</a></p><h1>${t.id}: ${esc(t.t)}</h1>
     <div class="linha">${bolhas(qs)}<span class="leve pq num">${n.feitas ? `${n.certas} certas de ${n.feitas} respondidas` : plural(n.total, 'questão disponível', 'questões disponíveis')}</span></div>
-    <div class="linha"><button class="bt cheio" data-a="treinarTema" data-t="${id}" ${qs.length ? '' : 'disabled'}>Treinar ${plural(qs.length, 'questão', 'questões')}</button>${ct ? `<a class="bt" href="#/cartoes/${id}">Estudar ${plural(ct, 'cartão', 'cartões')}</a>` : ''}</div></div>
+    <div class="linha"><button class="bt cheio" data-a="treinarTema" data-t="${id}" ${qs.length ? '' : 'disabled'}>Treinar ${plural(qs.length, 'questão', 'questões')}</button>${ct ? `<a class="bt" href="#/cartoes/${id}">Estudar ${plural(ct, 'cartão', 'cartões')}</a>` : ''}</div>${t.u ? `
+    <p class="pq"><a href="${esc(t.u)}" target="_blank" rel="noopener">Ler ${t.id === 'ECA' ? 'a lei completa' : 'a norma completa'} no site ${fonte(t.u)}</a></p>` : ''}</div>
   <article class="folha texto">${C.resumos[id] ? texto(C.resumos[id]) : '<h2>Resumo ainda não publicado</h2><p>Enquanto isso, estude os cartões e treine as questões. Os dois indicam o item e a página da norma.</p>'}</article>`;
 }
 
