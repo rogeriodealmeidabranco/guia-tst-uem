@@ -358,12 +358,14 @@ function buscarNaNorma(id, v) {
   const r = NORMAS[id].b.map((b, i) => ({ b, i, t: limpo(b) })).filter(x => num && num.includes('.') ? art ? x.b.n === num || (x.b.n || '').startsWith(num + '-') : (x.b.n || '').replace(/\.$/, '') === num || (x.b.n || '').startsWith(num + '.') : p.every(w => semAcento(x.t).includes(w)));
   out.innerHTML = `<p class="pq leve">${r.length ? plural(r.length, 'trecho', 'trechos') : 'Nenhum trecho encontrado'}${r.length > 40 ? ', mostrando os 40 primeiros' : ''}</p><ul class="caps">${r.slice(0, 40).map(x => { const k = Math.max(0, (p.length ? semAcento(x.t).indexOf(p[0]) : 0) - 50), ini = num ? 0 : k; return `<li><a href="#/norma/${id}/b${x.i}">${ini ? '…' : ''}${esc(x.t.slice(ini, ini + 150))}${x.t.length > ini + 150 ? '…' : ''}</a> <span class="pq leve">p. ${x.b.p}</span></li>`; }).join('')}</ul>`;
 }
+// Rede de celular falha às vezes: tenta de novo antes de desistir.
+async function insistir(f, vezes = 5) { for (let i = 1; ; i++) try { return await f(); } catch (e) { if (i === vezes) throw e; await new Promise(r => setTimeout(r, 400 * i)); } }
 async function guardarNormas(bt) {
   if (!navigator.serviceWorker?.controller) return avisar('Feche o guia, abra de novo e tente outra vez. Este navegador ainda não ativou o uso sem internet.');
   bt.disabled = true; let feito = 0;
   try {
-    const ids = Object.keys(C.indice), N = await Promise.all(ids.map(pegarNorma)), figs = N.flatMap(n => n.b.filter(b => b.k === 'f').map(b => `dados/normas/fig/${b.s}`));
-    const fila = figs.slice(), um = async () => { for (let u; (u = fila.shift());) { const r = await fetch(u); if (!r.ok) throw Error(u); await r.blob(); bt.textContent = `Guardando: ${Math.round(100 * ++feito / figs.length)}%`; } };
+    const ids = Object.keys(C.indice), N = await Promise.all(ids.map(id => insistir(() => pegarNorma(id)))), figs = N.flatMap(n => n.b.filter(b => b.k === 'f').map(b => `dados/normas/fig/${b.s}`));
+    const fila = figs.slice(), um = async () => { for (let u; (u = fila.shift());) { await insistir(async () => { const r = await fetch(u); if (!r.ok) throw Error(u); await r.blob(); }); bt.textContent = `Guardando: ${Math.round(100 * ++feito / figs.length)}%`; } };
     await Promise.all([1, 2, 3, 4, 5, 6].map(um));
     S.offline = versao; salvar(); avisar('Normas guardadas neste aparelho.');
   } catch { avisar('Não foi possível guardar tudo. Verifique a internet e tente de novo.'); }
