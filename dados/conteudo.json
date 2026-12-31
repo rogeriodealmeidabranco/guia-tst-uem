@@ -3246,5 +3246,2645 @@
 "r": "38.3.3",
 "pag": 3
 }
+],
+"indice": {
+"NR-01": [
+[
+0,
+"1.1 Objetivo",
+470,
+1
+],
+[
+3,
+"1.2 Campo de aplicação",
+763,
+1
+],
+[
+8,
+"1.3 Competências e estrutura",
+1437,
+1
+],
+[
+20,
+"1.4 Direitos e deveres",
+5148,
+1
+],
+[
+61,
+"1.5 Gerenciamento de riscos ocupacionais",
+15969,
+1
+],
+[
+193,
+"1.6 Da prestação de informação digital e digitalização de documentos",
+1949,
+1
+],
+[
+203,
+"1.7 Capacitação e treinamento em Segurança e Saúde no Trabalho.",
+4394,
+1
+],
+[
+245,
+"1.8 Tratamento diferenciado ao Microempreendedor Individual - MEI, à Microempresa - ME e…",
+2404,
+1
+],
+[
+257,
+"1.9 Disposições finais",
+311,
+1
+],
+[
+260,
+"Anexo I da NR-01: Termos e definições",
+9003,
+1
+],
+[
+295,
+"Anexo II da NR-01: Diretrizes e requisitos mínimos para utilização da modalidade de…",
+120,
+1
+],
+[
+296,
+"1. Objetivo",
+370,
+2
+],
+[
+298,
+"2. Disposições gerais",
+1398,
+2
+],
+[
+305,
+"3. Estruturação pedagógica",
+1044,
+2
+],
+[
+323,
+"4. Requisitos operacionais e administrativos",
+2227,
+2
+],
+[
+336,
+"5. Requisitos tecnológicos",
+269,
+2
+],
+[
+338,
+"6. Glossário",
+2115,
+2
 ]
+],
+"NR-04": [
+[
+0,
+"4.1 Objetivo",
+251,
+1
+],
+[
+2,
+"4.2 Campo de aplicação",
+498,
+1
+],
+[
+5,
+"4.3 Competência, composição e funcionamento",
+4132,
+1
+],
+[
+27,
+"4.4 Modalidades",
+1915,
+1
+],
+[
+37,
+"4.5 Dimensionamento",
+2936,
+1
+],
+[
+54,
+"4.6 Registro",
+529,
+1
+],
+[
+61,
+"4.7 Disposições finais",
+710,
+1
+],
+[
+65,
+"ANEXO I: RELAÇÃO DA CLASSIFICAÇÃO NACIONAL DE ATIVIDADES ECONÔMICAS - CNAE (VERSÃO",
+82,
+1
+],
+[
+66,
+"2.0), COM CORRESPONDENTE GRAU DE RISCO - GR",
+7615,
+2
+],
+[
+93,
+"ANEXO II: DIMENSIONAMENTO DO SESMT",
+634,
+1
+]
+],
+"NR-05": [
+[
+0,
+"5.1 Objetivo",
+425,
+1
+],
+[
+2,
+"5.2 Campo de aplicação",
+391,
+1
+],
+[
+5,
+"5.3 Atribuições",
+3064,
+1
+],
+[
+29,
+"5.4 Constituição e estruturação",
+3345,
+1
+],
+[
+50,
+"5.5 Processo eleitoral",
+4298,
+1
+],
+[
+77,
+"5.6 Funcionamento",
+2806,
+1
+],
+[
+100,
+"5.7 Treinamento",
+2520,
+1
+],
+[
+125,
+"5.8 CIPA das organizações contratadas para prestação de serviços",
+3074,
+1
+],
+[
+142,
+"5.9 Disposições finais",
+1210,
+1
+],
+[
+149,
+"ANEXO I da NR-5: CIPA DA INDÚSTRIA DA CONSTRUÇÃO",
+48,
+1
+],
+[
+150,
+"1. Objetivo",
+228,
+2
+],
+[
+152,
+"2. Campo de Aplicação",
+224,
+2
+],
+[
+154,
+"3. Disposições Gerais",
+3429,
+2
+],
+[
+170,
+"3.4 A escolha do representante nomeado da NR-05 compete à organização, observado o",
+2648,
+2
+]
+],
+"NR-06": [
+[
+0,
+"6.1 Objetivo",
+194,
+1
+],
+[
+2,
+"6.2 Campo de aplicação",
+949,
+1
+],
+[
+7,
+"6.3 Disposições gerais",
+813,
+1
+],
+[
+11,
+"6.4 Comercialização e utilização",
+265,
+1
+],
+[
+13,
+"6.5 Responsabilidades da organização",
+3743,
+1
+],
+[
+41,
+"6.6 Responsabilidades do trabalhador",
+437,
+1
+],
+[
+48,
+"6.7 Treinamentos e informações em segurança e saúde no trabalho",
+875,
+1
+],
+[
+58,
+"6.8 Responsabilidades de fabricantes e importadores",
+1416,
+1
+],
+[
+73,
+"6.9 Certificado de Aprovação - CA",
+1459,
+1
+],
+[
+82,
+"6.10 Competências",
+608,
+1
+],
+[
+90,
+"ANEXO I: LISTA DE EQUIPAMENTOS DE PROTEÇÃO INDIVIDUAL",
+11022,
+1
+],
+[
+205,
+"Glossário",
+1735,
+1
+]
+],
+"NR-07": [
+[
+0,
+"7.1 OBJETIVO",
+376,
+1
+],
+[
+2,
+"7.2 CAMPO DE APLICAÇÃO",
+281,
+1
+],
+[
+4,
+"7.3 DIRETRIZES",
+1836,
+1
+],
+[
+23,
+"7.4 RESPONSABILIDADES",
+240,
+1
+],
+[
+28,
+"7.5 PLANEJAMENTO",
+8141,
+1
+],
+[
+87,
+"7.6 DOCUMENTAÇÃO",
+2382,
+1
+],
+[
+103,
+"7.7 MICROEMPREENDEDOR INDIVIDUAL - MEI, MICROEMPRESA - ME E EMPRESA DE PEQUENO PORTE - EPP",
+1198,
+1
+],
+[
+113,
+"ANEXO I: MONITORAÇÃO DA EXPOSIÇÃO OCUPACIONAL A AGENTES QUÍMICOS",
+4497,
+1
+],
+[
+145,
+"ANEXO II: CONTROLE MÉDICO OCUPACIONAL DA EXPOSIÇÃO A NÍVEIS DE PRESSÃO SONORA ELEVADOS",
+800,
+1
+],
+[
+153,
+"3. Exame audiométrico",
+2832,
+2
+],
+[
+177,
+"4. Periodicidade dos exames audiométricos",
+1082,
+2
+],
+[
+189,
+"5. Interpretação dos resultados dos exames audiométricos",
+7325,
+2
+],
+[
+241,
+"ANEXO III: CONTROLE RADIOLÓGICO E ESPIROMÉTRICO DA EXPOSIÇÃO A AGENTES QUÍMICOS",
+700,
+1
+],
+[
+245,
+"2. RADIOGRAFIAS DE TÓRAX PARA APOIO AO DIAGNÓSTICO DE PNEUMOCONIOSES",
+9921,
+2
+],
+[
+314,
+"3. ESPIROMETRIAS OCUPACIONAIS",
+1755,
+2
+],
+[
+325,
+"ANEXO IV: CONTROLE MÉDICO OCUPACIONAL DE EXPOSIÇÃO A CONDIÇÕES HIPERBÁRICAS",
+5844,
+1
+],
+[
+367,
+"2. GUIAS INTERNOS DE CÂMARAS HIPERBÁRICAS MULTIPLACE",
+625,
+2
+],
+[
+371,
+"3. MERGULHADORES PROFISSIONAIS",
+6438,
+2
+],
+[
+417,
+"ANEXO V: CONTROLE MÉDICO OCUPACIONAL DA EXPOSIÇÃO A SUBSTÂNCIAS QUÍMICAS CANCERÍGENAS E A…",
+110,
+1
+],
+[
+418,
+"1. OBJETIVOS",
+401,
+2
+],
+[
+420,
+"2. CAMPO DE APLICAÇÃO",
+501,
+2
+],
+[
+422,
+"3. DIRETRIZES",
+549,
+2
+],
+[
+425,
+"4. SUBSTÂNCIAS QUÍMICAS CANCERÍGENAS",
+597,
+2
+],
+[
+428,
+"4.2 Benzeno",
+314,
+2
+],
+[
+430,
+"5. RADIAÇÕES IONIZANTES",
+1251,
+2
+],
+[
+436,
+"GLOSSÁRIO",
+5155,
+1
+]
+],
+"NR-08": [
+[
+0,
+"8.1 Objetivo",
+165,
+1
+],
+[
+2,
+"8.2 Campo de aplicação",
+144,
+1
+],
+[
+4,
+"8.3 Requisitos de segurança e saúde",
+1968,
+1
+]
+],
+"NR-09": [
+[
+0,
+"9.1 Objetivo",
+319,
+1
+],
+[
+2,
+"9.2 Campo de Aplicação",
+685,
+1
+],
+[
+7,
+"9.3 Identificação das Exposições Ocupacionais aos Agentes Físicos, Químicos e Biológicos",
+488,
+1
+],
+[
+15,
+"9.4 Avaliação das Exposições Ocupacionais aos Agentes Físicos, Químicos e Biológicos",
+1265,
+1
+],
+[
+24,
+"9.5 Medidas de Prevenção e Controle das Exposições Ocupacionais aos Agentes Físicos…",
+672,
+1
+],
+[
+28,
+"9.6 Disposições Transitórias",
+827,
+1
+],
+[
+35,
+"ANEXO I da NR-09: VIBRAÇÃO",
+536,
+1
+],
+[
+38,
+"3. Disposições Gerais",
+977,
+2
+],
+[
+43,
+"4. Avaliação Preliminar da Exposição",
+1554,
+2
+],
+[
+57,
+"5. Avaliação Quantitativa da Exposição",
+3026,
+2
+],
+[
+75,
+"6. Medidas de Prevenção",
+22200,
+2
+],
+[
+232,
+"ANEXO III da NR-09: CALOR",
+93,
+1
+],
+[
+233,
+"5. Aclimatização",
+16,
+2
+],
+[
+234,
+"1. Objetivos",
+238,
+2
+],
+[
+236,
+"2. Campo de Aplicação",
+134,
+2
+],
+[
+238,
+"3. Responsabilidades da organização",
+4065,
+2
+],
+[
+275,
+"4. Medidas de prevenção",
+23,
+2
+],
+[
+276,
+"4.1 Medidas preventivas",
+729,
+2
+],
+[
+281,
+"4.2 Medidas corretivas",
+3038,
+2
+]
+],
+"NR-10": [
+[
+0,
+"10.1 OBJETIVO E CAMPO DE APLICAÇÃO",
+735,
+1
+],
+[
+3,
+"10.2 - MEDIDAS DE CONTROLE",
+4276,
+1
+],
+[
+30,
+"10.3 - SEGURANÇA EM PROJETOS",
+3120,
+1
+],
+[
+49,
+"10.4 - SEGURANÇA NA CONSTRUÇÃO, MONTAGEM, OPERAÇÃO E MANUTENÇÃO",
+2237,
+1
+],
+[
+58,
+"10.5 - SEGURANÇA EM INSTALAÇÕES ELÉTRICAS DESENERGIZADAS",
+1728,
+1
+],
+[
+74,
+"10.6 - SEGURANÇA EM INSTALAÇÕES ELÉTRICAS ENERGIZADAS",
+1758,
+1
+],
+[
+82,
+"10.7 - TRABALHOS ENVOLVENDO ALTA TENSÃO (AT)",
+2820,
+1
+],
+[
+93,
+"10.8 - HABILITAÇÃO, QUALIFICAÇÃO, CAPACITAÇÃO E AUTORIZAÇÃO DOS TRABALHADORES",
+3206,
+1
+],
+[
+113,
+"10.9 - PROTEÇÃO CONTRA INCÊNDIO E EXPLOSÃO",
+1224,
+1
+],
+[
+119,
+"10.10 - SINALIZAÇÃO DE SEGURANÇA",
+670,
+1
+],
+[
+128,
+"10.11 - PROCEDIMENTOS DE TRABALHO",
+1887,
+1
+],
+[
+137,
+"10.12 - SITUAÇÃO DE EMERGÊNCIA",
+644,
+1
+],
+[
+142,
+"10.13 - RESPONSABILIDADES",
+1082,
+1
+],
+[
+150,
+"10.14 - DISPOSIÇÕES FINAIS",
+1222,
+1
+],
+[
+157,
+"GLOSSÁRIO",
+5075,
+1
+],
+[
+189,
+"ANEXO II: ZONA DE RISCO E ZONA CONTROLADA",
+1905,
+1
+],
+[
+202,
+"ANEXO III: TREINAMENTO",
+22,
+1
+],
+[
+203,
+"1. CURSO BÁSICO - SEGURANÇA EM INSTALAÇÕES E SERVIÇOS COM ELETRICIDADE",
+1883,
+2
+],
+[
+261,
+"2. CURSO COMPLEMENTAR - SEGURANÇA NO SISTEMA ELÉTRICO DE POTÊNCIA (SEP) E EM SUAS PROXIMIDADES.",
+1174,
+2
+],
+[
+283,
+"6. Técnicas de análise de Risco no SEP (*)",
+861,
+2
+]
+],
+"NR-12": [
+[
+0,
+"12.1 Princípios Gerais.",
+5571,
+1
+],
+[
+32,
+"12.2 Arranjo físico e instalações.",
+2752,
+1
+],
+[
+46,
+"12.3 Instalações e dispositivos elétricos.",
+3971,
+1
+],
+[
+76,
+"12.4 Dispositivos de partida, acionamento e parada.",
+7147,
+1
+],
+[
+125,
+"12.5 Sistemas de segurança.",
+8504,
+1
+],
+[
+184,
+"12.6 Dispositivos de parada de emergência.",
+3247,
+1
+],
+[
+212,
+"12.7 Componentes pressurizados.",
+2802,
+1
+],
+[
+226,
+"12.8 Transportadores de materiais.",
+4926,
+1
+],
+[
+248,
+"12.9 Aspectos ergonômicos.",
+447,
+1
+],
+[
+251,
+"12.10 Riscos adicionais.",
+2027,
+1
+],
+[
+264,
+"12.11 Manutenção, inspeção, preparação, ajuste, reparo e limpeza.",
+5038,
+1
+],
+[
+296,
+"12.12 Sinalização.",
+3103,
+1
+],
+[
+325,
+"12.13 Manuais.",
+3785,
+1
+],
+[
+361,
+"12.14 Procedimentos de trabalho e segurança.",
+1448,
+1
+],
+[
+368,
+"12.15 Projeto, fabricação, importação, venda, locação, leilão, cessão a qualquer título e…",
+1437,
+1
+],
+[
+374,
+"12.16 Capacitação.",
+5461,
+1
+],
+[
+412,
+"12.17 Outros requisitos específicos de segurança.",
+1701,
+1
+],
+[
+423,
+"12.18 Disposições finais.",
+1305,
+1
+],
+[
+428,
+"ANEXO I da NR-12: REQUISITOS PARA O USO DE DETECTORES DE PRESENÇA OPTOELETRÔNICOS",
+4303,
+1
+],
+[
+448,
+"ANEXO II da NR-12: CONTEÚDO PROGRAMÁTICO DA CAPACITAÇÃO",
+1954,
+1
+],
+[
+469,
+"ANEXO III da NR-12: MEIOS DE ACESSO A MÁQUINAS E EQUIPAMENTOS",
+13354,
+1
+],
+[
+555,
+"ANEXO IV da NR-12: GLOSSÁRIO",
+54736,
+1
+],
+[
+764,
+"ANEXO V da NR-12: MOTOSSERRAS",
+2205,
+1
+],
+[
+783,
+"ANEXO VI da NR-12: MÁQUINAS PARA PANIFICAÇÃO E CONFEITARIA",
+1633,
+1
+],
+[
+791,
+"2. Amassadeira Espiral",
+3694,
+2
+],
+[
+811,
+"3. Batedeiras",
+4123,
+2
+],
+[
+833,
+"4. Cilindro Sovador",
+6060,
+2
+],
+[
+863,
+"5. Cilindro Laminador",
+373,
+2
+],
+[
+866,
+"6. Modeladoras",
+2915,
+2
+],
+[
+878,
+"7. Laminadora",
+2653,
+2
+],
+[
+891,
+"8. Fatiadora de Pães",
+2526,
+2
+],
+[
+904,
+"9. Moinho para Farinha de Rosca",
+2184,
+2
+],
+[
+916,
+"ANEXO VII da NR-12: MÁQUINAS PARA AÇOUGUE, MERCEARIA, BARES E RESTAURANTES",
+1610,
+1
+],
+[
+924,
+"2. Serra de fita para corte de carnes em varejo",
+2517,
+2
+],
+[
+938,
+"3. Amaciador de bife",
+1124,
+2
+],
+[
+945,
+"4. Moedor de carne - Picador",
+797,
+2
+],
+[
+949,
+"ANEXO VIII da NR-12: PRENSAS E SIMILARES",
+40,
+1
+],
+[
+950,
+"1. Prensas",
+2609,
+2
+],
+[
+985,
+"2. Requisitos de segurança para prensas",
+15185,
+2
+],
+[
+1056,
+"3. Requisitos de segurança para guilhotinas",
+3874,
+2
+],
+[
+1078,
+"4. Requisitos de segurança para dobradeiras",
+8904,
+2
+],
+[
+1120,
+"5. Dispositivos hidráulicos e/ou pneumáticos",
+4154,
+2
+],
+[
+1138,
+"6. Recalcadora com acoplamento de freio-embreagem",
+2384,
+2
+],
+[
+1149,
+"7. Martelos de forjamento",
+1802,
+2
+],
+[
+1164,
+"8. Prensa Enfardadeira Vertical",
+1011,
+2
+],
+[
+1171,
+"9. Outras disposições",
+1454,
+2
+],
+[
+1177,
+"ANEXO IX da NR-12: INJETORA DE MATERIAIS PLÁSTICOS",
+20742,
+1
+],
+[
+1302,
+"ANEXO X da NR-12: MÁQUINAS PARA FABRICAÇÃO DE CALÇADOS E AFINS",
+62,
+1
+],
+[
+1303,
+"1. Introdução",
+2181,
+2
+],
+[
+1309,
+"2. Balancim de braço móvel manual (balancim jacaré)",
+3791,
+2
+],
+[
+1339,
+"3. Balancim tipo ponte manual",
+2710,
+2
+],
+[
+1359,
+"4. Máquina de cambrê com borrachão",
+1515,
+2
+],
+[
+1374,
+"5. Máquina de cambrê facão",
+2244,
+2
+],
+[
+1391,
+"6. Máquina automática (pneumática ou mecânica) de aplicar ilhós, rebites e adornos",
+1701,
+2
+],
+[
+1404,
+"7. Máquina de conformar traseiro",
+2203,
+2
+],
+[
+1422,
+"8. Máquina de pregar salto",
+2039,
+2
+],
+[
+1437,
+"9. Máquina de assentar cama de salto e rebater traseiro",
+1350,
+2
+],
+[
+1448,
+"10. Máquina prato rotativo (dublar)",
+1914,
+2
+],
+[
+1466,
+"11. Máquina de montar bicos",
+1328,
+2
+],
+[
+1478,
+"12. Máquina de montar base de calçados (passador de adesivo ou injetor de adesivo)",
+1474,
+2
+],
+[
+1491,
+"13. Máquina sorveteira",
+1481,
+2
+],
+[
+1504,
+"14. Máquina de alta frequência",
+1954,
+2
+],
+[
+1519,
+"15. Máquina de montar base e enfranque de calçados",
+1419,
+2
+],
+[
+1530,
+"16. Máquina automática de rebater planta de calçado",
+1604,
+2
+],
+[
+1542,
+"17. Máquina injetora rotativa de carrossel móvel",
+4210,
+2
+],
+[
+1570,
+"18. Máquina manual de pregar enfeite (rebitadeira)",
+1439,
+2
+],
+[
+1581,
+"19. Máquina de dublar ou unir componentes de calçados com acionamento pneumático",
+2571,
+2
+],
+[
+1599,
+"20. Máquina boca de sapo",
+2127,
+2
+],
+[
+1614,
+"21. Máquina de montar lados",
+1054,
+2
+],
+[
+1625,
+"22. Máquina de carimbar solas e palmilhas",
+966,
+2
+],
+[
+1635,
+"23. Máquina de riscar e marcar cortes",
+982,
+2
+],
+[
+1641,
+"24. Máquina de dividir cortes (rachadeira)",
+1349,
+2
+],
+[
+1648,
+"25. Máquina de chanfrar cortes",
+605,
+2
+],
+[
+1653,
+"26. Máquina de colar fita e abrir costura",
+558,
+2
+],
+[
+1658,
+"27. Máquina tampográfica",
+1116,
+2
+],
+[
+1666,
+"28. Máquina bordadeira",
+920,
+2
+],
+[
+1671,
+"29. Máquina de passar cola",
+1357,
+2
+],
+[
+1685,
+"30. Máquina de reativar couraça a vapor",
+821,
+2
+],
+[
+1690,
+"31. Máquina rotográfica",
+903,
+2
+],
+[
+1697,
+"32. Máquina de costura",
+399,
+2
+],
+[
+1700,
+"33. Disposições gerais",
+694,
+2
+],
+[
+1703,
+"ANEXO XI da NR-12: MÁQUINAS E IMPLEMENTOS PARA USO AGRÍCOLA E FLORESTAL",
+33193,
+1
+],
+[
+1941,
+"ANEXO XII da NR-12: EQUIPAMENTOS DE GUINDAR PARA ELEVAÇÃO DE PESSOAS E REALIZAÇÃO DE…",
+9276,
+1
+],
+[
+1991,
+"2. CESTAS AÉREAS",
+7959,
+2
+],
+[
+2055,
+"3. CESTOS ACOPLADOS",
+7967,
+2
+],
+[
+2109,
+"4. CESTOS SUSPENSOS",
+16989,
+2
+],
+[
+2235,
+"11. Quais são as alternativas para este içamento de pessoal?",
+60,
+2
+],
+[
+2236,
+"12. Por que elas não estão sendo usadas?",
+330,
+2
+]
+],
+"NR-13": [
+[
+0,
+"13.1 Objetivo",
+926,
+1
+],
+[
+6,
+"13.2 Campo de aplicação",
+2970,
+1
+],
+[
+35,
+"13.3 Disposições gerais",
+8293,
+1
+],
+[
+89,
+"13.4 Caldeiras",
+14060,
+1
+],
+[
+210,
+"13.5 Vasos de pressão",
+15154,
+1
+],
+[
+343,
+"13.6 Tubulações",
+4299,
+1
+],
+[
+386,
+"13.7 Tanques metálicos de armazenamento",
+3952,
+1
+],
+[
+428,
+"ANEXO I DA NR-13: CAPACITAÇÃO E TREINAMENTO",
+43,
+1
+],
+[
+429,
+"1. Caldeiras",
+4838,
+2
+],
+[
+457,
+"2. Vasos de Pressão",
+5097,
+2
+],
+[
+485,
+"ANEXO II DA NR-13: REQUISITOS PARA CERTIFICAÇÃO DE SERVIÇO PRÓPRIO DE INSPEÇÃO DE…",
+1590,
+1
+],
+[
+496,
+"ANEXO III DA NR-13: CERTIFICAÇÃO VOLUNTÁRIA DE COMPETÊNCIAS DO PROFISSIONAL LEGALMENTE…",
+1777,
+1
+],
+[
+507,
+"ANEXO IV DA NR-13: REQUISITOS PARA AMPLIAÇÃO DE PRAZO DE INSPEÇÃO DE CALDEIRAS CATEGORIA…",
+210,
+1
+],
+[
+508,
+"1. Caldeiras de categoria A dotadas de Sistema Instrumentado de Segurança - SIS",
+4191,
+2
+],
+[
+543,
+"GLOSSÁRIO",
+14727,
+1
+]
+],
+"NR-15": [
+[
+0,
+"15.1 São consideradas atividades ou operações insalubres as que se desenvolvem:",
+659,
+1
+],
+[
+6,
+"15.2 O exercício de trabalho em condições de insalubridade, de acordo com os subitens do…",
+404,
+1
+],
+[
+10,
+"15.3 No caso de incidência de mais de um fator de insalubridade, será apenas considerado…",
+184,
+1
+],
+[
+11,
+"15.4 A eliminação ou neutralização da insalubridade determinará a cessação do pagamento…",
+1156,
+1
+],
+[
+18,
+"15.5 É facultado às empresas e aos sindicatos das categorias profissionais interessadas…",
+451,
+1
+],
+[
+20,
+"15.6 O perito descreverá no laudo a técnica e a aparelhagem utilizadas.",
+71,
+1
+],
+[
+21,
+"15.7 O disposto no item 15.5. não prejudica a ação fiscalizadora do MTb nem a realização…",
+183,
+1
+],
+[
+22,
+"ANEXO Nº 1: LIMITES DE TOLERÂNCIA PARA RUÍDO CONTÍNUO OU INTERMITENTE",
+2150,
+1
+],
+[
+35,
+"ANEXO Nº 2: LIMITES DE TOLERÂNCIA PARA RUÍDOS DE IMPACTO",
+1159,
+1
+],
+[
+40,
+"ANEXO Nº 3: LIMITES DE TOLERÂNCIA PARA EXPOSIÇÃO AO CALOR",
+458,
+1
+],
+[
+43,
+"2. Caracterização da atividade ou operação insalubre",
+2100,
+2
+],
+[
+56,
+"3. Laudo Técnico para caracterização da exposição ocupacional ao calor",
+2447,
+2
+],
+[
+72,
+"ANEXO Nº 4: ANEXO Nº 5: RADIAÇÕES IONIZANTES",
+661,
+1
+],
+[
+74,
+"ANEXO Nº 6: TRABALHO SOB CONDIÇÕES HIPERBÁRICAS",
+24097,
+1
+],
+[
+220,
+"2. TRABALHOS SUBMERSOS",
+45725,
+2
+],
+[
+604,
+"ANEXO “A”: PADRÕES PSICOFÍSICOS PARA SELEÇÃO DOS CANDIDATOS À ATIVIDADE DE MERGULHO",
+6164,
+1
+],
+[
+643,
+"ANEXO “B”: PADRÕES PSICOFÍSICOS PARA CONTROLE DO PESSOAL EM ATIVIDADE DE MERGULHO",
+637,
+1
+],
+[
+651,
+"2. APARELHO CIRCULATÓRIO",
+1523,
+2
+],
+[
+669,
+"ANEXO “C”: TABELAS DE DESCOMPRESSÃO",
+29742,
+1
+],
+[
+855,
+"ANEXO Nº 7: RADIAÇÕES NÃO-IONIZANTES",
+511,
+1
+],
+[
+859,
+"ANEXO Nº 8: VIBRAÇÃO",
+93,
+1
+],
+[
+860,
+"1. Objetivos",
+331,
+2
+],
+[
+863,
+"2. Caracterização e classificação da insalubridade",
+1765,
+2
+],
+[
+880,
+"ANEXO Nº 9: FRIO",
+304,
+1
+],
+[
+882,
+"ANEXO Nº 10: UMIDADE",
+269,
+1
+],
+[
+884,
+"ANEXO Nº 11: AGENTES QUÍMICOS CUJA INSALUBRIDADE É CARACTERIZADA POR LIMITE DE TOLERÂNCIA…",
+5261,
+1
+],
+[
+909,
+"ANEXO Nº 12: LIMITES DE TOLERÂNCIA PARA POEIRAS MINERAIS",
+9655,
+1
+],
+[
+971,
+"ANEXO Nº 1: MODELO DO CADASTRO DOS UTILIZADORES DO ASBESTO",
+649,
+1
+],
+[
+975,
+"1. Procedência do asbesto",
+232,
+2
+],
+[
+979,
+"3. Produtos Fabricados",
+787,
+2
+],
+[
+984,
+"ANEXO II",
+308,
+1
+],
+[
+986,
+"ANEXO III",
+5865,
+1
+],
+[
+1026,
+"ANEXO Nº 13: AGENTES QUÍMICOS",
+9902,
+1
+],
+[
+1141,
+"ANEXO Nº 13-A: Benzeno",
+16055,
+1
+],
+[
+1261,
+"ANEXO Nº 14: AGENTES BIOLÓGICOS",
+2288,
+1
+]
+],
+"NR-16": [
+[
+0,
+"16.1 São consideradas atividades e operações perigosas as constantes dos Anexos desta…",
+113,
+1
+],
+[
+1,
+"16.2 O exercício de trabalho em condições de periculosidade assegura ao trabalhador a…",
+352,
+1
+],
+[
+3,
+"16.3 É responsabilidade do empregador a caracterização ou a descaracterização da…",
+499,
+1
+],
+[
+5,
+"16.4 O disposto no item 16.3 não prejudica a ação fiscalizadora do Ministério do Trabalho…",
+129,
+1
+],
+[
+6,
+"16.5 Para os fins desta Norma Regulamentadora - NR são consideradas atividades ou…",
+292,
+1
+],
+[
+9,
+"16.6 As operações de transporte de inflamáveis líquidos ou gasosos liquefeitos, em…",
+923,
+1
+],
+[
+12,
+"16.7 Para efeito desta Norma Regulamentadora considera-se líquido combustível todo aquele…",
+281,
+1
+],
+[
+13,
+"16.8 Todas as áreas de risco previstas nesta NR devem ser delimitadas, sob…",
+175,
+1
+],
+[
+14,
+"ANEXO I: ATIVIDADES E OPERAÇÕES PERIGOSAS COM EXPLOSIVOS",
+3024,
+1
+],
+[
+33,
+"ANEXO II: ATIVIDADES E OPERAÇÕES PERIGOSAS COM INFLAMÁVEIS",
+6856,
+1
+],
+[
+74,
+"GLOSSÁRIO",
+2611,
+1
+],
+[
+92,
+"ANEXO III: ATIVIDADES E OPERAÇÕES PERIGOSAS COM EXPOSIÇÃO A ROUBOS OU OUTRAS ESPÉCIES DE…",
+1550,
+1
+],
+[
+99,
+"ANEXO IV: ATIVIDADES E OPERAÇÕES PERIGOSAS COM ENERGIA ELÉTRICA",
+5772,
+1
+],
+[
+137,
+"ANEXO V: ATIVIDADES PERIGOSAS EM MOTOCICLETA",
+163,
+1
+],
+[
+138,
+"1. Objetivo",
+196,
+2
+],
+[
+140,
+"2. Campo de aplicação",
+656,
+2
+],
+[
+144,
+"3. Caracterização da atividade ou operação perigosa",
+1029,
+2
+],
+[
+151,
+"4. Laudo técnico para caracterização ou descaracterização da atividade perigosa",
+1296,
+2
+],
+[
+161,
+"ANEXO VI: ATIVIDADES PERIGOSAS DOS AGENTES DAS AUTORIDADES DE TRÂNSITO",
+139,
+1
+],
+[
+162,
+"1. Objetivo",
+171,
+2
+],
+[
+164,
+"2. Campo de aplicação",
+534,
+2
+],
+[
+168,
+"3. Caracterização da atividade ou operação perigosa",
+742,
+2
+],
+[
+172,
+"ANEXO (*) ATIVIDADES E OPERAÇÕES PERIGOSAS COM RADIAÇÕES IONIZANTES OU SUBSTÂNCIAS RADIOATIVAS",
+1659,
+1
+]
+],
+"NR-17": [
+[
+0,
+"17.1 Objetivo",
+593,
+1
+],
+[
+3,
+"17.2 Campo de Aplicação",
+464,
+1
+],
+[
+6,
+"17.3 Avaliação das situações de trabalho",
+3497,
+1
+],
+[
+33,
+"17.4 Organização do trabalho",
+4139,
+1
+],
+[
+68,
+"17.5 Levantamento, transporte e descarga individual de cargas",
+2562,
+1
+],
+[
+84,
+"17.6 Mobiliário dos postos de trabalho",
+2984,
+1
+],
+[
+104,
+"17.7 Trabalho com máquinas, equipamentos e ferramentas manuais.",
+2210,
+1
+],
+[
+116,
+"17.8 Condições de conforto no ambiente de trabalho",
+2184,
+1
+],
+[
+127,
+"ANEXO I da NR 17: TRABALHO DOS OPERADORES DE CHECKOUT",
+53,
+1
+],
+[
+128,
+"1. Objetivo",
+206,
+2
+],
+[
+130,
+"2. Campo de Aplicação",
+201,
+2
+],
+[
+132,
+"3. Posto de trabalho",
+2992,
+2
+],
+[
+153,
+"4. Manipulação de mercadorias",
+2225,
+2
+],
+[
+173,
+"5. Organização do trabalho",
+1330,
+2
+],
+[
+184,
+"6. Aspectos psicossociais do trabalho",
+391,
+2
+],
+[
+187,
+"7. Treinamento e capacitação dos trabalhadores",
+1826,
+2
+],
+[
+200,
+"ANEXO II da NR 17: TRABALHO EM TELEATENDIMENTO/TELEMARKETING",
+60,
+1
+],
+[
+201,
+"1. Objetivo",
+229,
+2
+],
+[
+203,
+"2. Campo de Aplicação",
+1058,
+2
+],
+[
+208,
+"3. Mobiliário dos Postos de Trabalho",
+3820,
+2
+],
+[
+231,
+"4. Equipamentos dos Postos de Trabalho",
+1829,
+2
+],
+[
+242,
+"5. Condições Ambientais de Trabalho",
+1733,
+2
+],
+[
+251,
+"6. Organização do Trabalho",
+7940,
+2
+],
+[
+298,
+"7. Capacitação e Treinamento dos Trabalhadores",
+2528,
+2
+],
+[
+317,
+"8. Condições Sanitárias de Conforto",
+815,
+2
+],
+[
+321,
+"9. Programa de Controle Médico de Saúde Ocupacional e Análise Ergonômica do Trabalho",
+3582,
+2
+],
+[
+351,
+"10. Pessoas com Deficiência",
+757,
+2
+],
+[
+354,
+"11. Disposições Transitórias",
+1674,
+2
+]
+],
+"NR-18": [
+[
+0,
+"18.1 Objetivo",
+324,
+1
+],
+[
+2,
+"18.2 Campo de aplicação",
+308,
+1
+],
+[
+4,
+"18.3 Responsabilidades",
+372,
+1
+],
+[
+8,
+"18.4 Programa de Gerenciamento de Riscos (PGR)",
+3837,
+1
+],
+[
+33,
+"18.5 Áreas de vivência",
+3282,
+1
+],
+[
+55,
+"18.6 Instalações elétricas",
+4747,
+1
+],
+[
+92,
+"18.7 Etapas de obra",
+20160,
+1
+],
+[
+262,
+"18.8 Escadas, rampas e passarelas",
+7189,
+1
+],
+[
+342,
+"18.9 Medidas de prevenção contra queda de altura",
+4058,
+1
+],
+[
+368,
+"18.10 Máquinas, equipamentos, ferramentas",
+25019,
+1
+],
+[
+574,
+"18.11 Movimentação e transporte de materiais e pessoas (elevadores)",
+9359,
+1
+],
+[
+644,
+"18.12 Andaime e plataforma de trabalho",
+16884,
+1
+],
+[
+807,
+"18.13 Sinalização de segurança",
+760,
+1
+],
+[
+817,
+"18.14 Capacitação",
+764,
+1
+],
+[
+824,
+"18.15 Serviços em flutuantes",
+1938,
+1
+],
+[
+840,
+"18.16 Disposições gerais",
+4625,
+1
+],
+[
+871,
+"18.17 Disposições transitórias",
+5676,
+1
+],
+[
+920,
+"ANEXO I - CAPACITAÇÃO: CARGA HORÁRIA, PERIODICIDADE E CONTEÚDO PROGRAMÁTICO",
+75,
+1
+],
+[
+921,
+"1. Carga horária e periodicidade",
+1131,
+2
+],
+[
+928,
+"2. Conteúdo programático",
+3053,
+2
+],
+[
+980,
+"ANEXO II - CABOS DE AÇO E DE FIBRA SINTÉTICA",
+1876,
+1
+],
+[
+992,
+"GLOSSÁRIO",
+10298,
+1
+]
+],
+"NR-21": [
+[
+0,
+"21.1. Nos trabalhos realizados a céu aberto, é obrigatória a existência de abrigos, ainda…",
+160,
+1
+],
+[
+1,
+"21.2. Serão exigidas medidas especiais que protejam os trabalhadores contra a insolação…",
+153,
+1
+],
+[
+2,
+"21.3. Aos trabalhadores que residirem no local do trabalho, deverão ser oferecidos…",
+141,
+1
+],
+[
+3,
+"21.4. Para os trabalhos realizados em regiões pantanosas ou alagadiças, serão imperativas…",
+169,
+1
+],
+[
+4,
+"21.5. Os locais de trabalho deverão ser mantidos em condições sanitárias compatíveis com…",
+111,
+1
+],
+[
+5,
+"21.6. Quando o empregador fornecer ao empregado moradia para si e sua família, esta…",
+200,
+1
+],
+[
+7,
+"21.7. A moradia deverá ter:",
+197,
+1
+],
+[
+11,
+"21.8. As casas de moradia serão construídas em locais arejados, livres de vegetação e…",
+228,
+1
+],
+[
+12,
+"21.9. As portas, janelas e frestas deverão ter dispositivos capazes de mantê-las…",
+109,
+1
+],
+[
+13,
+"21.10. O poço de água será protegido contra a contaminação.",
+59,
+1
+],
+[
+14,
+"21.11. A cobertura será sempre feita de material impermeável, imputrecível, não combustível.",
+92,
+1
+],
+[
+15,
+"21.12. Toda moradia disporá de, pelo menos, um dormitório, uma cozinha e um compartimento…",
+100,
+1
+],
+[
+16,
+"21.13. As fossas negras deverão estar, no mínimo, 15,00m (quinze metros) do poço; 10,00m…",
+159,
+1
+],
+[
+17,
+"21.14. Os locais destinados às privadas serão arejados, com ventilação abundante…",
+211,
+1
+]
+],
+"NR-24": [
+[
+0,
+"24.1 Objetivo e campo de aplicação",
+537,
+1
+],
+[
+3,
+"24.2 Instalações sanitárias",
+5799,
+1
+],
+[
+48,
+"24.3 Componentes sanitários",
+3478,
+1
+],
+[
+78,
+"24.4 Vestiários",
+3643,
+1
+],
+[
+100,
+"24.5 Locais para refeições",
+2565,
+1
+],
+[
+127,
+"24.6 Cozinhas",
+1094,
+1
+],
+[
+137,
+"24.7 Alojamento",
+4081,
+1
+],
+[
+172,
+"24.8 Vestimenta de trabalho",
+1336,
+1
+],
+[
+183,
+"24.9 Disposições gerais",
+3256,
+1
+],
+[
+206,
+"ANEXO I da NR-24: CONDIÇÕES SANITÁRIAS E DE CONFORTO APLICÁVEIS A TRABALHADORES EM…",
+2115,
+1
+],
+[
+214,
+"ANEXO II da NR-24: CONDIÇÕES SANITÁRIAS E DE CONFORTO APLICÁVEIS A TRABALHADORES EM…",
+2550,
+1
+],
+[
+225,
+"ANEXO III da NR-24: CONDIÇÕES SANITÁRIAS E DE CONFORTO APLICÁVEIS A TRABALHADORES EM…",
+4423,
+1
+],
+[
+242,
+"ANEXO IV da NR-24: MÓDULOS PRÉ-FABRICADOS E CONTÊINERES MARÍTIMOS TRANSFORMADOS PARA…",
+395,
+1
+],
+[
+244,
+"1. Objetivo",
+211,
+2
+],
+[
+246,
+"2. Campo de aplicação",
+624,
+2
+],
+[
+250,
+"3. Definições e responsabilidades",
+1615,
+2
+],
+[
+259,
+"4. Requisitos de segurança, higiene e conforto",
+46,
+2
+],
+[
+260,
+"4.1 Base de Instalação",
+440,
+2
+],
+[
+263,
+"4.2 Riscos Elétricos",
+1042,
+2
+],
+[
+273,
+"4.3 Conforto Térmico",
+1381,
+2
+],
+[
+280,
+"4.4 Escoamento de água",
+446,
+2
+],
+[
+283,
+"4.5 Métodos de Acesso",
+1372,
+2
+],
+[
+292,
+"5. Demais Disposições",
+2762,
+2
+]
+],
+"NR-26": [
+[
+0,
+"26.1 Objetivo",
+161,
+1
+],
+[
+2,
+"26.2 Campo de aplicação",
+131,
+1
+],
+[
+4,
+"26.3 Sinalização por cor",
+655,
+1
+],
+[
+9,
+"26.4 Identificação de produto químico",
+3197,
+1
+],
+[
+35,
+"26.5 Informações e treinamentos em segurança e saúde no trabalho",
+517,
+1
+]
+],
+"NR-32": [
+[
+0,
+"32.1 Do objetivo e campo de aplicação",
+594,
+1
+],
+[
+3,
+"32.2 Dos Riscos Biológicos",
+11200,
+1
+],
+[
+98,
+"32.3 Dos Riscos Químicos",
+13657,
+1
+],
+[
+217,
+"32.4 Das Radiações Ionizantes",
+14233,
+1
+],
+[
+345,
+"32.5 Dos Resíduos",
+4012,
+1
+],
+[
+389,
+"32.6 Das Condições de Conforto por Ocasião das Refeições",
+801,
+1
+],
+[
+400,
+"32.7 Das Lavanderias",
+1069,
+1
+],
+[
+409,
+"32.8 Da Limpeza e Conservação",
+948,
+1
+],
+[
+418,
+"32.9 Da Manutenção de Máquinas e Equipamentos",
+2377,
+1
+],
+[
+436,
+"32.10 Das Disposições Gerais",
+2918,
+1
+],
+[
+461,
+"32.11 Das Disposições Finais",
+1354,
+1
+],
+[
+467,
+"ANEXO I",
+978,
+1
+],
+[
+473,
+"ANEXO II",
+8036,
+1
+],
+[
+504,
+"ANEXO III: PLANO DE PREVENÇÃO DE RISCOS DE ACIDENTES COM MATERIAIS PERFUROCORTANTES",
+6718,
+1
+],
+[
+556,
+"GLOSSÁRIO DA NR-32",
+20398,
+1
+]
+],
+"NR-35": [
+[
+0,
+"35.1 Objetivo",
+278,
+1
+],
+[
+2,
+"35.2 Campo de Aplicação",
+175,
+1
+],
+[
+4,
+"35.3 Responsabilidades",
+1716,
+1
+],
+[
+17,
+"35.4 Autorização, Capacitação e Aptidão",
+2715,
+1
+],
+[
+40,
+"35.5 Planejamento e Organização",
+3201,
+1
+],
+[
+78,
+"35.6 Sistemas de Proteção Contra Quedas - SPQ",
+4781,
+1
+],
+[
+124,
+"35.7. Emergência e Salvamento",
+1167,
+1
+],
+[
+134,
+"GLOSSÁRIO",
+8922,
+1
+],
+[
+185,
+"ANEXO I da NR-35: ACESSO POR CORDAS",
+35,
+1
+],
+[
+186,
+"1. Objetivo",
+135,
+2
+],
+[
+188,
+"2. Campo de Aplicação",
+915,
+2
+],
+[
+196,
+"3. Execução das atividades",
+1063,
+2
+],
+[
+206,
+"4. Equipamentos e cordas",
+2156,
+2
+],
+[
+225,
+"5. Resgate",
+183,
+2
+],
+[
+228,
+"6. Condições impeditivas",
+1164,
+2
+],
+[
+235,
+"ANEXO II da NR-35: SISTEMAS DE ANCORAGEM",
+40,
+1
+],
+[
+236,
+"1. Objetivo",
+193,
+2
+],
+[
+238,
+"2. Campo de Aplicação",
+1054,
+2
+],
+[
+252,
+"3. Componentes do sistema de ancoragem",
+1889,
+2
+],
+[
+271,
+"4. Requisitos do sistema de ancoragem",
+1269,
+2
+],
+[
+282,
+"5. Projetos e especificações",
+885,
+2
+],
+[
+292,
+"6. Procedimentos operacionais",
+476,
+2
+],
+[
+297,
+"ANEXO III da NR-35: ESCADAS DE USO INDIVIDUAL",
+234,
+1
+],
+[
+299,
+"1. Objetivo",
+166,
+2
+],
+[
+301,
+"2. Campo de aplicação",
+323,
+2
+],
+[
+305,
+"3. Classificação das escadas de uso individual",
+422,
+2
+],
+[
+308,
+"4. Planejamento e capacitação",
+29,
+2
+],
+[
+309,
+"4.1 Planejamento",
+1071,
+2
+],
+[
+318,
+"4.2 Capacitação",
+350,
+2
+],
+[
+321,
+"5. Requisitos",
+13,
+2
+],
+[
+322,
+"5.1 Requisitos Gerais",
+1356,
+2
+],
+[
+336,
+"5.2 Requisitos Específicos",
+8433,
+2
+],
+[
+404,
+"Glossário",
+1175,
+1
+]
+],
+"NR-38": [
+[
+0,
+"38.1 Objetivo",
+250,
+1
+],
+[
+2,
+"38.2 Campo de aplicação",
+1873,
+1
+],
+[
+28,
+"38.3 Disposições Gerais",
+3622,
+1
+],
+[
+51,
+"38.4 Programa de Controle Médico de Saúde Ocupacional - PCMSO",
+1414,
+1
+],
+[
+60,
+"38.5 Veículos, máquinas e equipamentos",
+3280,
+1
+],
+[
+83,
+"38.6 Coleta de resíduos sólidos",
+4363,
+1
+],
+[
+110,
+"38.7 Varrição",
+939,
+1
+],
+[
+121,
+"38.8 Poda de árvores",
+3136,
+1
+],
+[
+155,
+"38.9 Treinamento",
+3430,
+1
+],
+[
+182,
+"38.10 Equipamentos de proteção individual e vestimentas de trabalho",
+3551,
+1
+],
+[
+214,
+"Glossário",
+5886,
+1
+]
+]
+}
 }

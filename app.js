@@ -5,7 +5,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
 const plural = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
 
 /* ---------- dados e progresso ---------- */
-let Q = [], porId = {}, C = { temas: [], resumos: {}, cartoes: [] }, versao = '', ultimaBusca = 0;
+let Q = [], porId = {}, C = { temas: [], resumos: {}, cartoes: [], indice: {} }, versao = '', ultimaBusca = 0;
 const vazio = () => ({ resp: {}, blocos: [], atual: null, cartoes: {}, plano: null, feitos: {}, check: {}, versao: '' });
 let S = vazio();
 try { S = Object.assign(vazio(), JSON.parse(localStorage.getItem(CHAVE) || '{}')); } catch { /* começa vazio */ }
@@ -18,7 +18,7 @@ async function carregar(primeira) {
   const [q, c] = await Promise.all([pega('dados/questoes.json'), pega('dados/conteudo.json')]);
   ultimaBusca = Date.now();
   if (q.versao === versao) return false;
-  Q = q.questoes; porId = Object.fromEntries(Q.map(x => [x.id, x])); C = c; versao = q.versao;
+  Q = q.questoes; porId = Object.fromEntries(Q.map(x => [x.id, x])); C = c; C.indice ||= {}; NORMAS = {}; versao = q.versao;
   if (S.versao && S.versao !== versao) {
     const novas = q.total - (S.total || 0);
     avisar(novas > 0 ? `Banco atualizado: ${plural(novas, 'questão nova', 'questões novas')}.` : 'Conteúdo atualizado.');
@@ -78,7 +78,7 @@ function vInicio() {
     <section class="folha">
       <h2>Para hoje</h2>
       ${!S.plano ? '<p>Informe quando você começa e em que dias estuda. O cronograma se ajusta até a prova.</p><div class="linha"><a class="bt" href="#/plano">Montar meu cronograma</a></div>'
-        : agenda.length ? agenda[0].tarefas.map(tarefaHtml).join('') : `<p>Nada marcado para hoje.${prox ? ` A próxima sessão é ${curta(prox.data)}.` : ''}</p>`}
+        : agenda.length ? agenda[0].tarefas.map(t => tarefaHtml(t)).join('') : `<p>Nada marcado para hoje.${prox ? ` A próxima sessão é ${curta(prox.data)}.` : ''}</p>`}
       <p class="leve">${venc ? `<a href="#/cartoes">${plural(venc, 'cartão', 'cartões')} para revisar hoje</a>` : 'Nenhum cartão para revisar hoje.'}</p>
     </section>
   </div>
@@ -225,16 +225,34 @@ function questaoCorrigida(q, i, r, aberta) {
   <div class="corr-c"><p class="enun">${esc(q.enunciado)}</p>${itensHtml(q)}
     ${q.afirmativas ? `<ol class="afirm">${q.afirmativas.map(a => `<li><b>${a.n}.</b><span>${esc(a.t)}<br><span class="leve">${esc(a.c)}</span></span></li>`).join('')}</ol>` : ''}
     <div class="alts">${q.alternativas.map((a, k) => { const g = k === q.correta, x = k === r && !g; return `<div class="res ${g ? 'g' : x ? 'x' : ''}"><span class="letra">${LETRAS[k]}</span><div>${g ? `<span class="tag">Gabarito${k === r ? ', sua resposta' : ''}</span>` : x ? '<span class="tag">Sua resposta</span>' : ''}<p>${esc(a.t)}</p><p class="com">${esc(a.c)}</p></div></div>`; }).join('')}</div>
-    <p class="fonte">Fonte: ${q.norma}, ${/^\d/.test(q.ref) ? 'item ' : ''}${esc(q.ref)}${q.pagina ? `, página ${q.pagina} do PDF` : ''}.</p></div></details>`;
+    <p class="fonte">Fonte: ${q.norma}, ${/^\d/.test(q.ref) ? 'item ' : ''}${esc(q.ref)}${q.pagina ? `, página ${q.pagina} do PDF` : ''}.${linkItem(q.norma, q.ref, q.pagina)}</p></div></details>`;
 }
 
 /* ---------- conteúdo ---------- */
 function vConteudo() {
-  const prontos = C.temas.filter(t => C.resumos[t.id]), outros = C.temas.filter(t => !C.resumos[t.id]);
-  const item = t => { const x = numeros(doTema(t.id)), n = C.cartoes.filter(c => c.n === t.id).length; return `<a href="#/tema/${t.id}"><span><b>${t.id}</b> <span class="leve">${esc(t.t)}</span></span><span class="pq leve num">${plural(x.total, 'questão', 'questões')}${n ? `, ${plural(n, 'cartão', 'cartões')}` : ''}</span></a>`; };
-  return `<h1>Conteúdo do edital</h1>
-  <section class="folha"><h2>Com resumo, questões e cartões</h2><div class="lista">${prontos.map(item).join('')}</div></section>
-  ${outros.length ? `<section class="folha"><h2>Com questões e cartões</h2><p class="leve">O resumo destes temas ainda não foi publicado.</p><div class="lista">${outros.map(item).join('')}</div></section>` : ''}`;
+  const nq = id => doTema(id).length, nc = id => C.cartoes.filter(c => c.n === id).length, normas = Object.keys(C.indice).length;
+  const item = t => `<details class="cap-t" data-t="${t.id}"><summary aria-label="Capítulos da ${t.id}"><a href="#/${C.indice[t.id] ? 'norma' : 'tema'}/${t.id}"><b>${t.id}</b> <span class="leve">${esc(t.t)}</span></a></summary>
+      <div class="atalhos">${atalho(`#/tema/${t.id}`, 'Resumo')}${C.indice[t.id] ? atalho(`#/norma/${t.id}`, 'Norma completa') : ''}${nq(t.id) ? `<button class="mini" data-a="treinarTema" data-t="${t.id}">${plural(nq(t.id), 'questão', 'questões')}</button>` : ''}${nc(t.id) ? atalho(`#/cartoes/${t.id}`, plural(nc(t.id), 'cartão', 'cartões')) : ''}</div>
+      <ul class="caps">${capitulos(t.id).map(c => `<li class="n${c.nivel}"><a href="${c.h}">${esc(c.t)}</a></li>`).join('')}</ul></details>`;
+  return `<h1>Índice do conteúdo</h1>
+  <section class="folha"><p>Abra qualquer assunto quando quiser, sem depender do cronograma. Toque no nome para abrir a norma, ou na seta para ver os capítulos.</p>
+    <p><label for="buscaIndice" class="pq leve">Buscar norma ou capítulo</label><input type="search" id="buscaIndice" class="busca" placeholder="Ex.: ergonomia, 35.5, escada" autocomplete="off"></p>
+    <div class="linha"><button class="bt simples" data-a="abrirIndice">Mostrar todos os capítulos</button></div><div id="indice">${C.temas.map(item).join('')}</div><p id="indiceVazio" hidden>Nenhum capítulo com essas palavras. Para procurar no texto, abra a norma completa e use a busca dela.</p></section>
+  ${normas ? `<section class="folha"><h2>Estudar sem internet</h2><p>${S.offline ? 'As normas já foram guardadas neste aparelho. Toque de novo para atualizar.' : `Guarde as ${normas} normas completas neste aparelho. São cerca de 3 MB.`}</p><div class="linha"><button class="bt" data-a="guardar">${S.offline ? 'Atualizar as normas guardadas' : 'Guardar as normas'}</button></div></section>` : ''}`;
+}
+const atalho = (h, t) => `<a class="mini" href="${h}">${esc(t)}</a>`;
+// Capítulos da norma completa; onde ela ainda não existe, os tópicos do resumo.
+const capitulos = id => C.indice[id] ? C.indice[id].map(([b, t, , nivel]) => ({ t, nivel, h: `#/norma/${id}/b${b}` }))
+  : (C.resumos[id] || '').split('\n').filter(l => l.startsWith('## ')).map((l, i) => ({ t: l.slice(3), nivel: 1, h: `#/tema/${id}/${i}` }));
+const semAcento = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+function filtrarIndice(v) {
+  const p = semAcento(v).split(/\s+/).filter(Boolean); let algum = false;
+  document.querySelectorAll('.cap-t').forEach(d => {
+    const bate = s => p.every(x => semAcento(s).includes(x)), tema = bate(d.querySelector('summary').textContent); let n = 0;
+    d.querySelectorAll('.caps li').forEach(l => { const ok = !p.length || tema || bate(d.dataset.t + ' ' + l.textContent); l.hidden = !ok; if (ok) n++; });
+    d.hidden = p.length > 0 && !tema && !n; d.open = p.length > 0 && !tema && n > 0; if (!d.hidden) algum = true;
+  });
+  $('#indiceVazio').hidden = algum;
 }
 function texto(md) {
   const f = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>'), out = [], L = md.split('\n');
@@ -251,14 +269,99 @@ function texto(md) {
   return out.join('');
 }
 const fonte = u => u.includes('fundacentro') ? 'da Fundacentro' : u.includes('bombeiros.pr') ? 'dos Bombeiros do Paraná' : u.includes('camara.leg') ? 'da Câmara dos Deputados' : 'do Ministério do Trabalho';
-function vTema(id) {
-  const t = C.temas.find(x => x.id === id); if (!t) return '<h1>Tema não encontrado</h1>';
-  const qs = doTema(id), n = numeros(qs), ct = C.cartoes.filter(c => c.n === id).length;
-  return `<div class="pilha"><p class="pq"><a href="#/conteudo">Conteúdo</a></p><h1>${t.id}: ${esc(t.t)}</h1>
+function topoTema(t, aba) {
+  const id = t.id, qs = doTema(id), n = numeros(qs), ct = C.cartoes.filter(c => c.n === id).length;
+  return `<div class="pilha"><p class="pq"><a href="#/conteudo">Índice do conteúdo</a></p><h1>${t.id}: ${esc(t.t)}</h1>
     <div class="linha">${bolhas(qs)}<span class="leve pq num">${n.feitas ? `${n.certas} certas de ${n.feitas} respondidas` : plural(n.total, 'questão disponível', 'questões disponíveis')}</span></div>
     <div class="linha"><button class="bt cheio" data-a="treinarTema" data-t="${id}" ${qs.length ? '' : 'disabled'}>Treinar ${plural(qs.length, 'questão', 'questões')}</button>${ct ? `<a class="bt" href="#/cartoes/${id}">Estudar ${plural(ct, 'cartão', 'cartões')}</a>` : ''}</div>${t.u ? `
-    <p class="pq"><a href="${esc(t.u)}" target="_blank" rel="noopener">Ler ${t.id === 'ECA' ? 'a lei completa' : 'a norma completa'} no site ${fonte(t.u)}</a></p>` : ''}</div>
+    <p class="pq"><a href="${esc(t.u)}" target="_blank" rel="noopener">${C.indice[id] ? 'Conferir no PDF oficial, no' : `Ler ${id === 'ECA' ? 'a lei completa' : 'a norma completa'} no`} site ${fonte(t.u)}</a></p>` : ''}</div>
+    ${C.indice[id] ? `<nav class="abas" aria-label="${id}"><a href="#/tema/${id}" ${aba === 'resumo' ? 'aria-current="page"' : ''}>Resumo</a><a href="#/norma/${id}" ${aba === 'norma' ? 'aria-current="page"' : ''}>Norma completa</a></nav>` : ''}`;
+}
+function vTema(id) {
+  const t = C.temas.find(x => x.id === id); if (!t) return '<h1>Tema não encontrado</h1>';
+  return `${topoTema(t, 'resumo')}
   <article class="folha texto">${C.resumos[id] ? texto(C.resumos[id]) : '<h2>Resumo ainda não publicado</h2><p>Enquanto isso, estude os cartões e treine as questões. Os dois indicam o item e a página da norma.</p>'}</article>`;
+}
+
+/* ---------- norma completa ---------- */
+let NORMAS = {};
+async function pegarNorma(id) {
+  if (NORMAS[id]) return NORMAS[id];
+  const r = await fetch(`dados/normas/${id}.json`, { cache: 'no-cache' }); if (!r.ok) throw Error(id);
+  return NORMAS[id] = await r.json();
+}
+const marcas = s => esc(s).replace(/\[\[(.):(.*?)\]\]/g, (_, k, t) => k === 's' ? `<s>${t}</s>` : k === 'm' ? `<small class="nota-n">${t}</small>` : k === '^' ? `<sup>${t}</sup>` : `<sub>${t}</sub>`);
+const linkItem = (id, ref, pag) => { const m = /\d+(?:\.\d+)+/.exec(ref); return C.indice[id] && (m || pag) ? ` <a href="#/norma/${id}/i${m ? m[0] : ''}@${pag || ''}">Ler na norma</a>` : ''; };
+function blocoHtml(b, i, id, ant) {
+  const pag = ant && b.p !== ant.p ? `<p class="pag">página ${b.p}</p>` : '', a = `id="b${i}"`;
+  if (b.k === 'tb') { const l = (c, g) => `<${g}${c[1] > 1 ? ` colspan="${c[1]}"` : ''}${c[2] > 1 ? ` rowspan="${c[2]}"` : ''}>${marcas(c[0])}</${g}>`; return `${pag}<div class="rola" ${a} tabindex="0"><table>${b.l.map((r, k) => `<tr>${r.map(c => l(c, k || b.cont ? 'td' : 'th')).join('')}</tr>`).join('')}</table></div>`; }
+  if (b.k === 'f') return `${pag}<div class="rola fig" ${a} tabindex="0"><img src="dados/normas/fig/${b.s}" loading="lazy" width="${b.w}" height="${b.h}" ${b.w > 520 ? 'class="larga"' : ''} alt="Figura ou quadro da página ${b.p} da ${id}"></div>`;
+  if (b.k[0] === 'h') return `${pag}<h${+b.k[1] + 1} ${a}>${marcas(b.x)}</h${+b.k[1] + 1}>`;
+  const cl = [b.k === 'a' && 'alinea', b.nv && 'nova-r'].filter(Boolean).join(' '), x = b.n && b.x.startsWith(b.n) ? `<b>${b.n}</b>${marcas(b.x.slice(b.n.length))}` : marcas(b.x);
+  return `${pag}<p ${a} ${cl ? `class="${cl}"` : ''}>${x}</p>`;
+}
+// Divide a norma em n partes de tamanho parecido, sempre cortando no começo de um capítulo.
+function parteDaNorma(id, j, n) {
+  const s = C.indice[id], T = s.length, tot = s.reduce((x, c) => x + c[2], 0), ini = []; let ac = 0, k = 0;
+  if (T <= n) for (let i = 0; i < n; i++) ini.push(Math.floor(i * T / n));
+  else for (let p = 0; p < n; p++) {
+    while (k < T - (n - p) && ac + s[k][2] / 2 < p * tot / n) ac += s[k++][2];
+    ini.push(k); ac += s[k++][2];
+  }
+  const a = ini[j - 1], z = Math.max(a, (ini[j] ?? T) - 1), curto = t => (/^(\d+(\.\d+)*)/.exec(t) || /^(anexo\s+(n[º°o.]*\s*)?\S+?)(?=[\s:,]|$)/i.exec(t) || [0, t.split(/[:(]/)[0].trim()])[1];
+  let ax = ''; const nome = i => { const t = curto(s[i][1]); if (s[i][3] === 1) return t; for (ax = '', i--; i >= 0; i--) if (s[i][3] === 1) { ax = curto(s[i][1]); break; } return ax ? `${ax}, item ${t}` : t; };
+  return { b0: s[a][0], b1: z + 1 < T ? s[z + 1][0] : Infinity, rot: a === z ? nome(a) : `${nome(a)} a ${nome(z)}` };
+}
+let naNorma = null; // norma e trecho que estão na tela, para só rolar quando o destino é o mesmo
+function vNorma(id, alvo = '') {
+  const t = C.temas.find(x => x.id === id); if (!t || !C.indice[id]) return vTema(id);
+  const N = NORMAS[id];
+  if (!N) {
+    const h = location.hash;
+    pegarNorma(id).then(() => location.hash === h && mostrar()).catch(() => { if (location.hash === h) tela.querySelector('.carregando').outerHTML = `<section class="folha"><h2>Não foi possível abrir a norma</h2><p>Ela ainda não está guardada neste aparelho e a internet não respondeu. O <a href="#/tema/${id}">resumo</a> continua disponível.</p></section>`; });
+    return topoTema(t, 'norma') + '<p class="carregando">Carregando a norma…</p>';
+  }
+  const m = /^p(\d+)-(\d+)$/.exec(alvo), P = m && +m[1] >= 1 && +m[1] <= +m[2] ? parteDaNorma(id, +m[1], +m[2]) : null;
+  const corpo = N.b.map((b, i) => !P || i >= P.b0 && i < P.b1 ? blocoHtml(b, i, id, N.b[i - 1]) : '').join('');
+  if (P) {
+    const tar = S.plano && cronograma().flatMap(d => d.tarefas).find(x => x.tema === id && x.volta === 1 && x.j === +m[1] && partesDe(x) === +m[2]), j = +m[1], n = +m[2];
+    return `${topoTema(t, 'norma')}<section class="folha hoje-n"><h2>${n > 1 ? `Parte ${j} de ${n}: ` : 'Conteúdo do dia: '}${esc(P.rot)}</h2><div class="atalhos">${atalho(`#/tema/${id}`, 'Resumo')}${j > 1 ? atalho(`#/norma/${id}/p${j - 1}-${n}`, 'Parte anterior') : ''}${j < n ? atalho(`#/norma/${id}/p${j + 1}-${n}`, 'Próxima parte') : ''}${atalho(`#/norma/${id}`, 'Norma inteira')}</div></section>
+      <article class="folha texto norma">${corpo}</article>
+      <section class="folha"><h2>Fim do conteúdo do dia</h2>${tar ? tarefaHtml(tar, false) : ''}<div class="linha"><button class="bt cheio" data-a="treinarTema" data-t="${id}" ${doTema(id).length ? '' : 'disabled'}>Treinar questões da ${id}</button><a class="bt" href="#/cartoes/${id}">Estudar cartões</a><a class="bt" href="#/plano">Voltar ao cronograma</a></div></section>`;
+  }
+  return `${topoTema(t, 'norma')}<section class="folha"><p><label for="buscaNorma" class="pq leve">Buscar palavra ou item na ${id}</label><input type="search" id="buscaNorma" class="busca" placeholder="Ex.: ${esc(C.indice[id].find(c => /^\d+\.\d/.test(c[1]))?.[1].split(' ')[0] || 'prazo')} ou uma palavra" autocomplete="off"></p><div id="achados" aria-live="polite"></div>
+    <details class="sumario"><summary><b>Capítulos</b></summary><ul class="caps">${capitulos(id).map(c => `<li class="n${c.nivel}"><a href="${c.h}">${esc(c.t)}</a></li>`).join('')}</ul></details>
+    <p class="pq leve">O texto riscado é a redação antiga, que não vale mais.${N.b.some(b => b.nv) ? ' Os trechos com barra azul são redação nova: confira a data em que passam a valer.' : ''} Figuras e quadros grandes são recortes do PDF oficial.</p></section>
+  <article class="folha texto norma" data-n="${id}">${corpo}</article><a class="bt subir" href="#/norma/${id}/topo">Capítulos</a>`;
+}
+function rolarPara(id, alvo) {
+  let el = null; const N = NORMAS[id], m = /^i([\d.]*)@(\d*)$/.exec(alvo || '');
+  if (m) {
+    const pg = +m[2], n = b => (b.n || '').replace(/\.$/, ''), velho = b => /^\S*\s*\[\[s:/.test(b.x);
+    const c = N.b.map((b, i) => ({ b, i, d: pg ? Math.abs(b.p - pg) : 0 })).filter(x => m[1] ? n(x.b) === m[1] : x.b.p === pg).sort((a, z) => a.d - z.d || (a.b.x ? velho(a.b) : 0) - (z.b.x ? velho(z.b) : 0));
+    const i = c.length ? c[0].i : N.b.findIndex(b => b.p >= pg); el = document.getElementById('b' + i);
+  } else if (/^b\d+$/.test(alvo || '')) el = document.getElementById(alvo);
+  if (alvo === 'topo') { const s = $('.sumario'); if (s) { s.open = true; s.scrollIntoView(); s.querySelector('summary').focus({ preventScroll: true }); } return true; }
+  if (!el) return false;
+  document.querySelectorAll('.alvo').forEach(x => x.classList.remove('alvo')); el.classList.add('alvo'); el.scrollIntoView({ block: 'start' }); return true;
+}
+function buscarNaNorma(id, v) {
+  const p = semAcento(v.trim()).split(/\s+/).filter(Boolean), out = $('#achados'); if (v.trim().length < 2) { out.innerHTML = ''; return; }
+  const limpo = b => (b.x || (b.l || []).flat().map(c => c[0]).join(' ')).replace(/\[\[.:|\]\]/g, '');
+  const num = /^\d+(\.\d+)*\.?$/.test(v.trim()) && v.trim().replace(/\.$/, '');
+  const r = NORMAS[id].b.map((b, i) => ({ b, i, t: limpo(b) })).filter(x => num && num.includes('.') ? (x.b.n || '').replace(/\.$/, '') === num || (x.b.n || '').startsWith(num + '.') : p.every(w => semAcento(x.t).includes(w)));
+  out.innerHTML = `<p class="pq leve">${r.length ? plural(r.length, 'trecho', 'trechos') : 'Nenhum trecho encontrado'}${r.length > 40 ? ', mostrando os 40 primeiros' : ''}</p><ul class="caps">${r.slice(0, 40).map(x => { const k = Math.max(0, (p.length ? semAcento(x.t).indexOf(p[0]) : 0) - 50), ini = num ? 0 : k; return `<li><a href="#/norma/${id}/b${x.i}">${ini ? '…' : ''}${esc(x.t.slice(ini, ini + 150))}${x.t.length > ini + 150 ? '…' : ''}</a> <span class="pq leve">p. ${x.b.p}</span></li>`; }).join('')}</ul>`;
+}
+async function guardarNormas(bt) {
+  if (!navigator.serviceWorker?.controller) return avisar('Feche o guia, abra de novo e tente outra vez. Este navegador ainda não ativou o uso sem internet.');
+  bt.disabled = true; let feito = 0;
+  try {
+    const ids = Object.keys(C.indice), N = await Promise.all(ids.map(pegarNorma)), figs = N.flatMap(n => n.b.filter(b => b.k === 'f').map(b => `dados/normas/fig/${b.s}`));
+    const fila = figs.slice(), um = async () => { for (let u; (u = fila.shift());) { const r = await fetch(u); if (!r.ok) throw Error(u); await r.blob(); bt.textContent = `Guardando: ${Math.round(100 * ++feito / figs.length)}%`; } };
+    await Promise.all([1, 2, 3, 4, 5, 6].map(um));
+    S.offline = versao; salvar(); avisar('Normas guardadas neste aparelho.');
+  } catch { avisar('Não foi possível guardar tudo. Verifique a internet e tente de novo.'); }
+  if (location.hash.startsWith('#/conteudo')) mostrar(true);
 }
 
 /* ---------- cartões (repetição espaçada) ---------- */
@@ -277,7 +380,7 @@ function vCartoes(tema) {
   }
   const p = passoDe(c), dif = PASSOS[Math.max(0, p)], fac = PASSOS[Math.min(PASSOS.length - 1, p + 2)];
   return `<div class="estreito"><div class="linha entre"><h1>Cartões</h1><span class="leve num">${plural(b.fila.length, 'restante', 'restantes')}</span><button class="bt" data-a="pdf" data-o="cartoes" data-t="${b.tema}">Exportar em PDF</button></div>${escolha}
-    <div class="cartao"><span class="pq leve">${c.n}</span><p class="p">${esc(c.f)}</p>${b.vira ? `<div class="r"><p>${esc(c.v)}</p><span class="fonte">${/^\d/.test(c.r) ? 'Item ' : ''}${esc(c.r)}${c.pag ? `, página ${c.pag}` : ''}</span></div>` : ''}</div>
+    <div class="cartao"><span class="pq leve">${c.n}</span><p class="p">${esc(c.f)}</p>${b.vira ? `<div class="r"><p>${esc(c.v)}</p><span class="fonte">${/^\d/.test(c.r) ? 'Item ' : ''}${esc(c.r)}${c.pag ? `, página ${c.pag}` : ''}${linkItem(c.n, c.r, c.pag)}</span></div>` : ''}</div>
     ${b.vira ? `<div class="graus"><button class="bt" data-a="grau" data-g="0">Errei<small>volta já</small></button><button class="bt" data-a="grau" data-g="1">Difícil<small>${plural(dif, 'dia', 'dias')}</small></button><button class="bt" data-a="grau" data-g="2">Sabia<small>${plural(fac, 'dia', 'dias')}</small></button></div>`
       : '<button class="bt cheio" data-a="virar">Mostrar resposta</button>'}</div>`;
 }
@@ -349,7 +452,15 @@ function textoTarefa(t) {
   }
   return t.j === 1 ? `estude o conteúdo${t.n === 1 ? ' e resolva as questões' : ''}` : t.j === t.n ? 'resolva as questões e reveja os erros' : `continue o conteúdo, parte ${t.j}`;
 }
-const tarefaHtml = t => `<label class="marcar"><input type="checkbox" data-a="feito" data-k="${esc(t.k)}" ${S.feitos[t.k] ? 'checked' : ''}><span>${t.tema ? `<a href="#/tema/${t.tema}">${t.tema}</a>${t.volta === 2 ? ' (2ª volta)' : ''}: ` : ''}${t.sim ? `<a href="#/questoes">${esc(t.tx)}</a>` : esc(textoTarefa(t))}</span></label>`;
+const partesDe = t => t.n === 1 ? 1 : t.n - 1; // o último dia de um tema fica para as questões
+function atalhosDe(t) {
+  if (t.sim) return atalho('#/questoes', 'Abrir simulado'); if (t.rev) return atalho('#/questoes', 'Refazer erradas') + atalho('#/cartoes', 'Cartões'); if (!t.tema) return atalho('#/cartoes', 'Cartões');
+  const id = t.tema, tem = C.indice[id], q = doTema(id).length ? `<button class="mini" data-a="treinarTema" data-t="${id}">Questões</button>` : '', res = atalho(`#/tema/${id}`, 'Resumo');
+  if (t.volta === 2) return q + res + (tem ? atalho(`#/norma/${id}`, 'Norma completa') : '');
+  if (t.n > 1 && t.j === t.n) return q + atalho(`#/cartoes/${id}`, 'Cartões') + res;
+  return (t.j === 1 || !tem ? res : '') + (tem ? atalho(`#/norma/${id}/p${t.j}-${partesDe(t)}`, `Norma: ${parteDaNorma(id, t.j, partesDe(t)).rot}`) : '') + (t.n === 1 ? q : '');
+}
+const tarefaHtml = (t, links = true) => `<div class="tarefa"><label class="marcar"><input type="checkbox" data-a="feito" data-k="${esc(t.k)}" ${S.feitos[t.k] ? 'checked' : ''}><span>${t.tema ? `<a href="#/tema/${t.tema}">${t.tema}</a>${t.volta === 2 ? ' (2ª volta)' : ''}: ` : ''}${t.sim ? `<a href="#/questoes">${esc(t.tx)}</a>` : esc(textoTarefa(t))}</span></label>${links ? `<div class="atalhos">${atalhosDe(t)}</div>` : ''}</div>`;
 function lerPlano(form) {
   const d = new FormData(form), a = S.plano || {};
   return { inicio: d.get('ini'), dias: d.getAll('dia').map(Number), voltas: +d.get('voltas'), pular: a.pular || [], pular2: a.pular2 || [] };
@@ -385,7 +496,7 @@ function vPlano(aba) {
   return `${abas}<section class="folha"><div class="linha entre"><p class="num"><b>${f} de ${tot.length}</b> tarefas concluídas</p><button class="bt simples" data-a="ajustarPlano">Mudar dias ou voltas</button></div><div class="trilho"><i style="width:${tot.length ? 100 * f / tot.length : 0}%"></i></div>
     ${duas ? `<div class="etapas">${periodos(v).map(x => { const ts = v.filter(d => d.etapa === x.e).flatMap(d => d.tarefas); return `<div><b>${ETAPAS[x.e]}</b><span class="leve num">${curta(x.ini)} a ${curta(x.fim)}<br>${ts.filter(t => S.feitos[t.k]).length} de ${ts.length} tarefas</span></div>`; }).join('')}</div>${S.plano.ordem2 || !v.some(d => d.etapa === 2) ? '' : '<p class="pq leve">Quando a 2ª volta começar, a ordem dos temas será refeita, do pior para o melhor acerto.</p>'}` : ''}
     ${atras ? `<div class="linha entre pega"><p>${plural(atras, 'tarefa ficou', 'tarefas ficaram')} para trás.</p><button class="bt" data-a="replanejar">Redistribuir a partir de hoje</button></div>` : ''}</section>
-  <section class="folha">${v.map(d => { const m = data(d.data).getMonth(), cab = m !== mes ? `<h2 class="mes">${MESES[m]}</h2>` : '', eta = duas && d.etapa !== etapa ? `<p class="etapa">${ETAPAS[d.etapa]}</p>` : ''; mes = m; etapa = d.etapa; return `${cab}${eta}<div class="dia ${d.data === h ? 'hoje' : d.data < h ? 'passou' : ''}"><span class="num">${curta(d.data)}${d.data === h ? '<br><b>hoje</b>' : ''}</span><div>${d.tarefas.map(tarefaHtml).join('')}</div></div>`; }).join('')}
+  <section class="folha">${v.map(d => { const m = data(d.data).getMonth(), cab = m !== mes ? `<h2 class="mes">${MESES[m]}</h2>` : '', eta = duas && d.etapa !== etapa ? `<p class="etapa">${ETAPAS[d.etapa]}</p>` : ''; mes = m; etapa = d.etapa; return `${cab}${eta}<div class="dia ${d.data === h ? 'hoje' : d.data < h ? 'passou' : ''}"><span class="num">${curta(d.data)}${d.data === h ? '<br><b>hoje</b>' : ''}</span><div>${d.tarefas.map(t => tarefaHtml(t)).join('')}</div></div>`; }).join('')}
   <div class="dia"><b class="num">dom, 11/04</b><b>Prova objetiva, às 14h</b></div></section>`;
 }
 const DATAS = [
@@ -458,19 +569,28 @@ function gerarPdf() {
 /* ---------- navegação e eventos ---------- */
 const ir = h => { if (location.hash === h) mostrar(); else location.hash = h; };
 function mostrar(manter) {
-  const [, r = 'inicio', arg] = location.hash.split('/');
-  const V = { inicio: vInicio, questoes: vQuestoes, bloco: vBloco, correcao: vCorrecao, conteudo: vConteudo, tema: vTema, cartoes: vCartoes, plano: vPlano, pdf: vPdf };
+  const [, r = 'inicio', arg, arg2] = location.hash.split('/'), trecho = arg2 && decodeURIComponent(arg2);
+  const vista = r === 'norma' ? `${arg}|${/^p\d/.test(trecho || '') ? trecho : ''}|${!!NORMAS[arg]}` : null;
+  if (vista && vista === naNorma && !manter && trecho && rolarPara(arg, trecho)) return;
+  if (!manter && telaAtual) memoria[telaAtual] = { y: scrollY, d: [...tela.querySelectorAll('details')].map(x => x.open) };
+  const volta = !manter && veioDaNorma && memoria[location.hash];
+  const V = { inicio: vInicio, questoes: vQuestoes, bloco: vBloco, correcao: vCorrecao, conteudo: vConteudo, tema: vTema, norma: vNorma, cartoes: vCartoes, plano: vPlano, pdf: vPdf };
   if (r !== 'cartoes') baralho = null;
   if (document.body.classList.contains('com-papel')) { $('#papel').innerHTML = ''; document.body.classList.remove('com-papel'); document.title = TITULO; }
   document.body.classList.toggle('em-bloco', r === 'bloco' && !!S.atual);
   fixarOrdem();
-  const html = (V[r] || vInicio)(arg && decodeURIComponent(arg));
+  const html = (V[r] || vInicio)(arg && decodeURIComponent(arg), trecho);
   if (html === '') return;
-  tela.innerHTML = html;
-  const ativo = { bloco: 'questoes', correcao: 'questoes', pdf: 'questoes', tema: 'conteudo' }[r] || r;
+  tela.innerHTML = html; naNorma = vista; telaAtual = location.hash; veioDaNorma = r === 'norma' || r === 'tema';
+  const ativo = { bloco: 'questoes', correcao: 'questoes', pdf: 'questoes', tema: 'conteudo', norma: 'conteudo' }[r] || r;
   document.querySelectorAll('.menu a').forEach(a => a.getAttribute('href') === '#/' + ativo ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
-  if (!manter) { scrollTo(0, 0); tela.focus({ preventScroll: true }); }
+  if (manter) return;
+  scrollTo(0, 0); tela.focus({ preventScroll: true });
+  if (r === 'norma' && NORMAS[arg] && trecho) rolarPara(arg, trecho);
+  else if (r === 'tema' && trecho) tela.querySelectorAll('.texto h2')[+trecho]?.scrollIntoView();
+  else if (volta && r !== 'norma') { tela.querySelectorAll('details').forEach((x, i) => { if (volta.d[i] !== undefined) x.open = volta.d[i]; }); scrollTo(0, volta.y); } // volta ao ponto de onde saiu
 }
+let telaAtual = '', veioDaNorma = false; const memoria = {};
 const refoca = (sel) => { mostrar(true); document.querySelector(sel)?.focus({ preventScroll: true }); };
 function andar(p) { const b = S.atual; b.pos = Math.max(0, Math.min(b.ids.length - 1, p)); salvar(); mostrar(); }
 function responder(i) { const b = S.atual, id = b.ids[b.pos]; if (b.resp[id] === i) delete b.resp[id]; else b.resp[id] = i; salvar(); refoca(`.alt[data-i="${i}"]`); }
@@ -485,6 +605,8 @@ const ACOES = {
   todosCartoes: () => { const t = baralho.tema; baralho.fila = embaralhar(C.cartoes.filter(c => t ? c.n === t : S.cartoes[c.id])); mostrar(); },
   maisCartoes: () => { baralho.fila = embaralhar(ineditos()).slice(0, NOVOS_DIA); mostrar(); },
   ajustarPlano: () => { ajustando = true; mostrar(); }, cancelarPlano: () => { ajustando = false; mostrar(); },
+  guardar: e => guardarNormas(e),
+  abrirIndice: e => { const d = [...document.querySelectorAll('.cap-t:not([hidden])')], abrir = d.some(x => !x.open); d.forEach(x => { x.open = abrir; }); e.textContent = abrir ? 'Esconder os capítulos' : 'Mostrar todos os capítulos'; },
   replanejar: () => {
 const p = S.plano, partes = { 1: {}, 2: {} };
     cronograma().forEach(d => d.tarefas.forEach(t => { if (t.tema) (partes[t.volta][t.tema] ||= []).push(!!S.feitos[t.k]); }));
@@ -494,6 +616,11 @@ const p = S.plano, partes = { 1: {}, 2: {} };
   }
 };
 document.addEventListener('click', e => { const el = e.target.closest('button[data-a]'); if (el) ACOES[el.dataset.a]?.(el); });
+let tBusca;
+document.addEventListener('input', e => {
+  if (e.target.id === 'buscaIndice') filtrarIndice(e.target.value);
+  if (e.target.id === 'buscaNorma') { clearTimeout(tBusca); tBusca = setTimeout(() => { const a = $('.norma[data-n]'); if (a) buscarNaNorma(a.dataset.n, e.target.value); }, 180); }
+});
 document.addEventListener('change', e => {
   const el = e.target, a = el.dataset.a;
   if (a === 'feito' || a === 'check') { const o = a === 'feito' ? S.feitos : S.check; if (el.checked) o[el.dataset.k] = 1; else delete o[el.dataset.k]; salvar(); if (a === 'feito') refoca(`[data-k="${CSS.escape(el.dataset.k)}"]`); }
