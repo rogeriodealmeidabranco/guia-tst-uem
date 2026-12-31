@@ -23,6 +23,7 @@ async function carregar(primeira) {
     const novas = q.total - (S.total || 0);
     avisar(novas > 0 ? `Banco atualizado: ${plural(novas, 'questão nova', 'questões novas')}.` : 'Conteúdo atualizado.');
   }
+  if (S.versao !== versao) migrarFeitos();
   S.versao = versao; S.total = q.total; salvar();
   return !primeira;
 }
@@ -406,16 +407,39 @@ let cacheC = null;
 function repartir(temas, dias, volta) {
   const T = temas.length, D = dias.length; if (!T || !D) return;
   const soma = temas.reduce((s, t) => s + t.p, 0), suf = volta === 2 ? '@2' : '';
-  const por = (d, t, j, n) => d.tarefas.push({ k: `${t.id}#${j}/${n}${suf}`, tema: t.id, volta, j, n });
+  // l = dias de leitura. Tema com "dias" em temas.json é lido nesse número de dias, no mínimo; nos outros, o último dia fica só para as questões.
+  const quer = t => volta === 1 && t.dias || 1, leitura = (t, n) => n > quer(t) ? n - 1 : n;
+  const por = (d, t, j, n) => d.tarefas.push({ k: `${t.id}#${j}/${n}${suf}`, tema: t.id, volta, j, n, l: leitura(t, n) });
   if (D >= T) {
     const extra = D - T, cota = temas.map(t => ({ t, n: 1 + Math.floor(extra * t.p / soma), r: extra * t.p / soma % 1 }));
     let falta = D - cota.reduce((s, c) => s + c.n, 0), i = 0;
     for (const c of cota.slice().sort((a, b) => b.r - a.r)) if (falta-- > 0) c.n++;
-    for (const c of cota) for (let j = 1; j <= c.n; j++) por(dias[i++], c.t, j, c.n);
+    for (const c of cota) while (c.n < quer(c.t)) {          // pega um dia emprestado do tema mais leve que tenha sobra
+      const d = cota.filter(x => x !== c && x.n > 1 && x.n > quer(x.t) && x.t.p < c.t.p).sort((a, b) => a.t.p - b.t.p || b.n - a.n)[0];
+      if (!d) break; d.n--; c.n++;
+    }
+    for (const c of cota) {                                  // sem sobra: as partes dividem o dia com os temas seguintes
+      const n = Math.max(c.n, quer(c.t)); for (let j = 1; j <= n; j++) por(dias[Math.min(i + j - 1, D - 1)], c.t, j, n);
+      i += c.n;
+    }
   } else {
     let ac = 0, ant = -1;
-    temas.forEach((t, k) => { ant = Math.max(D - T + k, Math.min(ant + 1, Math.floor(ac / soma * D))); por(dias[ant], t, 1, 1); ac += t.p; });
+    temas.forEach((t, k) => { ant = Math.max(D - T + k, Math.min(ant + 1, Math.floor(ac / soma * D))); for (let j = 1, n = quer(t); j <= n; j++) por(dias[Math.min(ant + j - 1, D - 1)], t, j, n); ac += t.p; });
   }
+}
+// Quando a divisão de um tema muda, leva para as partes novas o que já estava marcado nas antigas.
+function migrarFeitos() {
+  if (!S.plano) return;
+  const velhas = {}, novas = cronograma().flatMap(d => d.tarefas).filter(t => t.tema), certas = new Set(novas.map(t => t.k));
+  for (const k of Object.keys(S.feitos)) { const m = /^(.+)#(\d+)\/(\d+)(@2)?$/.exec(k); if (m && !certas.has(k)) (velhas[m[1] + (m[4] || '')] ||= []).push({ k, j: +m[2], n: +m[3] }); }
+  for (const t of novas) {
+    const v = velhas[t.tema + (t.volta === 2 ? '@2' : '')]; if (!v || S.feitos[t.k]) continue;
+    const a = (t.j - 1) / t.l, b = t.j / t.l; let lido = 0;
+    for (const x of v) { const l = Math.max(1, x.n - 1); if (x.j <= l) lido += Math.max(0, Math.min(b, x.j / l) - Math.max(a, (x.j - 1) / l)); }
+    const leu = t.j > t.l || lido >= .75 * (b - a), fim = t.j < t.n || v.some(x => x.j === x.n);
+    if (leu && fim) S.feitos[t.k] = 1;
+  }
+  Object.values(velhas).flat().forEach(x => { if (novas.some(t => x.k.startsWith(t.tema + '#'))) delete S.feitos[x.k]; });
 }
 function cronograma(p = S.plano) {
   const k = JSON.stringify(p) + versao;
@@ -458,15 +482,15 @@ function textoTarefa(t) {
     return !n.feitas ? 'resolva as questões e estude o conteúdo' : n.pct < 60 ? `refaça as questões e reestude o tema inteiro (acerto de ${n.pct}%)`
       : n.pct <= 80 ? `refaça as questões e reveja só os itens errados (acerto de ${n.pct}%)` : `basta refazer as questões (acerto de ${n.pct}%)`;
   }
-  return t.j === 1 ? `estude o conteúdo${t.n === 1 ? ' e resolva as questões' : ''}` : t.j === t.n ? 'resolva as questões e reveja os erros' : `continue o conteúdo, parte ${t.j}`;
+  return t.j === 1 ? `estude o conteúdo${t.n === 1 ? ' e resolva as questões' : ''}` : t.j > t.l ? 'resolva as questões e reveja os erros' : t.j === t.n ? 'termine o conteúdo e resolva as questões' : `continue o conteúdo, parte ${t.j}`;
 }
-const partesDe = t => t.n === 1 ? 1 : t.n - 1; // o último dia de um tema fica para as questões
+const partesDe = t => t.l;
 function atalhosDe(t) {
   if (t.sim) return atalho('#/questoes', 'Abrir simulado'); if (t.rev) return atalho('#/questoes', 'Refazer erradas') + atalho('#/cartoes', 'Cartões'); if (!t.tema) return atalho('#/cartoes', 'Cartões');
   const id = t.tema, tem = C.indice[id], q = doTema(id).length ? `<button class="mini" data-a="treinarTema" data-t="${id}">Questões</button>` : '', res = atalho(`#/tema/${id}`, 'Resumo');
   if (t.volta === 2) return q + res + (tem ? atalho(`#/norma/${id}`, nomeInteira(id)) : '');
-  if (t.n > 1 && t.j === t.n) return q + atalho(`#/cartoes/${id}`, 'Cartões') + res;
-  return (t.j === 1 || !tem ? res : '') + (tem ? atalho(`#/norma/${id}/p${t.j}-${partesDe(t)}`, `${id === 'ECA' ? 'Lei' : 'Norma'}: ${parteDaNorma(id, t.j, partesDe(t)).rot}`) : '') + (t.n === 1 ? q : '');
+  if (t.j > t.l) return q + atalho(`#/cartoes/${id}`, 'Cartões') + res;
+  return (t.j === 1 || !tem ? res : '') + (tem ? atalho(`#/norma/${id}/p${t.j}-${partesDe(t)}`, `${id === 'ECA' ? 'Lei' : 'Norma'}: ${parteDaNorma(id, t.j, partesDe(t)).rot}`) : '') + (t.j === t.n ? q : '');
 }
 const tarefaHtml = (t, links = true) => `<div class="tarefa"><label class="marcar"><input type="checkbox" data-a="feito" data-k="${esc(t.k)}" ${S.feitos[t.k] ? 'checked' : ''}><span>${t.tema ? `<a href="#/tema/${t.tema}">${t.tema}</a>${t.volta === 2 ? ' (2ª volta)' : ''}: ` : ''}${t.sim ? `<a href="#/questoes">${esc(t.tx)}</a>` : esc(textoTarefa(t))}</span></label>${links ? `<div class="atalhos">${atalhosDe(t)}</div>` : ''}</div>`;
 function lerPlano(form) {
