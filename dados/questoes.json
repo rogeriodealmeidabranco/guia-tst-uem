@@ -1,0 +1,3424 @@
+{
+"versao": "202612311734",
+"total": 100,
+"questoes": [
+{
+"norma": "NR-01",
+"ref": "1.4.1",
+"enunciado": "Uma indústria identificou exposição dos trabalhadores a um agente químico e discute quais medidas de prevenção implantar. Considerando a ordem de prioridade fixada na NR-01 (Disposições Gerais e Gerenciamento de Riscos Ocupacionais), numere as medidas a seguir de 1 (primeira) a 4 (última) e assinale a alternativa com a sequência correta, de cima para baixo.",
+"itens": [
+"( ) Adoção de medidas de proteção individual.",
+"( ) Minimização e controle dos fatores de risco com medidas de proteção coletiva.",
+"( ) Eliminação dos fatores de risco.",
+"( ) Minimização e controle dos fatores de risco com medidas administrativas ou de organização do trabalho."
+],
+"pagina": 2,
+"lote": "lote-01a",
+"id": "01a-001",
+"alternativas": [
+{
+"t": "4, 1, 2, 3.",
+"c": "Coloca a proteção coletiva antes da eliminação do fator de risco, que é sempre a primeira opção."
+},
+{
+"t": "3, 2, 1, 4.",
+"c": "Põe a proteção individual antes das medidas administrativas. O EPI é a última barreira."
+},
+{
+"t": "4, 2, 1, 3.",
+"c": "A ordem da norma é: eliminar o fator de risco; proteção coletiva; medidas administrativas ou de organização do trabalho; e, por último, proteção individual."
+},
+{
+"t": "4, 3, 1, 2.",
+"c": "Inverte proteção coletiva e medidas administrativas. A proteção coletiva vem antes."
+},
+{
+"t": "1, 2, 3, 4.",
+"c": "Trata o EPI como primeira medida, o oposto do que a norma estabelece."
+}
+],
+"correta": 2
+},
+{
+"norma": "NR-01",
+"ref": "1.5.4.4.6",
+"enunciado": "Uma organização possui certificação em sistema de gestão de segurança e saúde no trabalho e não registrou, no período, acidente, mudança de processo, alteração legal ou solicitação de revisão. Nessa condição, segundo a NR-01, a avaliação de riscos, que é um processo contínuo, deve ser revista no prazo de até",
+"pagina": 7,
+"lote": "lote-01a",
+"id": "01a-002",
+"alternativas": [
+{
+"t": "3 (três) anos.",
+"c": "A regra geral é a revisão a cada dois anos; para organizações com certificação em sistema de gestão de SST, o prazo pode chegar a três anos (item 1.5.4.4.6.1)."
+},
+{
+"t": "5 (cinco) anos.",
+"c": "Prazo inexistente para essa revisão. Não confunda com prazos de guarda de documentos de outras NRs."
+},
+{
+"t": "1 (um) ano.",
+"c": "A NR-01 não prevê revisão anual obrigatória da avaliação de riscos."
+},
+{
+"t": "2 (dois) anos, sem possibilidade de ampliação.",
+"c": "Dois anos é a regra geral, mas a certificação em gestão de SST permite até três anos."
+},
+{
+"t": "4 (quatro) anos.",
+"c": "Prazo inexistente na norma. O limite, mesmo com certificação, é de três anos."
+}
+],
+"correta": 0
+},
+{
+"norma": "NR-01",
+"ref": "1.5.4.4.2",
+"enunciado": "Sobre a avaliação de riscos ocupacionais prevista na NR-01, analise as afirmativas a seguir e assinale a alternativa correta.",
+"afirmativas": [
+{
+"n": "I",
+"t": "O nível de risco ocupacional é determinado pela combinação da severidade das possíveis lesões ou agravos à saúde com a probabilidade ou chance de sua ocorrência.",
+"v": true,
+"c": "Verdadeira. É a combinação severidade e probabilidade (item 1.5.4.4.2)."
+},
+{
+"n": "II",
+"t": "A gradação da severidade deve considerar a probabilidade de falha das medidas de prevenção implementadas.",
+"v": false,
+"c": "Falsa. A severidade considera a magnitude das consequências (item 1.5.4.4.4). As medidas de prevenção entram na gradação da probabilidade."
+},
+{
+"n": "III",
+"t": "Quando um mesmo perigo puder gerar mais de uma consequência, deve ser selecionada aquela de maior magnitude.",
+"v": true,
+"c": "Verdadeira. Prevalece a consequência de maior severidade (item 1.5.4.4.4.1)."
+},
+{
+"n": "IV",
+"t": "Os critérios de severidade e probabilidade podem ser aplicados pela organização sem registro documental.",
+"v": false,
+"c": "Falsa. A organização deve detalhar em documento os critérios das gradações, os níveis de risco, a classificação e a tomada de decisão."
+}
+],
+"pagina": 7,
+"lote": "lote-01a",
+"id": "01a-003",
+"alternativas": [
+{
+"t": "Apenas as afirmativas I, II e III estão corretas.",
+"c": "Inclui a II, que é falsa."
+},
+{
+"t": "Apenas as afirmativas I e II estão corretas.",
+"c": "Inclui a II, que é falsa e deixa de fora a III, que é verdadeira."
+},
+{
+"t": "Apenas as afirmativas I, III e IV estão corretas.",
+"c": "Inclui a IV, que é falsa."
+},
+{
+"t": "Apenas as afirmativas II e IV estão corretas.",
+"c": "Inclui a II e IV, que são falsas e deixa de fora a I e III, que são verdadeiras."
+},
+{
+"t": "Apenas as afirmativas I e III estão corretas.",
+"c": "Reúne exatamente as afirmativas verdadeiras."
+}
+],
+"correta": 4
+},
+{
+"norma": "NR-01",
+"ref": "1.5.7.3.3.1",
+"enunciado": "Quanto à documentação do Programa de Gerenciamento de Riscos (PGR), assinale a alternativa incorreta.",
+"pagina": 11,
+"lote": "lote-01a",
+"id": "01a-004",
+"alternativas": [
+{
+"t": "Os documentos integrantes do PGR devem ser elaborados sob a responsabilidade da organização, datados e assinados.",
+"c": "Afirmação certa: item 1.5.7.2."
+},
+{
+"t": "O histórico das atualizações do inventário de riscos deve ser mantido por um período mínimo de 5 (cinco) anos.",
+"c": "É a afirmação errada. O histórico das atualizações deve ser mantido por, no mínimo, 20 anos ou pelo período estabelecido em normatização específica."
+},
+{
+"t": "Os documentos do PGR devem estar sempre disponíveis aos trabalhadores interessados ou seus representantes e à Inspeção do Trabalho.",
+"c": "Afirmação certa: item 1.5.7.2.1."
+},
+{
+"t": "O inventário de riscos ocupacionais deve ser mantido atualizado.",
+"c": "Afirmação certa: item 1.5.7.3.3."
+},
+{
+"t": "O PGR deve conter, no mínimo, o inventário de riscos e o plano de ação.",
+"c": "Afirmação certa: são os dois documentos mínimos do PGR (item 1.5.7.1)."
+}
+],
+"correta": 1
+},
+{
+"norma": "NR-01",
+"ref": "1.7.1.2.3",
+"enunciado": "Um trabalhador retornou às atividades depois de 190 dias de afastamento. O setor de segurança discute a necessidade de treinamento e a carga horária a cumprir. De acordo com a NR-01, assinale a alternativa correta.",
+"pagina": 12,
+"lote": "lote-01a",
+"id": "01a-005",
+"alternativas": [
+{
+"t": "Não é devido treinamento, salvo se o afastamento tiver decorrido de acidente grave.",
+"c": "O retorno após mais de 180 dias basta. Acidente grave ou fatal é outra hipótese, independente."
+},
+{
+"t": "É devido treinamento periódico, cuja carga horária é sempre a metade da inicial.",
+"c": "O periódico segue a periodicidade da NR ou a definida pelo empregador, e a NR-01 não fixa \"metade da carga\"."
+},
+{
+"t": "Não é devido treinamento, porque a NR-01 só o exige após afastamento superior a 1 (um) ano.",
+"c": "O gatilho é o afastamento superior a 180 dias, não um ano."
+},
+{
+"t": "É devido treinamento eventual, com carga horária, prazo e conteúdo que atendam à situação que o motivou.",
+"c": "O afastamento superior a 180 dias é uma das hipóteses de treinamento eventual, e a carga horária é definida pela situação que o motivou (item 1.7.1.2.3.1)."
+},
+{
+"t": "É devido treinamento inicial, com a mesma carga horária exigida na admissão.",
+"c": "O treinamento inicial ocorre antes de o trabalhador iniciar suas funções. O retorno de afastamento gera treinamento eventual."
+}
+],
+"correta": 3
+},
+{
+"norma": "NR-01",
+"ref": "1.7.6",
+"enunciado": "Sobre o aproveitamento de conteúdos de treinamentos ministrados na mesma organização, assinale a alternativa incorreta.",
+"pagina": 13,
+"lote": "lote-01a",
+"id": "01a-006",
+"alternativas": [
+{
+"t": "O certificado deve mencionar o conteúdo e a data de realização do treinamento aproveitado.",
+"c": "Afirmação certa: item 1.7.6.1."
+},
+{
+"t": "A validade do novo treinamento passa a considerar a data do treinamento mais recente dentre os aproveitados.",
+"c": "É a afirmação errada. Vale a data do treinamento mais antigo aproveitado (item 1.7.6.1.1)."
+},
+{
+"t": "Não havendo periodicidade estabelecida em NR, o treinamento anterior deve ter sido ministrado há menos de 2 (dois) anos.",
+"c": "Afirmação certa: item 1.7.6, alínea \"b\"."
+},
+{
+"t": "O conteúdo e a carga horária requeridos no novo treinamento devem estar compreendidos no treinamento anterior.",
+"c": "Afirmação certa: item 1.7.6, alínea \"a\"."
+},
+{
+"t": "O aproveitamento deve ser validado pelo responsável técnico do treinamento.",
+"c": "Afirmação certa: item 1.7.6, alínea \"c\"."
+}
+],
+"correta": 1
+},
+{
+"norma": "NR-01",
+"ref": "1.8.4",
+"enunciado": "A respeito do tratamento diferenciado conferido ao Microempreendedor Individual (MEI), à Microempresa (ME) e à Empresa de Pequeno Porte (EPP), analise as afirmativas a seguir e assinale a alternativa correta.",
+"afirmativas": [
+{
+"n": "I",
+"t": "O MEI está dispensado de elaborar o PGR, mas a organização que o contrata deve incluí-lo em suas ações de prevenção quando ele atuar em suas dependências.",
+"v": true,
+"c": "Verdadeira. A dispensa não alcança a contratante do MEI (item 1.8.1.1)."
+},
+{
+"n": "II",
+"t": "A ME de grau de risco 3 sem exposição a agentes físicos, químicos e biológicos pode ser dispensada do PGR, desde que preste a declaração digital.",
+"v": false,
+"c": "Falsa. A dispensa do PGR só alcança ME e EPP de graus de risco 1 e 2 (item 1.8.4)."
+},
+{
+"n": "III",
+"t": "A dispensa do PCMSO desobriga a empresa da realização dos exames médicos, mantida apenas a emissão do ASO.",
+"v": false,
+"c": "Falsa. A dispensa do PCMSO não desobriga dos exames médicos nem da emissão do ASO."
+},
+{
+"n": "IV",
+"t": "Para a dispensa do PCMSO, exige-se também a não identificação de riscos relacionados a fatores ergonômicos.",
+"v": true,
+"c": "Verdadeira. No PCMSO a condição é mais ampla que no PGR: inclui os fatores ergonômicos (item 1.8.6)."
+}
+],
+"pagina": 14,
+"lote": "lote-01a",
+"id": "01a-007",
+"alternativas": [
+{
+"t": "Apenas as afirmativas I e II estão corretas.",
+"c": "Inclui a II, que é falsa e deixa de fora a IV, que é verdadeira."
+},
+{
+"t": "Apenas as afirmativas III e IV estão corretas.",
+"c": "Inclui a III, que é falsa e deixa de fora a I, que é verdadeira."
+},
+{
+"t": "Apenas as afirmativas I, II e IV estão corretas.",
+"c": "Inclui a II, que é falsa."
+},
+{
+"t": "Apenas as afirmativas I e IV estão corretas.",
+"c": "Reúne exatamente as afirmativas verdadeiras."
+},
+{
+"t": "Apenas as afirmativas II e III estão corretas.",
+"c": "Inclui a II e III, que são falsas e deixa de fora a I e IV, que são verdadeiras."
+}
+],
+"correta": 3
+},
+{
+"norma": "NR-01",
+"ref": "1.4.1.1",
+"enunciado": "Com vistas à prevenção e ao combate ao assédio sexual e às demais formas de violência no trabalho, a NR-01 impõe medidas às organizações obrigadas a constituir CIPA. Entre elas está a realização de ações de capacitação, orientação e sensibilização dos empregados de todos os níveis hierárquicos, no mínimo, a cada",
+"pagina": 3,
+"lote": "lote-01a",
+"id": "01a-008",
+"alternativas": [
+{
+"t": "3 (três) meses.",
+"c": "Periodicidade inexistente na norma para essa ação."
+},
+{
+"t": "6 (seis) meses.",
+"c": "Não há exigência semestral. O mínimo é a cada 12 meses."
+},
+{
+"t": "24 (vinte e quatro) meses.",
+"c": "Excede o intervalo máximo. Dois anos é o prazo da revisão da avaliação de riscos, não dessa capacitação."
+},
+{
+"t": "mandato da CIPA, no ato da posse dos seus membros.",
+"c": "A ação não se vincula à posse nem se limita aos membros da CIPA: alcança empregados de todos os níveis."
+},
+{
+"t": "12 (doze) meses.",
+"c": "A periodicidade mínima é de 12 meses, em formatos acessíveis e com máxima efetividade (item 1.4.1.1, alínea \"c\")."
+}
+],
+"correta": 4
+},
+{
+"norma": "NR-01",
+"ref": "1.5.3.1.4",
+"enunciado": "Durante auditoria do gerenciamento de riscos ocupacionais (GRO) de uma empresa de teleatendimento, o auditor registrou as constatações a seguir. Assinale a alternativa cuja prática está em desacordo com a NR-01.",
+"pagina": 5,
+"lote": "lote-01a",
+"id": "01a-009",
+"alternativas": [
+{
+"t": "O PGR é atendido por sistema de gestão que cumpre as exigências da NR-01.",
+"c": "Prática regular: o PGR pode ser atendido por sistemas de gestão, desde que cumpram as exigências da norma."
+},
+{
+"t": "O plano de ação contém cronograma, com responsáveis, formas de acompanhamento e aferição de resultados.",
+"c": "Prática regular: item 1.5.5.2.2."
+},
+{
+"t": "Os fatores de risco psicossociais relacionados ao trabalho foram excluídos do GRO, sob o argumento de que são tratados apenas no PCMSO.",
+"c": "É a prática irregular. O GRO deve abranger os riscos ergonômicos, incluindo os fatores de risco psicossociais relacionados ao trabalho."
+},
+{
+"t": "Os exercícios simulados de emergência seguem a periodicidade definida no próprio procedimento de resposta a emergências, com geração de evidências.",
+"c": "Prática regular: itens 1.5.6.3 e 1.5.6.3.1."
+},
+{
+"t": "O PGR foi implementado por setor, dentro do mesmo estabelecimento.",
+"c": "Prática regular: o PGR é por estabelecimento e, a critério da organização, pode ser por unidade operacional, setor ou atividade."
+}
+],
+"correta": 2
+},
+{
+"norma": "NR-04",
+"ref": "Anexo II (Quadro de dimensionamento)",
+"enunciado": "Um estabelecimento industrial, que não é serviço de saúde, enquadra-se no grau de risco 3 e possui 1.200 empregados. De acordo com o Anexo II da NR-04, o Serviço Especializado em Segurança e Medicina do Trabalho (SESMT) desse estabelecimento deve ter, no mínimo,",
+"pagina": 30,
+"lote": "lote-01a",
+"id": "01a-010",
+"alternativas": [
+{
+"t": "4 técnicos de segurança do trabalho, 1 engenheiro de segurança do trabalho, 1 auxiliar ou técnico de enfermagem do trabalho e 1 médico do trabalho.",
+"c": "Na faixa de 1.001 a 2.000 empregados, grau de risco 3, o quadro exige 4 técnicos, 1 engenheiro, 1 auxiliar/técnico de enfermagem e 1 médico. O empregador pode optar por enfermeiro do trabalho em tempo parcial no lugar do auxiliar/técnico."
+},
+{
+"t": "5 técnicos de segurança do trabalho, 1 engenheiro de segurança do trabalho, 1 auxiliar ou técnico de enfermagem do trabalho e 1 médico do trabalho.",
+"c": "Cinco técnicos nessa faixa é o quadro do grau de risco 4."
+},
+{
+"t": "6 técnicos de segurança do trabalho, 1 engenheiro de segurança do trabalho, 1 auxiliar ou técnico de enfermagem do trabalho, 1 enfermeiro do trabalho e 1 médico do trabalho.",
+"c": "Seis técnicos só são exigidos, no grau de risco 3, na faixa de 2.001 a 3.500 empregados."
+},
+{
+"t": "3 técnicos de segurança do trabalho, 1 engenheiro de segurança do trabalho em tempo parcial e 1 médico do trabalho em tempo parcial.",
+"c": "É o quadro do grau de risco 3 para a faixa de 501 a 1.000 empregados."
+},
+{
+"t": "2 técnicos de segurança do trabalho, 1 engenheiro de segurança do trabalho e 1 enfermeiro do trabalho.",
+"c": "Dois técnicos correspondem à faixa de 251 a 500 empregados no grau de risco 3, que não exige os demais profissionais."
+}
+],
+"correta": 0
+},
+{
+"norma": "NR-04",
+"ref": "4.5.1",
+"enunciado": "Uma empresa tem como atividade econômica principal, no CNPJ, comércio de grau de risco 2. No estabelecimento, porém, a atividade que ocupa o maior número de trabalhadores é a fabricação, de grau de risco 3. Para dimensionar o SESMT, segundo a NR-04, deve-se considerar o grau de risco",
+"pagina": 4,
+"lote": "lote-01a",
+"id": "01a-011",
+"alternativas": [
+{
+"t": "2, porque prevalece sempre a atividade principal constante do CNPJ.",
+"c": "A atividade principal não prevalece por si só; compara-se com a preponderante e adota-se o maior grau."
+},
+{
+"t": "obtido pela média entre as duas atividades, arredondada para o inteiro superior.",
+"c": "Não existe cálculo de média de grau de risco na NR-04."
+},
+{
+"t": "2, porque, havendo divergência, adota-se o menor grau entre as duas atividades.",
+"c": "É o contrário: adota-se o maior."
+},
+{
+"t": "3, por ser o maior entre a atividade econômica principal e a atividade econômica preponderante no estabelecimento.",
+"c": "O dimensionamento usa o maior grau de risco entre a atividade principal e a preponderante (a que ocupa o maior número de trabalhadores)."
+},
+{
+"t": "3, porque prevalece sempre a atividade preponderante, ainda que tenha grau de risco menor.",
+"c": "O resultado coincide, mas a regra está errada: se a preponderante tivesse grau menor, valeria o da principal."
+}
+],
+"correta": 3
+},
+{
+"norma": "NR-04",
+"ref": "4.3.7",
+"enunciado": "Acerca da jornada e das condições de atuação dos profissionais integrantes do SESMT, assinale a alternativa incorreta.",
+"pagina": 3,
+"lote": "lote-01a",
+"id": "01a-012",
+"alternativas": [
+{
+"t": "O SESMT deve ser coordenado por um dos profissionais integrantes do próprio serviço.",
+"c": "Afirmação certa: item 4.3.4."
+},
+{
+"t": "O engenheiro de segurança do trabalho contratado em tempo parcial deve dedicar, no mínimo, 20 (vinte) horas semanais ao SESMT.",
+"c": "É a afirmação errada. Em tempo parcial, engenheiro, médico e enfermeiro devem dedicar no mínimo 15 horas semanais; em tempo integral, 30 horas."
+},
+{
+"t": "É vedado aos profissionais do SESMT o exercício de atividades que não façam parte de suas atribuições durante o horário de atuação nesse serviço.",
+"c": "Afirmação certa: item 4.3.8."
+},
+{
+"t": "O médico do trabalho em tempo integral deve dedicar, no mínimo, 30 (trinta) horas semanais às atividades do SESMT.",
+"c": "Afirmação certa: item 4.3.7."
+},
+{
+"t": "O técnico de segurança do trabalho deve dedicar 44 (quarenta e quatro) horas por semana às atividades do SESMT.",
+"c": "Afirmação certa: item 4.3.5, observada a legislação aplicável."
+}
+],
+"correta": 1
+},
+{
+"norma": "NR-04",
+"ref": "4.4.5",
+"enunciado": "Duas empresas de mesma atividade econômica, localizadas em municípios limítrofes que pertencem a estados diferentes, pretendem constituir um único SESMT compartilhado. Conforme a NR-04, essa constituição é",
+"pagina": 4,
+"lote": "lote-01a",
+"id": "01a-013",
+"alternativas": [
+{
+"t": "possível, pois a norma admite o SESMT compartilhado entre organizações de mesma atividade econômica situadas em municípios limítrofes, ainda que em diferentes unidades da Federação.",
+"c": "O item 4.4.5 permite expressamente o compartilhamento em municípios limítrofes, mesmo em estados diferentes."
+},
+{
+"t": "possível somente se ambas forem de grau de risco 1 ou 2.",
+"c": "A NR-04 não condiciona o compartilhamento ao grau de risco 1 ou 2."
+},
+{
+"t": "possível somente na modalidade de SESMT estadual.",
+"c": "O SESMT estadual é outra modalidade, destinada a estabelecimentos da própria organização na mesma unidade da Federação."
+},
+{
+"t": "vedada, pois o SESMT compartilhado exige que os estabelecimentos estejam no mesmo município.",
+"c": "A norma admite o mesmo município ou municípios limítrofes."
+},
+{
+"t": "vedada, pois o compartilhamento só é admitido dentro da mesma unidade da Federação.",
+"c": "A própria norma ressalva \"ainda que em diferentes unidades da Federação\"."
+}
+],
+"correta": 0
+},
+{
+"norma": "NR-04",
+"ref": "4.3.1",
+"enunciado": "Compete aos profissionais integrantes do SESMT, conforme a NR-04 (Serviços Especializados em Segurança e em Medicina do Trabalho), exceto",
+"pagina": 2,
+"lote": "lote-01a",
+"id": "01a-014",
+"alternativas": [
+{
+"t": "acompanhar a implementação do plano de ação do PGR.",
+"c": "É competência prevista no item 4.3.1."
+},
+{
+"t": "conduzir ou acompanhar as investigações dos acidentes e das doenças relacionadas ao trabalho.",
+"c": "É competência prevista no item 4.3.1."
+},
+{
+"t": "elaborar ou participar da elaboração do inventário de riscos.",
+"c": "É competência prevista no item 4.3.1."
+},
+{
+"t": "propor, imediatamente, a interrupção das atividades quando constatadas condições ou situações de trabalho associadas a grave e iminente risco.",
+"c": "É competência prevista no item 4.3.1."
+},
+{
+"t": "constituir e presidir a CIPA do estabelecimento, conduzindo suas reuniões ordinárias.",
+"c": "Não é competência do SESMT. A CIPA é constituída pela organização, que designa o presidente; o SESMT mantém interação permanente com ela."
+}
+],
+"correta": 4
+},
+{
+"norma": "NR-05",
+"ref": "5.5.4",
+"enunciado": "Na eleição da CIPA de uma empresa com 300 empregados, apenas 120 votaram no dia previsto. Segundo a NR-05, a comissão eleitoral deve",
+"pagina": 5,
+"lote": "lote-01a",
+"id": "01a-015",
+"alternativas": [
+{
+"t": "deixar de apurar os votos e reabrir o período de inscrição de candidatos por 15 (quinze) dias corridos.",
+"c": "A baixa participação não reabre inscrições. Quinze dias é o período mínimo de inscrição do processo original."
+},
+{
+"t": "prorrogar a votação para o dia subsequente, que será válida com qualquer número de participantes.",
+"c": "\"Qualquer número\" só se aplica à segunda prorrogação, se no segundo dia não se alcançar 1/3."
+},
+{
+"t": "deixar de apurar os votos e prorrogar a votação para o dia subsequente, que será válida com a participação de, no mínimo, 1/3 (um terço) dos empregados.",
+"c": "120 de 300 são 40%, menos que 50%. Não há apuração, a votação continua no dia seguinte com os votos já registrados e passa a valer com 1/3 de participação."
+},
+{
+"t": "anular os votos registrados e convocar nova eleição no prazo de 10 (dez) dias.",
+"c": "Os votos já registrados são computados. O prazo de 10 dias é da anulação da votação determinada pela inspeção do trabalho."
+},
+{
+"t": "apurar os votos normalmente, pois a participação superou 1/3 (um terço) dos empregados.",
+"c": "A regra de 1/3 só vale no segundo dia. No primeiro, exige-se participação de cinquenta por cento."
+}
+],
+"correta": 2
+},
+{
+"norma": "NR-05",
+"ref": "5.5.3",
+"enunciado": "Sobre os prazos do processo eleitoral da CIPA, analise as afirmativas a seguir e assinale a alternativa correta.",
+"afirmativas": [
+{
+"n": "I",
+"t": "A eleição dos novos representantes dos empregados deve ser convocada no prazo mínimo de 30 (trinta) dias antes do término do mandato em curso.",
+"v": false,
+"c": "Falsa. A convocação deve ocorrer no mínimo 60 dias antes do término do mandato (item 5.5.1)."
+},
+{
+"n": "II",
+"t": "O período mínimo de inscrição dos candidatos é de 15 (quinze) dias corridos.",
+"v": true,
+"c": "Verdadeira. Item 5.5.3, alínea \"b\"."
+},
+{
+"n": "III",
+"t": "A eleição deve ser realizada no prazo mínimo de 30 (trinta) dias antes do término do mandato da CIPA, quando houver.",
+"v": true,
+"c": "Verdadeira. Os 30 dias são da realização da eleição; os 60, da convocação."
+},
+{
+"n": "IV",
+"t": "É garantido o emprego a todos os empregados inscritos até um ano após a eleição.",
+"v": false,
+"c": "Falsa. Para os inscritos, a garantia vai até a eleição. O prazo de um ano após o mandato é dos eleitos para cargo de direção da CIPA."
+}
+],
+"pagina": 5,
+"lote": "lote-01a",
+"id": "01a-016",
+"alternativas": [
+{
+"t": "Apenas as afirmativas II, III e IV estão corretas.",
+"c": "Inclui a IV, que é falsa."
+},
+{
+"t": "Apenas as afirmativas II e III estão corretas.",
+"c": "Reúne exatamente as afirmativas verdadeiras."
+},
+{
+"t": "Apenas as afirmativas I, II e III estão corretas.",
+"c": "Inclui a I, que é falsa."
+},
+{
+"t": "Apenas as afirmativas I e IV estão corretas.",
+"c": "Inclui a I e IV, que são falsas e deixa de fora a II e III, que são verdadeiras."
+},
+{
+"t": "Apenas as afirmativas I e II estão corretas.",
+"c": "Inclui a I, que é falsa e deixa de fora a III, que é verdadeira."
+}
+],
+"correta": 1
+},
+{
+"norma": "NR-05",
+"ref": "5.7.4",
+"enunciado": "Uma construtora enquadrada no grau de risco 3 vai treinar os membros da CIPA. De acordo com a NR-05, a carga horária mínima do treinamento e a parcela mínima presencial são, respectivamente,",
+"pagina": 8,
+"lote": "lote-01a",
+"id": "01a-017",
+"alternativas": [
+{
+"t": "8 (oito) horas e nenhuma hora presencial obrigatória.",
+"c": "É a regra do grau de risco 1, cujo treinamento pode ser feito integralmente a distância."
+},
+{
+"t": "12 (doze) horas e 4 (quatro) horas.",
+"c": "É a regra do grau de risco 2."
+},
+{
+"t": "16 (dezesseis) horas e 4 (quatro) horas.",
+"c": "A carga total está certa, mas a parcela presencial do grau 3 é de 8 horas. Quatro horas é do grau 2."
+},
+{
+"t": "16 (dezesseis) horas e 8 (oito) horas.",
+"c": "Grau de risco 3: 16 horas no total, sendo no mínimo 8 presenciais."
+},
+{
+"t": "20 (vinte) horas e 8 (oito) horas.",
+"c": "Vinte horas é a carga do grau de risco 4."
+}
+],
+"correta": 3
+},
+{
+"norma": "NR-05",
+"ref": "5.6.6",
+"enunciado": "Quanto ao funcionamento da CIPA, assinale a alternativa correta.",
+"pagina": 6,
+"lote": "lote-01a",
+"id": "01a-018",
+"alternativas": [
+{
+"t": "O membro titular perde o mandato quando faltar a mais de 4 (quatro) reuniões ordinárias sem justificativa, sendo substituído por suplente.",
+"c": "É a regra do item 5.6.6: \"mais de quatro\" faltas, em reuniões ordinárias e sem justificativa."
+},
+{
+"t": "O mandato dos membros eleitos é de 2 (dois) anos, vedada a reeleição.",
+"c": "O mandato é de um ano, permitida uma reeleição."
+},
+{
+"t": "As reuniões extraordinárias só podem ser convocadas pelo presidente da comissão.",
+"c": "Cabem também por solicitação de uma das representações e na ocorrência de acidente grave ou fatal."
+},
+{
+"t": "O membro titular perde o mandato quando faltar a mais de 2 (duas) reuniões ordinárias consecutivas, ainda que justificadas.",
+"c": "O número é mais de quatro, e só contam faltas sem justificativa. A norma não exige que sejam consecutivas."
+},
+{
+"t": "As reuniões ordinárias são trimestrais nas microempresas e empresas de pequeno porte de graus de risco 1 e 2.",
+"c": "Para essas empresas as reuniões podem ser bimestrais, não trimestrais."
+}
+],
+"correta": 0
+},
+{
+"norma": "NR-05",
+"ref": "5.4.12",
+"enunciado": "A respeito das garantias e da constituição da CIPA, assinale a alternativa incorreta.",
+"pagina": 4,
+"lote": "lote-01a",
+"id": "01a-019",
+"alternativas": [
+{
+"t": "O MEI está dispensado de nomear representante para auxiliar na execução das ações de prevenção.",
+"c": "Afirmação certa: item 5.4.13.2."
+},
+{
+"t": "O empregador designa, entre seus representantes, o presidente da CIPA, e os representantes eleitos dos empregados escolhem, entre os titulares, o vice-presidente.",
+"c": "Afirmação certa: item 5.4.5."
+},
+{
+"t": "Os representantes dos empregados são eleitos em escrutínio secreto, do qual participam os interessados independentemente de filiação sindical.",
+"c": "Afirmação certa: item 5.4.4."
+},
+{
+"t": "A CIPA não pode ter seu número de representantes reduzido nem ser desativada antes do término do mandato, ainda que haja redução do número de empregados, exceto no caso de encerramento das atividades do estabelecimento.",
+"c": "Afirmação certa: item 5.4.10."
+},
+{
+"t": "É vedada a dispensa arbitrária ou sem justa causa do empregado eleito para cargo de direção da CIPA, desde a posse até 1 (um) ano após o final do mandato.",
+"c": "É a afirmação errada. A proteção começa no registro da candidatura, e não na posse."
+}
+],
+"correta": 4
+},
+{
+"norma": "NR-05",
+"ref": "5.5.7",
+"enunciado": "Encerrada a apuração da eleição da CIPA, dois candidatos ficaram empatados na disputa pela última vaga de titular. Conforme a NR-05, assumirá o candidato que",
+"pagina": 6,
+"lote": "lote-01a",
+"id": "01a-020",
+"alternativas": [
+{
+"t": "tiver maior tempo de serviço na organização, somados todos os estabelecimentos.",
+"c": "O critério se limita ao estabelecimento onde ocorre a eleição."
+},
+{
+"t": "tiver maior idade.",
+"c": "Idade é desempate comum em concursos, mas não na eleição da CIPA."
+},
+{
+"t": "tiver maior tempo de serviço no estabelecimento.",
+"c": "O critério de desempate é o tempo de serviço no estabelecimento, e não na empresa como um todo."
+},
+{
+"t": "já tiver sido membro da CIPA em mandato anterior.",
+"c": "Experiência anterior não é critério de desempate."
+},
+{
+"t": "for escolhido por sorteio realizado pela comissão eleitoral.",
+"c": "Não há previsão de sorteio."
+}
+],
+"correta": 2
+},
+{
+"norma": "NR-05",
+"ref": "5.8.2",
+"enunciado": "Uma empresa de limpeza, contratada para prestar serviços a terceiros, mantém 8 empregados no estabelecimento da contratante não está obrigada a constituir CIPA própria ali e não tem, nesse local, membro de CIPA centralizada. Segundo a NR-05, ela deve",
+"pagina": 9,
+"lote": "lote-01a",
+"id": "01a-021",
+"alternativas": [
+{
+"t": "integrar seus empregados à CIPA da contratante, com direito a pelo menos uma vaga de titular.",
+"c": "A norma prevê integração das ações e participação, não reserva de vaga de titular na CIPA da contratante."
+},
+{
+"t": "eleger um representante por voto secreto, com estabilidade idêntica à dos membros eleitos da CIPA.",
+"c": "O representante é nomeado, não eleito. A estabilidade é do empregado eleito para cargo de direção da CIPA."
+},
+{
+"t": "nomear um representante para cumprir os objetivos da norma, pois possui 5 (cinco) ou mais empregados no estabelecimento da contratante.",
+"c": "O item 5.8.2 exige a nomeação de representante quando houver cinco ou mais empregados no estabelecimento da contratante."
+},
+{
+"t": "ficar dispensada de qualquer providência, pois a obrigação só surge a partir de 20 (vinte) empregados.",
+"c": "O limite que dispara a nomeação do representante é de cinco empregados."
+},
+{
+"t": "transferir integralmente a obrigação à contratante, que nomeará o representante.",
+"c": "A nomeação cabe à própria contratada."
+}
+],
+"correta": 2
+},
+{
+"norma": "NR-06",
+"ref": "6.5.1",
+"enunciado": "Conforme a NR-06 (Equipamentos de Proteção Individual), cabe à organização, quanto ao EPI, exceto",
+"pagina": 2,
+"lote": "lote-01a",
+"id": "01a-022",
+"alternativas": [
+{
+"t": "substituir imediatamente, quando danificado ou extraviado.",
+"c": "É dever da organização: item 6.5.1."
+},
+{
+"t": "fornecer ao empregado, gratuitamente, EPI adequado ao risco, em perfeito estado de conservação e funcionamento.",
+"c": "É dever da organização: item 6.5.1."
+},
+{
+"t": "exigir o seu uso.",
+"c": "É dever da organização: item 6.5.1."
+},
+{
+"t": "responsabilizar-se pela limpeza, guarda e conservação cotidianas do equipamento fornecido ao trabalhador.",
+"c": "É a exceção: a limpeza, a guarda e a conservação são responsabilidade do trabalhador (item 6.6.1). À organização cabem a higienização e a manutenção periódica, quando aplicáveis."
+},
+{
+"t": "registrar o seu fornecimento ao empregado, podendo ser adotados livros, fichas ou sistema eletrônico, inclusive biométrico.",
+"c": "É dever da organização: item 6.5.1."
+}
+],
+"correta": 3
+},
+{
+"norma": "NR-06",
+"ref": "6.9.2.1",
+"enunciado": "Uma empresa possui em estoque respiradores comprados quando o Certificado de Aprovação (CA) era válido. O CA venceu, mas o prazo de validade informado pelo fabricante para o equipamento ainda não terminou. De acordo com a NR-06, o uso desses respiradores",
+"pagina": 5,
+"lote": "lote-01a",
+"id": "01a-023",
+"alternativas": [
+{
+"t": "é permitido por, no máximo, 90 (noventa) dias após o vencimento do CA.",
+"c": "Prazo inexistente na norma."
+},
+{
+"t": "é permitido, pois, após a aquisição do EPI com CA válido, deve ser observada a validade do próprio equipamento informada pelo fabricante.",
+"c": "O CA válido é exigido na comercialização. Depois da aquisição, controla-se o prazo de validade do equipamento."
+},
+{
+"t": "é permitido somente com nova autorização do órgão de inspeção do trabalho.",
+"c": "Não há exigência de autorização para o uso nessa condição."
+},
+{
+"t": "depende da renovação do CA pela própria empresa usuária, junto ao fabricante.",
+"c": "O CA é do fabricante ou importador, que cuida de sua renovação; não é obrigação do usuário."
+},
+{
+"t": "é proibido, pois o vencimento do CA torna o equipamento imediatamente impróprio para uso.",
+"c": "Confunde a validade do CA com a validade do equipamento."
+}
+],
+"correta": 1
+},
+{
+"norma": "NR-06",
+"ref": "6.9.3",
+"enunciado": "Todo EPI deve apresentar marcações indeléveis, legíveis e visíveis. Segundo a NR-06, essas marcações devem conter",
+"pagina": 5,
+"lote": "lote-01a",
+"id": "01a-024",
+"alternativas": [
+{
+"t": "o nome comercial da empresa fabricante ou do importador, o lote de fabricação e o número do CA.",
+"c": "São as três marcações do item 6.9.3."
+},
+{
+"t": "o nome do responsável técnico, o lote de fabricação e o número do CA.",
+"c": "O nome do responsável técnico não é exigido."
+},
+{
+"t": "o nome comercial da empresa fabricante, a data de validade do CA e o número do CNPJ.",
+"c": "A validade do CA e o CNPJ não integram as marcações obrigatórias."
+},
+{
+"t": "o número do laudo de ensaio, o nome do laboratório e o número do CA.",
+"c": "Laudo e laboratório fazem parte da obtenção do CA, não da marcação do EPI."
+},
+{
+"t": "o número do CA, a data de entrega ao trabalhador e o lote de fabricação.",
+"c": "A data de entrega é dado do registro de fornecimento, feito pela organização."
+}
+],
+"correta": 0
+},
+{
+"norma": "NR-06",
+"ref": "6.5.2",
+"enunciado": "Sobre a seleção do EPI, analise as afirmativas a seguir e assinale a alternativa correta.",
+"afirmativas": [
+{
+"n": "I",
+"t": "A seleção deve considerar a atividade exercida e as medidas de prevenção em função dos perigos identificados e dos riscos ocupacionais avaliados.",
+"v": true,
+"c": "Verdadeira. Item 6.5.2."
+},
+{
+"n": "II",
+"t": "Quando houver SESMT, a seleção deve ser realizada com a participação desse serviço, após ouvidos empregados usuários e a CIPA ou o nomeado.",
+"v": true,
+"c": "Verdadeira. Item 6.5.2.2."
+},
+{
+"n": "III",
+"t": "A seleção do EPI pode ser feita verbalmente, sem registro, quando se tratar de equipamento de uso rotineiro.",
+"v": false,
+"c": "Falsa. A seleção deve ser registrada, podendo integrar o PGR (item 6.5.2.1)."
+},
+{
+"n": "IV",
+"t": "A seleção deve levar em conta a adequação do equipamento ao empregado e o conforto oferecido, segundo avaliação do conjunto de empregados.",
+"v": true,
+"c": "Verdadeira. Também está entre os critérios do item 6.5.2."
+}
+],
+"pagina": 3,
+"lote": "lote-01a",
+"id": "01a-025",
+"alternativas": [
+{
+"t": "Apenas as afirmativas I, III e IV estão corretas.",
+"c": "Inclui a III, que é falsa e deixa de fora a II, que é verdadeira."
+},
+{
+"t": "Todas as afirmativas estão corretas.",
+"c": "Inclui a III, que é falsa."
+},
+{
+"t": "Apenas as afirmativas I e II estão corretas.",
+"c": "Deixa de fora a IV, que é verdadeira."
+},
+{
+"t": "Apenas as afirmativas II e III estão corretas.",
+"c": "Inclui a III, que é falsa e deixa de fora a I e IV, que são verdadeiras."
+},
+{
+"t": "Apenas as afirmativas I, II e IV estão corretas.",
+"c": "Reúne exatamente as afirmativas verdadeiras."
+}
+],
+"correta": 4
+},
+{
+"norma": "NR-06",
+"ref": "6.5.4",
+"enunciado": "Um empregado que usa óculos com lentes corretivas passará a trabalhar em área que exige proteção ocular. Conforme a NR-06, a organização deve",
+"pagina": 4,
+"lote": "lote-01a",
+"id": "01a-026",
+"alternativas": [
+{
+"t": "dispensar a proteção ocular, pois os óculos corretivos já constituem barreira suficiente.",
+"c": "Óculos corretivos comuns não são EPI e não têm CA."
+},
+{
+"t": "fornecer os óculos de segurança e descontar do salário o custo das lentes corretivas.",
+"c": "Não cabe transferir custo ao empregado."
+},
+{
+"t": "fornecer, sem ônus para o empregado, óculos de segurança de sobrepor aos corretivos ou solução equivalente que garanta a proteção.",
+"c": "A norma trata da compatibilidade entre proteção ocular e correção visual e assegura a solução sem custo ao empregado, inclusive com sobreposição."
+},
+{
+"t": "exigir que o empregado providencie, às próprias custas, óculos de segurança com grau.",
+"c": "A proteção é fornecida sem ônus para o empregado."
+},
+{
+"t": "remanejar obrigatoriamente o empregado, por incompatibilidade com a função.",
+"c": "A norma dá solução técnica; não determina remanejamento."
+}
+],
+"correta": 2
+},
+{
+"norma": "NR-06",
+"ref": "6.7.2",
+"enunciado": "Ao fornecer EPI que requer orientação específica, a organização promoveu treinamento e distribuiu material informativo. Segundo a NR-06, as informações prestadas ao trabalhador devem abranger, entre outras, as listadas a seguir, com exceção",
+"pagina": 4,
+"lote": "lote-01a",
+"id": "01a-027",
+"alternativas": [
+{
+"t": "do risco ocupacional contra o qual o EPI oferece proteção.",
+"c": "Está entre as informações obrigatórias."
+},
+{
+"t": "do custo de reposição do equipamento, para fins de eventual ressarcimento.",
+"c": "Não integra as informações obrigatórias do item 6.7.2."
+},
+{
+"t": "da forma adequada de uso e ajuste.",
+"c": "Está entre as informações obrigatórias."
+},
+{
+"t": "da descrição do equipamento e de seus componentes.",
+"c": "Está entre as informações obrigatórias."
+},
+{
+"t": "das restrições e limitações de proteção.",
+"c": "Está entre as informações obrigatórias."
+}
+],
+"correta": 1
+},
+{
+"norma": "NR-07",
+"ref": "7.5.11",
+"enunciado": "Uma empresa de grau de risco 3 demitirá um empregado cujo exame clínico ocupacional mais recente foi feito há 100 dias. De acordo com a NR-07 (Programa de Controle Médico de Saúde Ocupacional), o exame clínico demissional",
+"pagina": 4,
+"lote": "lote-01a",
+"id": "01a-028",
+"alternativas": [
+{
+"t": "é obrigatório, pois, nos graus de risco 3 e 4, a dispensa só cabe se o exame mais recente tiver sido realizado há menos de 90 (noventa) dias.",
+"c": "Nos graus 3 e 4 o limite para dispensa é menos de 90 dias; com 100 dias o exame é devido, em até 10 dias contados do término do contrato."
+},
+{
+"t": "é obrigatório e deve ser realizado em até 30 (trinta) dias contados do término do contrato.",
+"c": "O exame é obrigatório, mas o prazo é de até 10 dias."
+},
+{
+"t": "é dispensável, pois o exame mais recente foi realizado há menos de 135 (cento e trinta e cinco) dias.",
+"c": "O limite de 135 dias é dos graus de risco 1 e 2."
+},
+{
+"t": "é dispensável, pois o exame periódico de até 6 (seis) meses substitui o demissional em qualquer grau de risco.",
+"c": "Não existe essa regra."
+},
+{
+"t": "é obrigatório em qualquer hipótese, pois a norma não admite a sua dispensa.",
+"c": "A norma admite a dispensa conforme o grau de risco e a data do último exame."
+}
+],
+"correta": 0
+},
+{
+"norma": "NR-07",
+"ref": "7.5.9",
+"enunciado": "Quanto aos exames médicos ocupacionais previstos na NR-07, assinale a alternativa correta.",
+"pagina": 4,
+"lote": "lote-01a",
+"id": "01a-029",
+"alternativas": [
+{
+"t": "O exame de retorno ao trabalho é exigido após afastamento superior a 15 (quinze) dias, por qualquer motivo.",
+"c": "Quinze dias é referência previdenciária. Para o exame de retorno são 30 dias ou mais, por doença ou acidente."
+},
+{
+"t": "O exame de mudança de risco ocupacional deve ser realizado em até 10 (dez) dias após a data da mudança.",
+"c": "Deve ser realizado antes da data da mudança."
+},
+{
+"t": "O exame clínico periódico dos empregados não expostos e sem doença crônica deve ser anual.",
+"c": "Para esses empregados a periodicidade é a cada dois anos. Anual é a dos expostos e dos portadores de doenças crônicas."
+},
+{
+"t": "O exame admissional pode ser realizado até 10 (dez) dias após o início das atividades.",
+"c": "Deve ser feito antes que o empregado assuma suas atividades."
+},
+{
+"t": "O exame de retorno ao trabalho deve ocorrer antes que o empregado reassuma suas funções, quando ausente por período igual ou superior a 30 (trinta) dias por motivo de doença ou acidente.",
+"c": "É a regra do item 7.5.9: igual ou superior a 30 dias, por doença ou acidente, ocupacional ou não."
+}
+],
+"correta": 4
+},
+{
+"norma": "NR-07",
+"ref": "7.6.1.1",
+"enunciado": "Sobre a documentação do PCMSO, analise as afirmativas a seguir e assinale a alternativa correta.",
+"afirmativas": [
+{
+"n": "I",
+"t": "O prontuário do empregado deve ser mantido, no mínimo, por 20 (vinte) anos após o seu desligamento, exceto em caso de previsão diversa nos Anexos da norma.",
+"v": true,
+"c": "Verdadeira. Item 7.6.1.1."
+},
+{
+"n": "II",
+"t": "Para os expostos a substâncias químicas cancerígenas, o prontuário deve ser mantido por período mínimo de 40 (quarenta) anos após o desligamento.",
+"v": true,
+"c": "Verdadeira. É uma das previsões diversas, do Anexo V."
+},
+{
+"n": "III",
+"t": "O relatório analítico do PCMSO deve ser elaborado a cada dois anos, pelo médico examinador.",
+"v": false,
+"c": "Falsa. É anual e cabe ao médico responsável pelo PCMSO (item 7.6.2)."
+},
+{
+"n": "IV",
+"t": "Organizações de graus de risco 1 e 2 com até 25 empregados podem elaborar relatório analítico simplificado.",
+"v": true,
+"c": "Verdadeira. Nos graus 3 e 4 o limite é de até 10 empregados (item 7.6.6)."
+}
+],
+"pagina": 6,
+"lote": "lote-01a",
+"id": "01a-030",
+"alternativas": [
+{
+"t": "Apenas as afirmativas I, III e IV estão corretas.",
+"c": "Inclui a III, que é falsa e deixa de fora a II, que é verdadeira."
+},
+{
+"t": "Apenas as afirmativas II e III estão corretas.",
+"c": "Inclui a III, que é falsa e deixa de fora a I e IV, que são verdadeiras."
+},
+{
+"t": "Todas as afirmativas estão corretas.",
+"c": "Inclui a III, que é falsa."
+},
+{
+"t": "Apenas as afirmativas I, II e IV estão corretas.",
+"c": "Reúne exatamente as afirmativas verdadeiras."
+},
+{
+"t": "Apenas as afirmativas I e II estão corretas.",
+"c": "Deixa de fora a IV, que é verdadeira."
+}
+],
+"correta": 3
+},
+{
+"norma": "NR-07",
+"ref": "Anexo II (Controle da exposição a níveis de pressão sonora elevados), item 3.4",
+"enunciado": "Um operador será submetido a exame audiométrico tonal de referência. Conforme o Anexo II da NR-07, o repouso auditivo que deve preceder esse exame é de, no mínimo,",
+"pagina": 15,
+"lote": "lote-01a",
+"id": "01a-031",
+"alternativas": [
+{
+"t": "8 (oito) horas.",
+"c": "Corresponde à jornada de trabalho, não ao repouso auditivo."
+},
+{
+"t": "11 (onze) horas.",
+"c": "É o intervalo mínimo entre jornadas da CLT, distrator frequente."
+},
+{
+"t": "12 (doze) horas.",
+"c": "Valor não previsto no Anexo II."
+},
+{
+"t": "14 (quatorze) horas.",
+"c": "O empregado deve permanecer em repouso auditivo por, no mínimo, 14 horas até o momento do exame."
+},
+{
+"t": "24 (vinte e quatro) horas.",
+"c": "Valor não previsto para o repouso auditivo."
+}
+],
+"correta": 3
+},
+{
+"norma": "NR-08",
+"ref": "8.3.3.4",
+"enunciado": "Conforme a NR-08 (Edificações), as edificações devem atender a requisitos técnicos mínimos para garantir segurança e conforto aos que nelas trabalham. Assinale a alternativa correta.",
+"pagina": 2,
+"lote": "lote-01a",
+"id": "01a-032",
+"alternativas": [
+{
+"t": "As coberturas são dispensadas de proteção contra chuvas nos locais com atividade exclusivamente diurna.",
+"c": "As coberturas devem assegurar proteção contra as chuvas, sem essa exceção."
+},
+{
+"t": "As edificações dos locais de trabalho devem ser projetadas e construídas de modo a evitar insolação excessiva ou falta de insolação.",
+"c": "É a redação do item 8.3.3.4: a norma quer evitar os dois extremos."
+},
+{
+"t": "Os locais de trabalho devem ter pé-direito mínimo de 3 (três) metros, qualquer que seja a legislação municipal.",
+"c": "A norma não fixa mais altura única: remete à legislação municipal e a condições de conforto, segurança e salubridade."
+},
+{
+"t": "As aberturas nos pisos e nas paredes podem permanecer sem proteção quando sinalizadas.",
+"c": "Devem ser protegidas de forma a impedir queda de pessoas ou objetos; só sinalizar não basta."
+},
+{
+"t": "Os pisos dos locais de trabalho podem apresentar pequenas saliências ou depressões, desde que demarcadas.",
+"c": "Os pisos não devem apresentar saliências nem depressões que prejudiquem a circulação ou a movimentação."
+}
+],
+"correta": 1
+},
+{
+"norma": "NR-09",
+"ref": "9.6.1",
+"enunciado": "Enquanto não estabelecidos os Anexos da NR-09 para todos os agentes, a norma define, para fins de medidas de prevenção, o nível de ação para agentes químicos e para o ruído. Esses níveis correspondem, respectivamente, a",
+"pagina": 3,
+"lote": "lote-01a",
+"id": "01a-033",
+"alternativas": [
+{
+"t": "metade dos limites de tolerância e o dobro da dose.",
+"c": "A segunda parte está invertida: nível de ação antecede o limite, então é metade da dose."
+},
+{
+"t": "metade dos limites de tolerância e 85 dB(A), qualquer que seja o tempo de exposição.",
+"c": "85 dB(A) é o limite para 8 horas; o nível de ação para ruído é expresso em dose."
+},
+{
+"t": "metade dos limites de tolerância e metade da dose.",
+"c": "Para agentes químicos, metade dos limites de tolerância; para ruído, metade da dose (dose superior a 50%)."
+},
+{
+"t": "um terço dos limites de tolerância e metade da dose.",
+"c": "Para químicos a fração é metade, não um terço."
+},
+{
+"t": "valor igual aos limites de tolerância e metade da dose.",
+"c": "O nível de ação é inferior ao limite, justamente para agir antes de ultrapassá-lo."
+}
+],
+"correta": 2
+},
+{
+"norma": "NR-09",
+"ref": "9.4.2",
+"enunciado": "Segundo a NR-09 (Avaliação e Controle das Exposições Ocupacionais a Agentes Físicos, Químicos e Biológicos), analise as afirmativas a seguir, relativas à avaliação das exposições. Assinale a alternativa correta.",
+"afirmativas": [
+{
+"n": "I",
+"t": "A avaliação quantitativa, quando necessária, serve, entre outras finalidades, para dimensionar a exposição ocupacional dos grupos de trabalhadores.",
+"v": true,
+"c": "Verdadeira. Item 9.4.2, alínea \"b\"."
+},
+{
+"n": "II",
+"t": "A análise preliminar das atividades pode levar à adoção direta de medidas de prevenção, sem avaliação quantitativa prévia.",
+"v": true,
+"c": "Verdadeira. A análise preliminar determina a necessidade de adoção direta de medidas ou de avaliações qualitativas ou quantitativas (item 9.4.1)."
+},
+{
+"n": "III",
+"t": "A avaliação quantitativa é obrigatória para todo agente identificado, antes de qualquer medida de prevenção.",
+"v": false,
+"c": "Falsa. Ela é realizada \"quando necessária\" e não condiciona a prevenção."
+},
+{
+"n": "IV",
+"t": "A avaliação quantitativa deve ser representativa da exposição ocupacional, abrangendo aspectos organizacionais e condições ambientais.",
+"v": true,
+"c": "Verdadeira. Item 9.4.2.1."
+}
+],
+"pagina": 2,
+"lote": "lote-01a",
+"id": "01a-034",
+"alternativas": [
+{
+"t": "Todas as afirmativas estão corretas.",
+"c": "Inclui a III, que é falsa."
+},
+{
+"t": "Apenas as afirmativas I e IV estão corretas.",
+"c": "Deixa de fora a II, que é verdadeira."
+},
+{
+"t": "Apenas as afirmativas II e III estão corretas.",
+"c": "Inclui a III, que é falsa e deixa de fora a I e IV, que são verdadeiras."
+},
+{
+"t": "Apenas as afirmativas I, III e IV estão corretas.",
+"c": "Inclui a III, que é falsa e deixa de fora a II, que é verdadeira."
+},
+{
+"t": "Apenas as afirmativas I, II e IV estão corretas.",
+"c": "Reúne exatamente as afirmativas verdadeiras."
+}
+],
+"correta": 4
+},
+{
+"norma": "NR-09",
+"ref": "Anexo I (Vibração)",
+"enunciado": "A avaliação da vibração em mãos e braços de um operador de lixadeira resultou em aceleração resultante de exposição normalizada (aren) de 3,2 m/s². À luz do Anexo I da NR-09, essa exposição",
+"pagina": 5,
+"lote": "lote-01a",
+"id": "01a-035",
+"alternativas": [
+{
+"t": "supera o nível de ação, sem ultrapassar o limite de exposição, o que exige a adoção de medidas preventivas.",
+"c": "Para mãos e braços o nível de ação é 2,5 m/s² e o limite é 5,0 m/s². Com 3,2 m/s² a exposição está entre os dois."
+},
+{
+"t": "supera o limite de exposição, o que exige medidas corretivas imediatas.",
+"c": "O limite para mãos e braços é 5,0 m/s². O valor de 1,1 m/s² é o limite de corpo inteiro."
+},
+{
+"t": "só pode ser julgada depois de descontada a atenuação das luvas antivibração.",
+"c": "A caracterização da exposição independe do uso de equipamentos de proteção individual."
+},
+{
+"t": "coincide com o nível de ação, que é de 3,2 m/s².",
+"c": "O nível de ação é 2,5 m/s²."
+},
+{
+"t": "está abaixo do nível de ação, o que dispensa qualquer medida.",
+"c": "O nível de ação é 2,5 m/s², já superado."
+}
+],
+"correta": 0
+},
+{
+"norma": "NR-09",
+"ref": "9.6.1.1",
+"enunciado": "Uma empresa identificou exposição a agente químico que não possui limite de tolerância estabelecido na NR-15 nem anexo próprio na NR-09. Nesse caso, a norma determina que devem ser utilizados, como referência para a adoção de medidas de prevenção, os limites previstos",
+"pagina": 3,
+"lote": "lote-01a",
+"id": "01a-036",
+"alternativas": [
+{
+"t": "pela Occupational Safety and Health Administration (OSHA).",
+"c": "É o órgão regulador norte-americano, mas não é a referência indicada pela NR-09."
+},
+{
+"t": "pela American Conference of Governmental Industrial Hygienists (ACGIH).",
+"c": "Na ausência de limites na NR-15, a referência expressa da NR-09 é a ACGIH."
+},
+{
+"t": "pelo National Institute for Occupational Safety and Health (NIOSH).",
+"c": "Fonte técnica conhecida, mas não citada na norma como referência supletiva."
+},
+{
+"t": "em norma interna elaborada pelo SESMT, enquanto não houver regulamentação.",
+"c": "A norma não deixa a escolha a critério da empresa."
+},
+{
+"t": "pelas Normas de Higiene Ocupacional (NHO) da Fundacentro.",
+"c": "As NHOs orientam avaliação e critérios de alguns agentes, mas não são a referência supletiva indicada nesse item."
+}
+],
+"correta": 1
+},
+{
+"norma": "NR-10",
+"ref": "10.5.1",
+"enunciado": "Para que uma instalação elétrica seja considerada desenergizada e liberada para trabalho, a NR-10 (Segurança em Instalações e Serviços em Eletricidade) exige procedimentos em sequência. Assinale a alternativa que apresenta a ordem correta das quatro primeiras etapas.",
+"pagina": 5,
+"lote": "lote-01b",
+"id": "01b-001",
+"alternativas": [
+{
+"t": "Seccionamento; constatação da ausência de tensão; impedimento de reenergização; instalação de aterramento temporário.",
+"c": "O impedimento de reenergização vem logo após o seccionamento, antes de constatar a ausência de tensão."
+},
+{
+"t": "Impedimento de reenergização; seccionamento; instalação de aterramento temporário; constatação da ausência de tensão.",
+"c": "Não se impede a reenergização do que ainda não foi seccionado, e aterrar antes de constatar a ausência de tensão é erro grave."
+},
+{
+"t": "Seccionamento; impedimento de reenergização; constatação da ausência de tensão; instalação de aterramento temporário com equipotencialização dos condutores dos circuitos.",
+"c": "É a ordem do item 10.5.1. Depois vêm a proteção dos elementos energizados na zona controlada e a sinalização de impedimento de reenergização."
+},
+{
+"t": "Seccionamento; instalação de aterramento temporário; constatação da ausência de tensão; impedimento de reenergização.",
+"c": "O aterramento só pode ser instalado depois de constatada a ausência de tensão."
+},
+{
+"t": "Constatação da ausência de tensão; seccionamento; impedimento de reenergização; sinalização.",
+"c": "O primeiro passo é o seccionamento."
+}
+],
+"correta": 2
+},
+{
+"norma": "NR-10",
+"ref": "10.8.3",
+"enunciado": "Quanto à habilitação, qualificação, capacitação e autorização dos trabalhadores em instalações elétricas, assinale a alternativa incorreta.",
+"pagina": 7,
+"lote": "lote-01b",
+"id": "01b-002",
+"alternativas": [
+{
+"t": "É considerado trabalhador qualificado aquele que comprovar conclusão de curso específico na área elétrica reconhecido pelo Sistema Oficial de Ensino.",
+"c": "Afirmação certa: item 10.8.1."
+},
+{
+"t": "São considerados autorizados os trabalhadores qualificados ou capacitados e os profissionais habilitados, com anuência formal da empresa.",
+"c": "Afirmação certa: item 10.8.4."
+},
+{
+"t": "É considerado trabalhador capacitado aquele que recebe capacitação sob orientação e responsabilidade de profissional habilitado e autorizado e trabalha sob a responsabilidade desse profissional.",
+"c": "Afirmação certa: as duas condições são simultâneas (item 10.8.3)."
+},
+{
+"t": "É considerado profissional legalmente habilitado o trabalhador previamente qualificado e com registro no competente conselho de classe.",
+"c": "Afirmação certa: item 10.8.2."
+},
+{
+"t": "A capacitação é válida em qualquer empresa, desde que comprovada por certificado de curso com carga horária mínima.",
+"c": "É a afirmação errada. A capacitação só tem validade para a empresa que o capacitou e nas condições estabelecidas pelo profissional habilitado e autorizado responsável."
+}
+],
+"correta": 4
+},
+{
+"norma": "NR-10",
+"ref": "10.2.4",
+"enunciado": "Estão obrigados a constituir e manter o Prontuário de Instalações Elétricas os estabelecimentos com carga instalada",
+"pagina": 1,
+"lote": "lote-01b",
+"id": "01b-003",
+"alternativas": [
+{
+"t": "superior a 75 kW.",
+"c": "É o limite do item 10.2.4. O prontuário reúne, além dos esquemas unifilares, procedimentos, laudos, certificações e relatório técnico das inspeções."
+},
+{
+"t": "de qualquer potência, desde que conectados ao Sistema Elétrico de Potência.",
+"c": "Empresas que operam em instalações integrantes do SEP têm documentos adicionais (item 10.2.5), mas o critério geral é a carga superior a 75 kW."
+},
+{
+"t": "superior a 50 kW.",
+"c": "O número 50 aparece na norma como tensão (50 V em corrente alternada), não como carga instalada."
+},
+{
+"t": "igual ou superior a 65 kW.",
+"c": "Valor não previsto na norma."
+},
+{
+"t": "superior a 100 kW.",
+"c": "Valor não previsto. Quem adotasse esse limite deixaria sem prontuário instalações entre 75 e 100 kW."
+}
+],
+"correta": 0
+},
+{
+"norma": "NR-10",
+"ref": "10.8.8.2",
+"enunciado": "Um eletricista autorizado ficou afastado do trabalho por quatro meses. Seu último treinamento de segurança em instalações elétricas foi concluído há um ano. Segundo a NR-10, ao retornar ele",
+"pagina": 8,
+"lote": "lote-01b",
+"id": "01b-004",
+"alternativas": [
+{
+"t": "deve apenas apresentar atestado médico, sem necessidade de treinamento.",
+"c": "A aptidão médica não substitui a reciclagem."
+},
+{
+"t": "deve repetir integralmente o curso básico, com nova autorização do conselho de classe.",
+"c": "A norma exige reciclagem, com carga e conteúdo adequados à situação, e a autorização é dada pela empresa."
+},
+{
+"t": "está dispensado da reciclagem, pois ela é bienal e só se passou um ano.",
+"c": "A periodicidade bienal não afasta as hipóteses de reciclagem antecipada."
+},
+{
+"t": "deve passar por treinamento de reciclagem, pois o afastamento foi superior a três meses.",
+"c": "A reciclagem é bienal e também sempre que houver troca de função ou mudança de empresa, retorno de afastamento ou inatividade por período superior a três meses, ou modificações significativas nas instalações."
+},
+{
+"t": "está dispensado da reciclagem, pois ela só é exigida após afastamento superior a seis meses.",
+"c": "O gatilho é afastamento superior a três meses."
+}
+],
+"correta": 3
+},
+{
+"norma": "NR-10",
+"ref": "10.7.3",
+"enunciado": "Sobre os trabalhos envolvendo alta tensão (AT), analise as afirmativas a seguir e assinale a alternativa correta.",
+"afirmativas": [
+{
+"n": "I",
+"t": "Os serviços em instalações elétricas energizadas em AT, bem como os executados no Sistema Elétrico de Potência (SEP), não podem ser realizados individualmente.",
+"v": true,
+"c": "Verdadeira. Item 10.7.3."
+},
+{
+"n": "II",
+"t": "Todo trabalho em instalações energizadas em AT pode ser realizado mediante ordem de serviço verbal, desde que registrada ao final da jornada.",
+"v": false,
+"c": "Falsa. Exige-se ordem de serviço específica para data e local, assinada por superior responsável pela área (item 10.7.4)."
+},
+{
+"n": "III",
+"t": "Os serviços em instalações energizadas em AT dentro dos limites da zona de risco só podem ser realizados com a desativação, também conhecida como bloqueio, dos conjuntos e dispositivos de religamento automático.",
+"v": true,
+"c": "Verdadeira. Item 10.7.7."
+},
+{
+"n": "IV",
+"t": "Os equipamentos e dispositivos isolantes devem ser submetidos a testes elétricos a cada dois anos, na ausência de especificação do fabricante.",
+"v": false,
+"c": "Falsa. Na ausência de especificação do fabricante ou de procedimento da empresa, os testes são anuais (item 10.7.8)."
+}
+],
+"pagina": 6,
+"lote": "lote-01b",
+"id": "01b-005",
+"alternativas": [
+{
+"t": "Apenas as afirmativas I, III e IV estão corretas.",
+"c": "Inclui a IV, que é falsa."
+},
+{
+"t": "Apenas as afirmativas II e III estão corretas.",
+"c": "Inclui a II, que é falsa e deixa de fora a I, que é verdadeira."
+},
+{
+"t": "Apenas as afirmativas II e IV estão corretas.",
+"c": "Inclui a II e IV, que são falsas e deixa de fora a I e III, que são verdadeiras."
+},
+{
+"t": "Apenas as afirmativas I e II estão corretas.",
+"c": "Inclui a II, que é falsa e deixa de fora a III, que é verdadeira."
+},
+{
+"t": "Apenas as afirmativas I e III estão corretas.",
+"c": "Reúne exatamente as afirmativas verdadeiras."
+}
+],
+"correta": 4
+},
+{
+"norma": "NR-12",
+"ref": "12.1.8",
+"enunciado": "A NR-12 (Segurança no Trabalho em Máquinas e Equipamentos) estabelece ordem de prioridade para as medidas de proteção. Assinale a alternativa que a apresenta corretamente.",
+"pagina": 3,
+"lote": "lote-01b",
+"id": "01b-006",
+"alternativas": [
+{
+"t": "Medidas de proteção coletiva; medidas de proteção individual; medidas administrativas ou de organização do trabalho.",
+"c": "O EPI é sempre a última medida."
+},
+{
+"t": "Medidas de proteção coletiva; medidas administrativas ou de organização do trabalho; medidas de proteção individual.",
+"c": "É a ordem do item 12.1.8."
+},
+{
+"t": "Medidas administrativas ou de organização do trabalho; medidas de proteção coletiva; medidas de proteção individual.",
+"c": "Inverte as duas primeiras. A proteção coletiva vem antes."
+},
+{
+"t": "Capacitação dos operadores; medidas de proteção coletiva; medidas de proteção individual.",
+"c": "A capacitação é obrigatória, mas não figura como primeira medida nessa hierarquia."
+},
+{
+"t": "Medidas de proteção individual; medidas de proteção coletiva; medidas administrativas ou de organização do trabalho.",
+"c": "Começa pela medida que deveria ser a última."
+}
+],
+"correta": 1
+},
+{
+"norma": "NR-12",
+"ref": "12.5.6",
+"enunciado": "Em uma prensa, a zona de perigo precisa ser acessada pelo operador várias vezes durante o turno, e a abertura da proteção permite alcançar essa zona antes que o movimento perigoso tenha cessado. Segundo a NR-12, essa proteção deve ser",
+"pagina": 11,
+"lote": "lote-01b",
+"id": "01b-007",
+"alternativas": [
+{
+"t": "fixa, mantida por elementos que só permitam a remoção com uso de ferramentas.",
+"c": "A proteção fixa não é adequada a acesso frequente durante o turno."
+},
+{
+"t": "móvel, associada a dispositivo de intertravamento sem bloqueio.",
+"c": "O intertravamento simples serve quando a abertura não possibilita o acesso antes da eliminação do risco."
+},
+{
+"t": "móvel, sem intertravamento, desde que haja sinalização de advertência.",
+"c": "A proteção móvel deve ser associada a dispositivo de intertravamento. Sinalização não substitui."
+},
+{
+"t": "móvel, associada a dispositivo de intertravamento com bloqueio.",
+"c": "Havendo acesso mais de uma vez por turno, a proteção deve ser móvel; se a abertura possibilita o acesso antes da eliminação do risco, o intertravamento deve ter bloqueio."
+},
+{
+"t": "fixa, com abertura permanente que permita a alimentação manual.",
+"c": "Abertura que dá acesso à zona de perigo descaracteriza a proteção."
+}
+],
+"correta": 3
+},
+{
+"norma": "NR-12",
+"ref": "12.6.1.1",
+"enunciado": "Quanto aos dispositivos de parada de emergência, assinale a alternativa correta.",
+"pagina": 14,
+"lote": "lote-01b",
+"id": "01b-008",
+"alternativas": [
+{
+"t": "Não devem ser utilizados como dispositivos de partida ou de acionamento.",
+"c": "É a vedação do item 12.6.1.1."
+},
+{
+"t": "São exigidos em todas as máquinas, inclusive nas autopropelidas e nas manuais.",
+"c": "A norma excetua as máquinas autopropelidas e aquelas em que o dispositivo não possibilita a redução do risco, além de outras situações."
+},
+{
+"t": "Seu acionamento pode ser automaticamente desfeito quando cessada a pressão sobre o atuador.",
+"c": "O acionador deve ficar retido até ser desacionado por ação manual intencionada."
+},
+{
+"t": "Podem ser utilizados como medida única de proteção, em substituição às proteções fixas e móveis.",
+"c": "São medida auxiliar; não podem ser alternativa a medidas adequadas de proteção ou a sistemas automáticos de segurança."
+},
+{
+"t": "Permitem o rearme automático tão logo o acionador seja solto.",
+"c": "O rearme é manual e somente após a correção do evento que motivou a parada (item 12.6.8)."
+}
+],
+"correta": 0
+},
+{
+"norma": "NR-12",
+"ref": "12.4.3",
+"enunciado": "Quando uma máquina utiliza dispositivo de acionamento bimanual, a NR-12 exige, entre os requisitos do comando, atuação síncrona: o sinal de saída só deve ser gerado quando os dois botões forem atuados com retardo de tempo menor ou igual a",
+"pagina": 7,
+"lote": "lote-01b",
+"id": "01b-009",
+"alternativas": [
+{
+"t": "0,1 s.",
+"c": "Valor não previsto."
+},
+{
+"t": "0,25 s.",
+"c": "Valor não previsto."
+},
+{
+"t": "0,5 s.",
+"c": "É o limite da alínea \"a\" do item 12.4.3, para impedir que o operador acione os botões um após o outro com a mesma mão ou com calços."
+},
+{
+"t": "1,0 s.",
+"c": "Tempo excessivo: permitiria burlar o comando."
+},
+{
+"t": "2,0 s.",
+"c": "Tempo excessivo: permitiria burlar o comando."
+}
+],
+"correta": 2
+},
+{
+"norma": "NR-12",
+"ref": "12.11.3",
+"enunciado": "Um mecânico fará a manutenção de uma máquina. Com relação aos procedimentos exigidos pela NR-12, assinale a alternativa incorreta.",
+"pagina": 20,
+"lote": "lote-01b",
+"id": "01b-010",
+"alternativas": [
+{
+"t": "As fontes de energia devem ser isoladas e descarregadas, de modo visível ou facilmente identificável por meio dos dispositivos de comando.",
+"c": "Afirmação certa: item 12.11.3, alínea \"a\"."
+},
+{
+"t": "O cartão ou etiqueta de bloqueio deve conter horário e data do bloqueio, motivo da manutenção e nome do responsável.",
+"c": "Afirmação certa: item 12.11.3, alínea \"b\"."
+},
+{
+"t": "A intervenção pode ser feita com a máquina em movimento, a critério do operador, se o serviço for de curta duração.",
+"c": "É a afirmação errada. As intervenções são feitas com a máquina parada. As exceções dependem de impossibilidade técnica e de medidas como modo de operação específico e comando de ação continuada, não da duração do serviço."
+},
+{
+"t": "Devem ser usados sistemas de retenção com trava mecânica para evitar o movimento de retorno acidental de partes basculadas ou articuladas abertas.",
+"c": "Afirmação certa: item 12.11.3, alínea \"e\"."
+},
+{
+"t": "O serviço deve ser executado por profissional capacitado, qualificado ou legalmente habilitado, formalmente autorizado pelo empregador.",
+"c": "Afirmação certa: caput do item 12.11.3."
+}
+],
+"correta": 2
+},
+{
+"norma": "NR-12",
+"ref": "12.3.8",
+"enunciado": "Nas máquinas e nos equipamentos, a NR-12 proíbe",
+"pagina": 7,
+"lote": "lote-01b",
+"id": "01b-011",
+"alternativas": [
+{
+"t": "o uso de dispositivos de parada de emergência com retenção do acionador.",
+"c": "A retenção é justamente obrigatória."
+},
+{
+"t": "a utilização de chave geral como dispositivo de partida e parada.",
+"c": "É uma das proibições do item 12.3.8, com as chaves tipo faca nos circuitos elétricos e as partes energizadas expostas."
+},
+{
+"t": "a alimentação de componentes de partida e parada em extrabaixa tensão.",
+"c": "A extrabaixa tensão é medida admitida e desejada para a interface de operação."
+},
+{
+"t": "a utilização de proteções móveis associadas a dispositivos de intertravamento.",
+"c": "É exigência da norma quando há acesso frequente à zona de perigo."
+},
+{
+"t": "a instalação de quadros de energia com porta de acesso mantida permanentemente fechada.",
+"c": "Isso é requisito de segurança do quadro de energia, não proibição."
+}
+],
+"correta": 1
+},
+{
+"norma": "NR-12",
+"ref": "12.16.3",
+"enunciado": "A respeito da capacitação dos trabalhadores em máquinas e equipamentos, analise as afirmativas a seguir e assinale a alternativa correta.",
+"afirmativas": [
+{
+"n": "I",
+"t": "Deve ocorrer antes que o trabalhador assuma a sua função e ser realizada sem ônus para ele.",
+"v": true,
+"c": "Verdadeira. Item 12.16.3, alíneas \"a\" e \"b\"."
+},
+{
+"n": "II",
+"t": "A carga horária mínima é definida pelo empregador, garantindo que a atividade seja executada com segurança, e deve ser cumprida durante a jornada de trabalho.",
+"v": true,
+"c": "Verdadeira. Item 12.16.3, alínea \"c\"."
+},
+{
+"n": "III",
+"t": "Deve ser ministrada exclusivamente por engenheiro de segurança do trabalho.",
+"v": false,
+"c": "Falsa. É ministrada por trabalhadores ou profissionais qualificados para esse fim, com supervisão de profissional legalmente habilitado."
+},
+{
+"n": "IV",
+"t": "Deve haver capacitação para reciclagem sempre que ocorrerem modificações significativas nas instalações e na operação de máquinas ou troca de métodos, processos e organização do trabalho.",
+"v": true,
+"c": "Verdadeira. Item 12.16.8."
+}
+],
+"pagina": 26,
+"lote": "lote-01b",
+"id": "01b-012",
+"alternativas": [
+{
+"t": "Apenas as afirmativas I, II e IV estão corretas.",
+"c": "Reúne exatamente as afirmativas verdadeiras."
+},
+{
+"t": "Apenas as afirmativas II, III e IV estão corretas.",
+"c": "Inclui a III, que é falsa e deixa de fora a I, que é verdadeira."
+},
+{
+"t": "Todas as afirmativas estão corretas.",
+"c": "Inclui a III, que é falsa."
+},
+{
+"t": "Apenas as afirmativas I e II estão corretas.",
+"c": "Deixa de fora a IV, que é verdadeira."
+},
+{
+"t": "Apenas as afirmativas I e III estão corretas.",
+"c": "Inclui a III, que é falsa e deixa de fora a II e IV, que são verdadeiras."
+}
+],
+"correta": 0
+},
+{
+"norma": "NR-13",
+"ref": "13.4.1.1",
+"enunciado": "Uma caldeira a vapor opera com pressão de 2.100 kPa. Conforme a classificação da NR-13 (Caldeiras, Vasos de Pressão, Tubulações e Tanques Metálicos de Armazenamento), ela pertence à categoria",
+"pagina": 6,
+"lote": "lote-01b",
+"id": "01b-013",
+"alternativas": [
+{
+"t": "B, pois sua pressão de operação é superior a 60 kPa.",
+"c": "A categoria B é superior a 60 kPa e inferior a 1.960 kPa."
+},
+{
+"t": "A, pois toda caldeira a vapor, independentemente da pressão, é de categoria A.",
+"c": "A classificação depende da pressão de operação."
+},
+{
+"t": "C, pois sua pressão de operação está abaixo de 2.500 kPa.",
+"c": "A NR-13 atual tem apenas duas categorias de caldeiras: A e B."
+},
+{
+"t": "A, pois sua pressão de operação é igual ou superior a 1.960 kPa.",
+"c": "Categoria A: pressão de operação igual ou superior a 1.960 kPa (19,98 kgf/cm²)."
+},
+{
+"t": "B, pois a categoria A só abrange caldeiras com pressão igual ou superior a 2.500 kPa.",
+"c": "O limite da categoria A é 1.960 kPa."
+}
+],
+"correta": 3
+},
+{
+"norma": "NR-13",
+"ref": "13.4.4.10",
+"enunciado": "A inspeção de segurança extraordinária de caldeiras deve ser feita nas situações a seguir, com exceção de quando",
+"pagina": 11,
+"lote": "lote-01b",
+"id": "01b-014",
+"alternativas": [
+{
+"t": "a caldeira for recolocada em funcionamento após permanecer inativa por mais de seis meses.",
+"c": "É hipótese da alínea \"c\"."
+},
+{
+"t": "a caldeira for submetida a alteração ou reparo importante capaz de alterar suas condições de segurança.",
+"c": "É hipótese da alínea \"b\"."
+},
+{
+"t": "a caldeira for danificada por acidente ou outra ocorrência capaz de comprometer sua segurança.",
+"c": "É hipótese da alínea \"a\"."
+},
+{
+"t": "houver mudança de local de instalação da caldeira.",
+"c": "É hipótese da alínea \"d\"."
+},
+{
+"t": "houver troca do operador responsável pela condução da caldeira.",
+"c": "Não está entre as hipóteses. A troca de operador envolve exigências de capacitação, não inspeção extraordinária."
+}
+],
+"correta": 4
+},
+{
+"norma": "NR-13",
+"ref": "13.3.1",
+"enunciado": "Constitui condição de grave e iminente risco, segundo a NR-13,",
+"pagina": 3,
+"lote": "lote-01b",
+"id": "01b-015",
+"alternativas": [
+{
+"t": "a operação de caldeira de categoria B próxima ao limite inferior de sua faixa de pressão.",
+"c": "Operar dentro da faixa prevista não configura risco grave e iminente."
+},
+{
+"t": "o atraso na inspeção de segurança periódica de caldeiras.",
+"c": "É a alínea \"b\" do item 13.3.1."
+},
+{
+"t": "a realização de treinamento teórico de operador de caldeira na modalidade a distância.",
+"c": "O Anexo I da norma admite essa modalidade para o treinamento de segurança, mantida a prática supervisionada."
+},
+{
+"t": "a ausência de placa de identificação em equipamento fora de operação.",
+"c": "Não figura entre as situações do item 13.3.1."
+},
+{
+"t": "a postergação da inspeção periódica por quatro meses, por força maior, com justificativa formal, análise técnica e medidas de contingência.",
+"c": "A norma admite postergação de até seis meses nessas condições (item 13.3.1.1)."
+}
+],
+"correta": 1
+},
+{
+"norma": "NR-13",
+"ref": "13.3.11.1",
+"enunciado": "Uma explosão em vaso de pressão resultou na internação hospitalar de um trabalhador. Conforme a NR-13, a comunicação à autoridade regional competente em matéria de trabalho e ao sindicato da categoria predominante deve ser encaminhada",
+"pagina": 5,
+"lote": "lote-01b",
+"id": "01b-016",
+"alternativas": [
+{
+"t": "imediatamente, admitido o prazo máximo de 24 horas corridas.",
+"c": "Não é o prazo dessa norma."
+},
+{
+"t": "até o primeiro dia útil após a ocorrência.",
+"c": "Primeiro dia útil é o prazo da CAT, na legislação previdenciária. Aqui é o segundo."
+},
+{
+"t": "somente após a conclusão da investigação da ocorrência.",
+"c": "A comunicação deve informar os procedimentos de investigação adotados, e não aguardar sua conclusão."
+},
+{
+"t": "em até 10 (dez) dias corridos.",
+"c": "Prazo inexistente para essa comunicação."
+},
+{
+"t": "até o segundo dia útil após a ocorrência.",
+"c": "É o prazo do item 13.3.11.1, aplicável a vazamento, incêndio ou explosão com morte, internação hospitalar ou eventos de grande proporção."
+}
+],
+"correta": 4
+},
+{
+"norma": "NR-15",
+"ref": "Anexo 1 (Limites de tolerância para ruído contínuo ou intermitente)",
+"enunciado": "Durante a jornada, um trabalhador fica exposto, sem proteção, a 85 dB(A) por 4 horas, a 90 dB(A) por 2 horas e a 95 dB(A) por 1 hora. Pelo Anexo 1 da NR-15, as máximas exposições diárias permissíveis são de 8, 4 e 2 horas, respectivamente. O efeito combinado dessas exposições é",
+"pagina": 3,
+"lote": "lote-01b",
+"id": "01b-017",
+"alternativas": [
+{
+"t": "0,75, inferior à unidade, e a exposição está dentro do limite de tolerância.",
+"c": "Erro de soma. Cada parcela vale 0,5."
+},
+{
+"t": "1,0, igual à unidade, e a exposição está no limite de tolerância.",
+"c": "Seria o resultado de apenas duas das três parcelas."
+},
+{
+"t": "1,5, superior à unidade, e a exposição está acima do limite de tolerância.",
+"c": "Soma das frações C/T: 4/8 + 2/4 + 1/2 = 0,5 + 0,5 + 0,5 = 1,5. Como supera 1, está acima do limite de tolerância."
+},
+{
+"t": "1,5, superior à unidade, mas dentro do limite, pois nenhum nível isolado ultrapassou o tempo permitido.",
+"c": "Havendo dois ou mais períodos com níveis diferentes, considera-se o efeito combinado, e não cada nível isolado."
+},
+{
+"t": "2,0, superior à unidade, e a exposição configura risco grave e iminente.",
+"c": "A soma é 1,5. O risco grave e iminente, no Anexo 1, liga-se a níveis superiores a 115 dB(A) sem proteção adequada."
+}
+],
+"correta": 2
+},
+{
+"norma": "NR-15",
+"ref": "15.3",
+"enunciado": "Um laudo concluiu que um trabalhador está exposto simultaneamente a agente insalubre de grau médio e a outro de grau máximo. O salário mínimo regional é a base prevista na norma. Segundo a NR-15 (Atividades e Operações Insalubres), o adicional devido é de",
+"pagina": 2,
+"lote": "lote-01b",
+"id": "01b-018",
+"alternativas": [
+{
+"t": "40%, considerado apenas o fator de insalubridade de grau mais elevado, vedada a percepção cumulativa.",
+"c": "No caso de mais de um fator, considera-se só o de grau mais elevado, para efeito de acréscimo salarial (item 15.3)."
+},
+{
+"t": "60%, resultado da soma dos adicionais de 20% e de 40%.",
+"c": "A percepção cumulativa é vedada."
+},
+{
+"t": "30%, média entre os graus identificados.",
+"c": "Não há média. E 30% é o percentual da periculosidade."
+},
+{
+"t": "20%, pois prevalece o grau do agente a que o trabalhador se expõe por mais tempo.",
+"c": "Prevalece o grau mais elevado, não o de maior tempo."
+},
+{
+"t": "40%, acrescido de 10% por exposição simultânea.",
+"c": "Não existe acréscimo por simultaneidade."
+}
+],
+"correta": 0
+},
+{
+"norma": "NR-15",
+"ref": "15.4.1",
+"enunciado": "Sobre a eliminação ou neutralização da insalubridade e a sua caracterização, analise as afirmativas a seguir e assinale a alternativa correta.",
+"afirmativas": [
+{
+"n": "I",
+"t": "A eliminação ou neutralização da insalubridade determina a cessação do pagamento do adicional respectivo.",
+"v": true,
+"c": "Verdadeira. Item 15.4."
+},
+{
+"n": "II",
+"t": "Ela deve ocorrer com a adoção de medidas de ordem geral que conservem o ambiente de trabalho dentro dos limites de tolerância ou com a utilização de EPI.",
+"v": true,
+"c": "Verdadeira. Item 15.4.1, alíneas \"a\" e \"b\"."
+},
+{
+"n": "III",
+"t": "As atividades do Anexo 14 (agentes biológicos) são caracterizadas pela superação de limites de tolerância definidos em avaliação quantitativa.",
+"v": false,
+"c": "Falsa. O Anexo 14 tem avaliação qualitativa; não há limites de tolerância para agentes biológicos."
+},
+{
+"n": "IV",
+"t": "Os graus máximo, médio e mínimo correspondem, respectivamente, a 40%, 30% e 10%.",
+"v": false,
+"c": "Falsa. Os percentuais são 40%, 20% e 10%."
+}
+],
+"pagina": 2,
+"lote": "lote-01b",
+"id": "01b-019",
+"alternativas": [
+{
+"t": "Apenas as afirmativas I e III estão corretas.",
+"c": "Inclui a III, que é falsa e deixa de fora a II, que é verdadeira."
+},
+{
+"t": "Apenas as afirmativas II e IV estão corretas.",
+"c": "Inclui a IV, que é falsa e deixa de fora a I, que é verdadeira."
+},
+{
+"t": "Apenas as afirmativas I, II e III estão corretas.",
+"c": "Inclui a III, que é falsa."
+},
+{
+"t": "Apenas as afirmativas I e II estão corretas.",
+"c": "Reúne exatamente as afirmativas verdadeiras."
+},
+{
+"t": "Todas as afirmativas estão corretas.",
+"c": "Inclui a III e IV, que são falsas."
+}
+],
+"correta": 3
+},
+{
+"norma": "NR-15",
+"ref": "Anexo 2 (Limites de tolerância para ruídos de impacto)",
+"enunciado": "De acordo com o Anexo 2 da NR-15, entende-se por ruído de impacto aquele que apresenta picos de energia acústica de duração",
+"pagina": 4,
+"lote": "lote-01b",
+"id": "01b-020",
+"alternativas": [
+{
+"t": "superior a 1 (um) segundo, a intervalos inferiores a 1 (um) segundo, com limite de tolerância de 130 dB (linear).",
+"c": "Inverte os dois tempos da definição."
+},
+{
+"t": "inferior a 1 (um) segundo, a intervalos superiores a 1 (um) segundo, com limite de tolerância de 130 dB (linear).",
+"c": "Definição e limite do Anexo 2, para medição no circuito linear com resposta para impacto. Com resposta rápida e compensação \"C\", o limite é 120 dB(C)."
+},
+{
+"t": "inferior a 1 (um) segundo, a intervalos superiores a 1 (um) segundo, com limite de tolerância de 115 dB(A).",
+"c": "115 dB(A) é o teto do ruído contínuo ou intermitente, do Anexo 1."
+},
+{
+"t": "inferior a 0,5 segundo, a intervalos superiores a 2 (dois) segundos, com limite de tolerância de 120 dB (linear).",
+"c": "Os tempos não são os da norma, e 120 é o limite em dB(C), na resposta rápida."
+},
+{
+"t": "inferior a 1 (um) segundo, a intervalos superiores a 1 (um) segundo, com limite de tolerância de 140 dB (linear).",
+"c": "Acima de 140 dB (linear), sem proteção adequada, há risco grave e iminente. O limite de tolerância é 130 dB (linear)."
+}
+],
+"correta": 1
+},
+{
+"norma": "NR-16",
+"ref": "16.2",
+"enunciado": "Um empregado que trabalha em condições de periculosidade recebe salário de R$ 3.000,00 e gratificação de R$ 500,00. Considerando apenas a regra da NR-16 (Atividades e Operações Perigosas), o adicional de periculosidade corresponde a",
+"pagina": 1,
+"lote": "lote-01b",
+"id": "01b-021",
+"alternativas": [
+{
+"t": "R$ 300,00.",
+"c": "Seria 10% do salário. O percentual é de 30%."
+},
+{
+"t": "R$ 486,30, por incidir sobre o salário mínimo.",
+"c": "O salário mínimo é referência da insalubridade, não da periculosidade."
+},
+{
+"t": "R$ 900,00.",
+"c": "30% sobre R$ 3.000,00, sem os acréscimos resultantes de gratificações, prêmios ou participação nos lucros."
+},
+{
+"t": "R$ 1.050,00.",
+"c": "Resulta de aplicar 30% também sobre a gratificação, o que a norma exclui."
+},
+{
+"t": "R$ 1.200,00.",
+"c": "Seria 40% do salário, percentual do grau máximo de insalubridade."
+}
+],
+"correta": 2
+},
+{
+"norma": "NR-16",
+"ref": "16.6",
+"enunciado": "As operações de transporte de inflamáveis são consideradas em condições de periculosidade, com exclusão do transporte em pequenas quantidades, até o limite de",
+"pagina": 2,
+"lote": "lote-01b",
+"id": "01b-022",
+"alternativas": [
+{
+"t": "200 (duzentos) litros para os inflamáveis líquidos e 135 (cento e trinta e cinco) quilos para os inflamáveis gasosos liquefeitos.",
+"c": "São os limites do item 16.6 da NR-16."
+},
+{
+"t": "200 (duzentos) litros para os inflamáveis líquidos e 90 (noventa) quilos para os inflamáveis gasosos liquefeitos.",
+"c": "O limite dos gasosos liquefeitos é 135 quilos."
+},
+{
+"t": "250 (duzentos e cinquenta) litros para os inflamáveis líquidos e 135 (cento e trinta e cinco) quilos para os inflamáveis gasosos liquefeitos.",
+"c": "O limite dos líquidos é 200 litros."
+},
+{
+"t": "200 (duzentos) litros, tanto para os inflamáveis líquidos quanto para os gasosos liquefeitos.",
+"c": "Para gasosos liquefeitos o limite é em quilos: 135."
+},
+{
+"t": "135 (cento e trinta e cinco) litros para os inflamáveis líquidos e 200 (duzentos) quilos para os inflamáveis gasosos liquefeitos.",
+"c": "Inverte os valores."
+}
+],
+"correta": 0
+},
+{
+"norma": "NR-16",
+"ref": "Anexo V (Atividades perigosas em motocicleta), item 3",
+"enunciado": "Conforme o Anexo V da NR-16, é considerada perigosa a atividade do trabalhador que",
+"pagina": 16,
+"lote": "lote-01b",
+"id": "01b-023",
+"alternativas": [
+{
+"t": "conduz motocicleta exclusivamente em vias internas do estabelecimento, não abertas à circulação pública.",
+"c": "Hipótese excluída, mesmo que haja trânsito eventual por via pública."
+},
+{
+"t": "usa a motocicleta exclusivamente no percurso entre a residência e o posto de trabalho.",
+"c": "Hipótese expressamente excluída."
+},
+{
+"t": "usa a motocicleta a trabalho de forma habitual, mas por tempo extremamente reduzido.",
+"c": "A norma equipara essa situação ao uso eventual e a exclui."
+},
+{
+"t": "usa a motocicleta a trabalho de forma fortuita.",
+"c": "O uso eventual, assim entendido o fortuito, é excluído."
+},
+{
+"t": "faz entregas diárias de motocicleta em vias abertas à circulação pública.",
+"c": "É a regra do anexo: uso laboral de motocicleta no deslocamento do trabalhador em vias abertas à circulação pública."
+}
+],
+"correta": 4
+},
+{
+"norma": "NR-17",
+"ref": "17.3.2",
+"enunciado": "De acordo com a NR-17 (Ergonomia), a organização deve realizar Análise Ergonômica do Trabalho (AET) da situação de trabalho nas hipóteses a seguir, exceto quando",
+"pagina": 2,
+"lote": "lote-01b",
+"id": "01b-024",
+"alternativas": [
+{
+"t": "indicada causa relacionada às condições de trabalho na análise de acidentes e doenças relacionadas ao trabalho, nos termos do PGR.",
+"c": "Hipótese da alínea \"d\"."
+},
+{
+"t": "observada a necessidade de uma avaliação mais aprofundada da situação.",
+"c": "Hipótese da alínea \"a\"."
+},
+{
+"t": "sugerida pelo acompanhamento de saúde dos trabalhadores, nos termos do PCMSO.",
+"c": "Hipótese da alínea \"c\"."
+},
+{
+"t": "for iniciada qualquer nova atividade, independentemente do resultado da avaliação ergonômica preliminar.",
+"c": "Não é hipótese de AET. Nesse caso cabe a avaliação ergonômica preliminar; a AET vem quando se configura uma das situações do item 17.3.2."
+},
+{
+"t": "identificadas inadequações ou insuficiência das ações adotadas.",
+"c": "Hipótese da alínea \"b\"."
+}
+],
+"correta": 3
+},
+{
+"norma": "NR-17",
+"ref": "17.4.3.2",
+"enunciado": "Uma empresa adotou pausas para prevenir a sobrecarga muscular em uma linha de montagem. Considerando a NR-17, assinale a alternativa que descreve prática correta.",
+"pagina": 4,
+"lote": "lote-01b",
+"id": "01b-025",
+"alternativas": [
+{
+"t": "As pausas são usufruídas no próprio posto de trabalho, para reduzir deslocamentos.",
+"c": "Devem ser usufruídas fora dos postos de trabalho."
+},
+{
+"t": "As saídas para necessidades fisiológicas são autorizadas apenas durante as pausas.",
+"c": "A saída do posto deve ser assegurada independentemente da fruição das pausas (item 17.4.3.3)."
+},
+{
+"t": "As pausas são descontadas da jornada, por não constituírem trabalho efetivo.",
+"c": "São computadas como tempo de trabalho efetivo."
+},
+{
+"t": "As pausas são compensadas com aumento da cadência individual nas horas seguintes.",
+"c": "A introdução das pausas não pode ser acompanhada de aumento da cadência individual."
+},
+{
+"t": "As pausas são usufruídas fora dos postos de trabalho, sem aumento da cadência individual, e computadas como tempo de trabalho efetivo.",
+"c": "Reúne os requisitos dos itens 17.4.3.1 e 17.4.3.2."
+}
+],
+"correta": 4
+},
+{
+"norma": "NR-17",
+"ref": "17.5.2.1",
+"enunciado": "Segundo a NR-17, é vedado o levantamento não eventual de cargas que possa comprometer a segurança e a saúde do trabalhador quando a distância de alcance horizontal da pega, em relação ao corpo, for superior a",
+"pagina": 5,
+"lote": "lote-01b",
+"id": "01b-026",
+"alternativas": [
+{
+"t": "40 cm.",
+"c": "Valor não previsto na norma."
+},
+{
+"t": "50 cm.",
+"c": "Valor não previsto na norma."
+},
+{
+"t": "60 cm.",
+"c": "É o limite do item 17.5.2.1. Quanto mais longe a carga do corpo, maior o esforço na coluna."
+},
+{
+"t": "70 cm.",
+"c": "Já ultrapassa o limite da norma."
+},
+{
+"t": "80 cm.",
+"c": "Já ultrapassa o limite da norma."
+}
+],
+"correta": 2
+},
+{
+"norma": "NR-17",
+"ref": "Anexo II (Trabalho em teleatendimento/telemarketing), item 6.4.1",
+"enunciado": "Um operador de teleatendimento trabalha seis horas diárias em efetiva atividade. Conforme o Anexo II da NR-17, ele tem direito a pausas de descanso",
+"pagina": 17,
+"lote": "lote-01b",
+"id": "01b-027",
+"alternativas": [
+{
+"t": "em dois períodos de 10 (dez) minutos contínuos, além do intervalo de 20 (vinte) minutos para repouso e alimentação.",
+"c": "São duas pausas de 10 minutos, e a instituição delas não prejudica o intervalo de 20 minutos (itens 6.4.1 e 6.4.2)."
+},
+{
+"t": "em quatro períodos de 5 (cinco) minutos, distribuídos a critério do empregador.",
+"c": "A norma exige períodos contínuos de 10 minutos."
+},
+{
+"t": "em um único período de 20 (vinte) minutos, que substitui o intervalo para repouso e alimentação.",
+"c": "As pausas não substituem o intervalo nem podem ser unificadas."
+},
+{
+"t": "em uma pausa contínua de 10 (dez) minutos.",
+"c": "É a regra para jornadas de até quatro horas diárias."
+},
+{
+"t": "de 10 (dez) minutos a cada 50 (cinquenta) minutos trabalhados.",
+"c": "Regra tradicionalmente associada à entrada de dados, não ao teleatendimento."
+}
+],
+"correta": 0
+},
+{
+"norma": "NR-18",
+"ref": "18.4.2.1",
+"enunciado": "Em um canteiro de obras com edificação de 6 metros de altura e 9 trabalhadores, a NR-18 (Segurança e Saúde no Trabalho na Indústria da Construção) permite que o PGR seja elaborado por",
+"pagina": 2,
+"lote": "lote-01b",
+"id": "01b-028",
+"alternativas": [
+{
+"t": "somente profissional legalmente habilitado em segurança do trabalho, sem exceção.",
+"c": "Essa é a regra geral, mas há a exceção para obras pequenas, exatamente o caso apresentado."
+},
+{
+"t": "profissional qualificado em segurança do trabalho, sob responsabilidade da organização.",
+"c": "Em canteiros com até 7 m de altura e, no máximo, 10 trabalhadores, admite-se o profissional qualificado. Fora disso, exige-se profissional legalmente habilitado."
+},
+{
+"t": "mestre de obras com experiência comprovada, sem formação em segurança do trabalho.",
+"c": "A norma exige qualificação em segurança do trabalho."
+},
+{
+"t": "membro eleito da CIPA, desde que treinado.",
+"c": "Não há essa previsão."
+},
+{
+"t": "ninguém, pois obras com até 10 trabalhadores são dispensadas de PGR.",
+"c": "O canteiro continua obrigado ao PGR; o que muda é quem pode elaborá-lo."
+}
+],
+"correta": 1
+},
+{
+"norma": "NR-18",
+"ref": "18.5.3",
+"enunciado": "Uma obra terá 95 trabalhadores no pico. Conforme a proporção da NR-18, as instalações sanitárias devem ter, no mínimo,",
+"pagina": 4,
+"lote": "lote-01b",
+"id": "01b-029",
+"alternativas": [
+{
+"t": "5 conjuntos de lavatório, bacia sanitária e mictório e 5 chuveiros.",
+"c": "O chuveiro segue proporção própria: 1 para cada 10."
+},
+{
+"t": "4 conjuntos de lavatório, bacia sanitária e mictório e 4 chuveiros.",
+"c": "Usou a proporção de 1 para 25, que é a do bebedouro, e a aplicou a tudo."
+},
+{
+"t": "4 conjuntos de lavatório, bacia sanitária e mictório e 9 chuveiros.",
+"c": "Arredondou para baixo. A norma fala em \"ou fração\", então se arredonda para cima."
+},
+{
+"t": "5 conjuntos de lavatório, bacia sanitária e mictório e 10 chuveiros.",
+"c": "Um conjunto para cada 20 trabalhadores ou fração: 95/20 = 4,75, logo 5. Um chuveiro para cada 10 ou fração: 95/10 = 9,5, logo 10."
+},
+{
+"t": "10 conjuntos de lavatório, bacia sanitária e mictório e 10 chuveiros.",
+"c": "O conjunto sanitário é de 1 para cada 20, não para cada 10."
+}
+],
+"correta": 3
+},
+{
+"norma": "NR-18",
+"ref": "18.7.2.8",
+"enunciado": "Quanto aos serviços de escavação, fundação e desmonte de rochas, assinale a alternativa correta.",
+"pagina": 8,
+"lote": "lote-01b",
+"id": "01b-030",
+"alternativas": [
+{
+"t": "É permitida a escavação manual de tubulão em qualquer profundidade, desde que encamisado.",
+"c": "A escavação manual de tubulão é proibida em profundidade superior a 15 m."
+},
+{
+"t": "O tubulão com pressão hiperbárica pode ser iniciado mediante comunicação ao sindicato.",
+"c": "A norma proíbe a execução de tubulão com pressão hiperbárica (ar comprimido)."
+},
+{
+"t": "As escavações com profundidade superior a 1,25 m devem ser protegidas com taludes ou escoramentos definidos em projeto elaborado por profissional legalmente habilitado e dispor de escadas ou rampas para acesso e saída.",
+"c": "A profundidade de referência é 1,25 m, tanto para a proteção quanto para os meios de acesso e saída rápida."
+},
+{
+"t": "As escavações só exigem escoramento quando a profundidade ultrapassa 2,00 m.",
+"c": "Dois metros é o limite do trabalho em altura (NR-35). Nas escavações é 1,25 m."
+},
+{
+"t": "Os escoramentos devem ser inspecionados semanalmente.",
+"c": "A inspeção dos escoramentos é diária."
+}
+],
+"correta": 2
+},
+{
+"norma": "NR-18",
+"ref": "18.9.4.2",
+"enunciado": "Uma equipe instalará sistema de guarda-corpo e rodapé como proteção coletiva contra quedas na periferia da laje. Segundo a NR-18, o travessão superior e o travessão intermediário devem ficar, respectivamente, a",
+"pagina": 19,
+"lote": "lote-01b",
+"id": "01b-031",
+"alternativas": [
+{
+"t": "1,0 m e 0,5 m de altura.",
+"c": "Medidas insuficientes para o travessão superior."
+},
+{
+"t": "1,1 m e 0,7 m de altura.",
+"c": "1,1 m é medida de guarda-corpo em outras normas; na NR-18 o superior fica a 1,2 m."
+},
+{
+"t": "1,2 m e 0,7 m de altura.",
+"c": "Travessão superior a 1,2 m (resistência à carga horizontal de 90 kgf/m) e intermediário a 0,7 m (66 kgf/m)."
+},
+{
+"t": "1,2 m e 0,9 m de altura.",
+"c": "O intermediário fica a 0,7 m."
+},
+{
+"t": "1,5 m e 0,7 m de altura.",
+"c": "O superior fica a 1,2 m."
+}
+],
+"correta": 2
+},
+{
+"norma": "NR-21",
+"ref": "21.13",
+"enunciado": "Conforme a NR-21 (Trabalhos a Céu Aberto), nas moradias fornecidas aos trabalhadores, as fossas negras devem estar, no mínimo, a",
+"pagina": 2,
+"lote": "lote-01b",
+"id": "01b-032",
+"alternativas": [
+{
+"t": "15 m do poço e 15 m da casa, dispensada a verificação de enchentes.",
+"c": "A distância da casa é 10 m e o local deve ser livre de enchentes."
+},
+{
+"t": "10 m do poço e 15 m da casa, em lugar livre de enchentes e à jusante do poço.",
+"c": "Inverte as duas distâncias."
+},
+{
+"t": "15 m do poço e 10 m da casa, em lugar livre de enchentes e à montante do poço.",
+"c": "À montante, a contaminação escoaria para o poço."
+},
+{
+"t": "50 m do poço e 10 m da casa, em lugar livre de enchentes.",
+"c": "Cinquenta metros é a distância mínima das moradias a construções de outra finalidade, como depósitos e estábulos."
+},
+{
+"t": "15 m do poço e 10 m da casa, em lugar livre de enchentes e à jusante do poço.",
+"c": "É a redação do item 21.13. \"À jusante\" significa abaixo do poço no sentido do escoamento, para não o contaminar."
+}
+],
+"correta": 4
+},
+{
+"norma": "NR-24",
+"ref": "24.4.2",
+"enunciado": "Um estabelecimento com 200 trabalhadores que utilizam vestiário precisa dimensioná-lo. Segundo a NR-24, a área mínima por trabalhador é dada por 1,5 menos o número de trabalhadores dividido por 1.000. A área mínima total do vestiário é de",
+"pagina": 5,
+"lote": "lote-01b",
+"id": "01b-033",
+"alternativas": [
+{
+"t": "150 m².",
+"c": "Resulta de 0,75 m² por trabalhador, regra dos estabelecimentos com mais de 750 trabalhadores."
+},
+{
+"t": "200 m².",
+"c": "Consideraria 1 m² por trabalhador, valor sem amparo no cálculo."
+},
+{
+"t": "260 m².",
+"c": "1,5 − 200/1.000 = 1,3 m² por trabalhador; 1,3 × 200 = 260 m²."
+},
+{
+"t": "300 m².",
+"c": "Multiplica 1,5 por 200 sem descontar a parcela 200/1.000."
+},
+{
+"t": "340 m².",
+"c": "Resulta de somar a parcela em vez de subtraí-la (1,7 × 200)."
+}
+],
+"correta": 2
+},
+{
+"norma": "NR-24",
+"ref": "24.3.5",
+"enunciado": "Em um setor com 85 trabalhadores por turno, há exposição e manuseio de substâncias tóxicas que impregnam a pele e as roupas. Conforme a NR-24 (Condições Sanitárias e de Conforto nos Locais de Trabalho), o número mínimo de chuveiros é",
+"pagina": 5,
+"lote": "lote-01b",
+"id": "01b-034",
+"alternativas": [
+{
+"t": "4.",
+"c": "Resultaria da proporção de 1 para cada 20, arredondada para baixo."
+},
+{
+"t": "5.",
+"c": "É a proporção de 1 para cada 20 ou fração, válida para poeiras, esforço físico ou calor intenso."
+},
+{
+"t": "8.",
+"c": "Usa a proporção certa, mas arredonda para baixo. A norma diz \"ou fração\"."
+},
+{
+"t": "9.",
+"c": "Um chuveiro para cada 10 trabalhadores ou fração: 85/10 = 8,5, logo 9."
+},
+{
+"t": "10.",
+"c": "Excede o mínimo calculado."
+}
+],
+"correta": 3
+},
+{
+"norma": "NR-24",
+"ref": "24.5.3",
+"enunciado": "Em relação aos locais para refeições, assinale a alternativa incorreta.",
+"pagina": 7,
+"lote": "lote-01b",
+"id": "01b-035",
+"alternativas": [
+{
+"t": "Os locais para atender mais de 30 (trinta) trabalhadores podem funcionar dentro da área de trabalho, desde que haja boa ventilação.",
+"c": "É a afirmação errada. Acima de 30 trabalhadores, o local deve ser destinado a esse fim e ficar fora da área de trabalho."
+},
+{
+"t": "Os locais para atender até 30 (trinta) trabalhadores podem ser destinados ou adaptados a esse fim.",
+"c": "Afirmação certa: item 24.5.2, alínea \"a\"."
+},
+{
+"t": "Nos locais para até 30 (trinta) trabalhadores, a empresa deve garantir, nas proximidades, meios para conservação e aquecimento das refeições e água potável.",
+"c": "Afirmação certa: item 24.5.2.1."
+},
+{
+"t": "É permitida a divisão dos trabalhadores do turno em grupos para a tomada de refeições, garantido o intervalo para alimentação e repouso.",
+"c": "Afirmação certa: item 24.5.1.1."
+},
+{
+"t": "Nos locais para mais de 30 (trinta) trabalhadores, os pisos devem ser revestidos de material lavável e impermeável.",
+"c": "Afirmação certa: item 24.5.3, alínea \"b\"."
+}
+],
+"correta": 0
+},
+{
+"norma": "NR-26",
+"ref": "26.4.2.2",
+"enunciado": "Segundo a NR-26 (Sinalização e Identificação de Segurança), a rotulagem preventiva de produto químico classificado como perigoso deve conter, entre outros elementos,",
+"pagina": 2,
+"lote": "lote-01b",
+"id": "01b-036",
+"alternativas": [
+{
+"t": "frases de perigo, nome do responsável pelo PGR e data da última avaliação de riscos.",
+"c": "São dados do PGR, não do rótulo."
+},
+{
+"t": "pictograma de perigo, palavra de advertência e frases de perigo e de precaução.",
+"c": "Os elementos são: identificação e composição do produto, pictograma, palavra de advertência, frases de perigo, frases de precaução e informações suplementares."
+},
+{
+"t": "palavra de advertência, limite de tolerância e grau de insalubridade.",
+"c": "Limite de tolerância e grau de insalubridade pertencem à NR-15."
+},
+{
+"t": "frases de precaução, número da CAT e telefone do SESMT.",
+"c": "Não são elementos da rotulagem."
+},
+{
+"t": "pictograma de perigo, número do CA e prazo de validade do EPI indicado.",
+"c": "CA e validade do EPI pertencem à NR-06."
+}
+],
+"correta": 1
+},
+{
+"norma": "NR-26",
+"ref": "26.4.3.1",
+"enunciado": "Uma empresa utiliza no processo produtivo um solvente classificado como perigoso. Sobre a ficha com dados de segurança desse produto, assinale a alternativa correta.",
+"pagina": 2,
+"lote": "lote-01b",
+"id": "01b-037",
+"alternativas": [
+{
+"t": "A ficha deve ser elaborada pelo SESMT da empresa usuária do produto.",
+"c": "A elaboração cabe ao fabricante ou ao fornecedor nacional do produto importado."
+},
+{
+"t": "O fabricante ou, no caso de importação, o fornecedor no mercado nacional deve elaborar e tornar disponível a ficha com dados de segurança do produto químico perigoso.",
+"c": "É o dever do item 26.4.3.1. Ao empregador cabe assegurar o acesso dos trabalhadores às fichas."
+},
+{
+"t": "O acesso à ficha é restrito aos membros da CIPA e do SESMT.",
+"c": "O empregador deve assegurar o acesso dos trabalhadores às fichas dos produtos que utilizam."
+},
+{
+"t": "A existência da ficha dispensa a rotulagem preventiva do produto.",
+"c": "Rótulo e ficha são exigências cumulativas para o produto perigoso."
+},
+{
+"t": "A existência da ficha dispensa o treinamento dos trabalhadores.",
+"c": "Os trabalhadores devem receber treinamento para compreender a rotulagem e a ficha e sobre perigos, uso seguro e emergências."
+}
+],
+"correta": 1
+},
+{
+"norma": "NR-32",
+"ref": "32.5.3.2",
+"enunciado": "Em um hospital, o técnico de segurança do trabalho inspeciona o descarte de materiais perfurocortantes. De acordo com a NR-32 (Segurança e Saúde no Trabalho em Serviços de Saúde), assinale a alternativa correta.",
+"pagina": 19,
+"lote": "lote-01c",
+"id": "01c-001",
+"alternativas": [
+{
+"t": "O limite máximo de enchimento do recipiente deve estar localizado 5 cm abaixo do bocal, e o recipiente deve ser mantido em suporte exclusivo, em altura que permita a visualização da abertura.",
+"c": "São as regras dos itens 32.5.3.2 e 32.5.3.2.1."
+},
+{
+"t": "O recipiente pode ser preenchido até 2/3 de sua capacidade, medida que substitui a marcação do limite de enchimento.",
+"c": "Dois terços é o limite dos sacos plásticos. Para perfurocortantes, 5 cm abaixo do bocal."
+},
+{
+"t": "O recipiente cheio pode ser arrastado até a sala de armazenamento temporário, para evitar contato com o corpo.",
+"c": "No transporte manual é vedado o arrasto, e não deve haver contato do recipiente com outras partes do corpo."
+},
+{
+"t": "O reencape de agulhas é admitido quando feito com as duas mãos e com luvas de procedimento.",
+"c": "São vedados o reencape e a desconexão manual de agulhas, com ou sem luvas."
+},
+{
+"t": "O descarte é responsabilidade exclusiva da equipe de higienização.",
+"c": "Quem utiliza o objeto perfurocortante é o responsável pelo seu descarte."
+}
+],
+"correta": 0
+},
+{
+"norma": "NR-32",
+"ref": "32.2.4.5",
+"enunciado": "Quanto às medidas de proteção contra agentes biológicos nos serviços de saúde, analise as afirmativas a seguir e assinale a alternativa correta.",
+"afirmativas": [
+{
+"n": "I",
+"t": "O uso de luvas não substitui o processo de lavagem das mãos, que deve ocorrer, no mínimo, antes e depois do uso das luvas.",
+"v": true,
+"c": "Verdadeira. Regra do item 32.2.4.3."
+},
+{
+"n": "II",
+"t": "O uso de adornos nos postos de trabalho é permitido, desde que cobertos pelas luvas.",
+"v": false,
+"c": "Falsa. O empregador deve vedar o uso de adornos nos postos de trabalho, sem essa ressalva."
+},
+{
+"n": "III",
+"t": "Os trabalhadores podem deixar o local de trabalho com as vestimentas de trabalho, desde que por período inferior a uma hora.",
+"v": false,
+"c": "Falsa. Os trabalhadores não devem deixar o local de trabalho com os EPIs e as vestimentas utilizados em suas atividades."
+},
+{
+"n": "IV",
+"t": "Trabalhadores com feridas ou lesões nos membros superiores só podem iniciar suas atividades após avaliação médica obrigatória, com emissão de documento de liberação para o trabalho.",
+"v": true,
+"c": "Verdadeira. Item 32.2.4.4."
+}
+],
+"pagina": 3,
+"lote": "lote-01c",
+"id": "01c-002",
+"alternativas": [
+{
+"t": "Apenas as afirmativas I, II e IV estão corretas.",
+"c": "Inclui a II, que é falsa."
+},
+{
+"t": "Apenas as afirmativas I, III e IV estão corretas.",
+"c": "Inclui a III, que é falsa."
+},
+{
+"t": "Apenas as afirmativas II e III estão corretas.",
+"c": "Inclui a II e III, que são falsas e deixa de fora a I e IV, que são verdadeiras."
+},
+{
+"t": "Apenas as afirmativas I e IV estão corretas.",
+"c": "Reúne exatamente as afirmativas verdadeiras."
+},
+{
+"t": "Apenas as afirmativas I e II estão corretas.",
+"c": "Inclui a II, que é falsa e deixa de fora a IV, que é verdadeira."
+}
+],
+"correta": 3
+},
+{
+"norma": "NR-32",
+"ref": "32.2.4.17.1",
+"enunciado": "A todo trabalhador dos serviços de saúde deve ser fornecido, gratuitamente, programa de imunização ativa, além das vacinas estabelecidas no PCMSO, contra",
+"pagina": 5,
+"lote": "lote-01c",
+"id": "01c-003",
+"alternativas": [
+{
+"t": "sarampo, difteria e hepatite B.",
+"c": "O sarampo não está no rol do item; falta o tétano."
+},
+{
+"t": "tétano, difteria e influenza.",
+"c": "A influenza não está no rol do item, embora possa constar no PCMSO."
+},
+{
+"t": "tétano, hepatite A e hepatite B.",
+"c": "A hepatite A não está no rol do item; pode ser incluída pelo PCMSO."
+},
+{
+"t": "tétano e hepatite B, apenas.",
+"c": "Esse par é o destaque da NR-38. Na NR-32 inclui-se a difteria."
+},
+{
+"t": "tétano, difteria e hepatite B.",
+"c": "São as três imunizações citadas no item 32.2.4.17.1."
+}
+],
+"correta": 4
+},
+{
+"norma": "NR-32",
+"ref": "32.4.5.3",
+"enunciado": "Acerca das radiações ionizantes nos serviços de saúde, assinale a alternativa incorreta.",
+"pagina": 12,
+"lote": "lote-01c",
+"id": "01c-004",
+"alternativas": [
+{
+"t": "Toda trabalhadora com gravidez confirmada deve ser afastada das atividades com radiações ionizantes, com remanejamento para atividade compatível com seu nível de formação.",
+"c": "Afirmação certa: item 32.4.4."
+},
+{
+"t": "A monitoração individual externa deve ser feita por dosimetria com periodicidade mensal.",
+"c": "Afirmação certa: item 32.4.5.2."
+},
+{
+"t": "Toda instalação radiativa deve dispor de monitoração individual e de áreas.",
+"c": "Afirmação certa: item 32.4.5."
+},
+{
+"t": "Na ocorrência ou suspeita de exposição acidental, os dosímetros devem ser encaminhados para leitura no prazo máximo de 72 (setenta e duas) horas.",
+"c": "É a afirmação errada. O prazo máximo é de 24 horas."
+},
+{
+"t": "Os dosímetros individuais devem ser obtidos, calibrados e avaliados exclusivamente em laboratórios acreditados pela CNEN.",
+"c": "Afirmação certa: item 32.4.5.1."
+}
+],
+"correta": 3
+},
+{
+"norma": "NR-32",
+"ref": "32.3.9.4.6",
+"enunciado": "Em serviço de quimioterapia antineoplásica, uma farmacêutica que prepara os medicamentos informou estar amamentando. Conforme a NR-32, compete ao empregador",
+"pagina": 10,
+"lote": "lote-01c",
+"id": "01c-005",
+"alternativas": [
+{
+"t": "reduzir pela metade o tempo diário de manipulação.",
+"c": "A norma determina o afastamento da atividade, não a redução de tempo."
+},
+{
+"t": "mantê-la na atividade mediante autorização por escrito do médico do trabalho.",
+"c": "A autorização médica por escrito é prevista para gestantes em área com gases ou vapores anestésicos, não para quimioterápicos."
+},
+{
+"t": "mantê-la na atividade, pois o afastamento só alcança as gestantes.",
+"c": "O afastamento alcança também as nutrizes."
+},
+{
+"t": "mantê-la na atividade, desde que use dois pares de luvas e máscara.",
+"c": "O reforço de EPI não afasta a obrigação."
+},
+{
+"t": "afastá-la das atividades, assim como as trabalhadoras gestantes.",
+"c": "O empregador deve afastar das atividades as trabalhadoras gestantes e nutrizes."
+}
+],
+"correta": 4
+},
+{
+"norma": "NR-35",
+"ref": "35.5.8.2",
+"enunciado": "Uma equipe fará atividade não rotineira de trabalho em altura. Quanto à Permissão de Trabalho (PT), a NR-35 (Trabalho em Altura) estabelece que",
+"pagina": 5,
+"lote": "lote-01c",
+"id": "01c-006",
+"alternativas": [
+{
+"t": "ela deve ser emitida exclusivamente em meio físico.",
+"c": "Pode ser emitida em meio físico ou digital."
+},
+{
+"t": "sua validade se limita à duração da atividade, restrita ao turno ou à jornada, podendo ser revalidada pelo responsável pela aprovação se não mudarem as condições nem a equipe.",
+"c": "É a redação do item 35.5.8.2. As duas condições, condições estabelecidas e equipe, devem permanecer iguais."
+},
+{
+"t": "sua validade é de 24 horas, prorrogável automaticamente.",
+"c": "O teto de 24 horas é da PT de poda de árvores (NR-38), e nem lá há prorrogação automática."
+},
+{
+"t": "ela pode ser revalidada mesmo com a troca de integrantes da equipe, desde que todos sejam capacitados.",
+"c": "A mudança na equipe impede a revalidação; é preciso emitir nova PT."
+},
+{
+"t": "ela é dispensável, bastando que a Análise de Risco conste do procedimento operacional.",
+"c": "Essa possibilidade é das atividades rotineiras. As não rotineiras exigem PT."
+}
+],
+"correta": 1
+},
+{
+"norma": "NR-35",
+"ref": "35.6.6.4",
+"enunciado": "Quanto às inspeções do Sistema de Proteção Individual contra Quedas (SPIQ), analise as afirmativas a seguir e assinale a alternativa correta.",
+"afirmativas": [
+{
+"n": "I",
+"t": "A inspeção inicial é realizada entre o recebimento e a primeira utilização do sistema.",
+"v": true,
+"c": "Verdadeira. Item 35.6.6.1."
+},
+{
+"n": "II",
+"t": "A inspeção periódica deve ser realizada no mínimo uma vez a cada vinte e quatro meses.",
+"v": false,
+"c": "Falsa. O intervalo máximo é de doze meses, podendo ser reduzido conforme uso e exposição."
+},
+{
+"n": "III",
+"t": "Todas as inspeções rotineiras devem ser registradas, ainda que nenhum elemento seja recusado.",
+"v": false,
+"c": "Falsa. Registram-se as iniciais, as periódicas e as rotineiras que tiverem elementos recusados."
+},
+{
+"n": "IV",
+"t": "A inspeção rotineira é realizada antes do início dos trabalhos.",
+"v": true,
+"c": "Verdadeira. Item 35.6.6.2."
+}
+],
+"pagina": 6,
+"lote": "lote-01c",
+"id": "01c-007",
+"alternativas": [
+{
+"t": "Apenas as afirmativas I e IV estão corretas.",
+"c": "Reúne exatamente as afirmativas verdadeiras."
+},
+{
+"t": "Apenas as afirmativas II e III estão corretas.",
+"c": "Inclui a II e III, que são falsas e deixa de fora a I e IV, que são verdadeiras."
+},
+{
+"t": "Apenas as afirmativas I, III e IV estão corretas.",
+"c": "Inclui a III, que é falsa."
+},
+{
+"t": "Apenas as afirmativas I e II estão corretas.",
+"c": "Inclui a II, que é falsa e deixa de fora a IV, que é verdadeira."
+},
+{
+"t": "Todas as afirmativas estão corretas.",
+"c": "Inclui a II e III, que são falsas."
+}
+],
+"correta": 0
+},
+{
+"norma": "NR-35",
+"ref": "35.6.7",
+"enunciado": "O Sistema de Proteção Individual contra Quedas deve ser selecionado de forma que a força de impacto transmitida ao trabalhador, em eventual queda, seja de, no máximo,",
+"pagina": 6,
+"lote": "lote-01c",
+"id": "01c-008",
+"alternativas": [
+{
+"t": "4 kN.",
+"c": "Valor inferior ao limite adotado pela norma."
+},
+{
+"t": "6 kN.",
+"c": "É o limite dos itens 35.6.7 e 35.6.11, alínea \"d\". Por isso o talabarte de retenção de queda deve ter absorvedor de energia."
+},
+{
+"t": "9 kN.",
+"c": "Acima do limite da norma."
+},
+{
+"t": "12 kN.",
+"c": "Acima do limite da norma."
+},
+{
+"t": "15 kN.",
+"c": "Acima do limite da norma. É valor associado à resistência de componentes, não à força no trabalhador."
+}
+],
+"correta": 1
+},
+{
+"norma": "NR-35",
+"ref": "35.4.2.2",
+"enunciado": "Em relação à capacitação e à autorização para trabalho em altura, assinale a alternativa correta.",
+"pagina": 3,
+"lote": "lote-01c",
+"id": "01c-009",
+"alternativas": [
+{
+"t": "O treinamento inicial, de 8 (oito) horas, pode ser feito a distância quanto ao conteúdo teórico.",
+"c": "Os treinamentos da NR-35 devem ser realizados na modalidade presencial."
+},
+{
+"t": "Trabalhador autorizado é todo aquele capacitado, independentemente da avaliação do seu estado de saúde.",
+"c": "O autorizado é o capacitado cujo estado de saúde foi avaliado, tendo sido considerado apto."
+},
+{
+"t": "Considera-se trabalho em altura toda atividade executada a partir de 2,00 m, inclusive, do nível inferior.",
+"c": "É a atividade executada acima de 2,00 m do nível inferior, onde haja risco de queda."
+},
+{
+"t": "O treinamento periódico deve ser realizado a cada dois anos, com carga horária mínima de oito horas, na modalidade presencial.",
+"c": "Combina os itens 35.4.2.2 e 35.4.5: a versão atual da norma exige modalidade presencial para os treinamentos nela previstos."
+},
+{
+"t": "A aptidão para trabalho em altura dispensa anotação no atestado de saúde ocupacional.",
+"c": "A aptidão deve ser consignada no ASO (item 35.4.4.1)."
+}
+],
+"correta": 3
+},
+{
+"norma": "NR-38",
+"ref": "38.6.2.2",
+"enunciado": "Na coleta de resíduos sólidos, a NR-38 (Segurança e Saúde no Trabalho nas Atividades de Limpeza Urbana e Manejo de Resíduos Sólidos) admite o uso da plataforma operacional do veículo coletor-compactador pelos coletores, nas áreas de trabalho, desde que",
+"pagina": 5,
+"lote": "lote-01c",
+"id": "01c-010",
+"alternativas": [
+{
+"t": "a plataforma também seja usada no trajeto entre a garagem e a área de coleta.",
+"c": "É vedado o transporte nas partes externas entre a organização e as áreas de coleta."
+},
+{
+"t": "os coletores permaneçam na plataforma durante a marcha à ré, para orientar o motorista.",
+"c": "É vedada a permanência na plataforma quando o veículo operar em marcha à ré."
+},
+{
+"t": "os coletores permaneçam na plataforma durante a compactação, segurando os balaústres.",
+"c": "Não devem permanecer na plataforma durante a operação do mecanismo de compactação."
+},
+{
+"t": "a velocidade do caminhão seja limitada a 20 km/h, e a subida e a descida ocorram em baixa velocidade.",
+"c": "O limite é 10 km/h, e subir ou descer só com o veículo parado."
+},
+{
+"t": "a velocidade do caminhão seja limitada a 10 km/h, e a subida e a descida ocorram apenas com o veículo parado.",
+"c": "São os procedimentos das alíneas \"a\" e \"b\" do item 38.6.2.2."
+}
+],
+"correta": 4
+},
+{
+"norma": "NR-38",
+"ref": "38.8.3.2",
+"enunciado": "A respeito das atividades de poda de árvores e varrição, assinale a alternativa incorreta.",
+"pagina": 8,
+"lote": "lote-01c",
+"id": "01c-011",
+"alternativas": [
+{
+"t": "A Permissão de Trabalho para a poda pode ter validade de até 48 (quarenta e oito) horas, se mantida a equipe.",
+"c": "É a afirmação errada. A validade se limita à duração da atividade e não pode exceder 24 horas."
+},
+{
+"t": "Na poda, não é permitido o uso de ferramenta de corte por impacto.",
+"c": "Afirmação certa: item 38.8.8."
+},
+{
+"t": "Todo trabalho de poda de árvores deve ser precedido de Análise de Riscos.",
+"c": "Afirmação certa: item 38.8.1."
+},
+{
+"t": "É proibida a escalada livre para a execução das atividades de poda.",
+"c": "Afirmação certa: item 38.8.4.1, que também proíbe a ancoragem nos galhos a serem cortados."
+},
+{
+"t": "A varrição deve, preferencialmente, ser realizada no contrafluxo do trânsito.",
+"c": "Afirmação certa: item 38.7.1."
+}
+],
+"correta": 0
+},
+{
+"norma": "NHO-01",
+"ref": "5.2",
+"enunciado": "Durante a jornada, um trabalhador fica exposto a 1.000 impactos sonoros. Pelo critério da NHO 01 (Avaliação da Exposição Ocupacional ao Ruído), em que Np = 160 − 10 log n, o nível de pico máximo admissível e o nível de ação são, respectivamente,",
+"pagina": 21,
+"lote": "lote-01c",
+"id": "01c-012",
+"alternativas": [
+{
+"t": "120 dB (Lin) e 117 dB (Lin).",
+"c": "É o resultado para 10.000 impactos."
+},
+{
+"t": "130 dB (Lin) e 127 dB (Lin).",
+"c": "log 1.000 = 3; Np = 160 − 30 = 130 dB. O nível de ação é Np − 3, ou seja, 127 dB."
+},
+{
+"t": "130 dB (Lin) e 125 dB (Lin).",
+"c": "O nível de ação é obtido subtraindo 3 dB, não 5 dB."
+},
+{
+"t": "140 dB (Lin) e 137 dB (Lin).",
+"c": "É o resultado para 100 impactos. E 140 dB (Lin) é o valor teto."
+},
+{
+"t": "157 dB (Lin) e 154 dB (Lin).",
+"c": "Subtraiu log n sem multiplicar por 10."
+}
+],
+"correta": 1
+},
+{
+"norma": "NHO-01",
+"ref": "6.6.1.1",
+"enunciado": "Uma dosimetria de jornada completa de 8 horas, feita segundo a NHO 01, resultou em dose diária de 200%. Considerando o critério de referência de 85 dB(A) e o incremento de duplicação de dose igual a 3, o nível de exposição normalizado (NEN) aproximado e a conclusão correspondente são",
+"pagina": 34,
+"lote": "lote-01c",
+"id": "01c-013",
+"alternativas": [
+{
+"t": "87 dB(A); exposição acima do nível de ação e abaixo do limite de exposição.",
+"c": "O valor não corresponde ao cálculo, e dose de 200% já ultrapassa o limite, que é de 100%."
+},
+{
+"t": "88 dB(A); exposição acima do limite, com adoção imediata de medidas de controle.",
+"c": "Com q = 3, dobrar a dose equivale a somar 3 dB: 85 + 3 = 88 dB(A). Dose acima de 100% excede o limite e exige medidas imediatas."
+},
+{
+"t": "90 dB(A); exposição acima do limite, com adoção imediata de medidas de controle.",
+"c": "90 dB(A) resultaria de q = 5, que é o critério da NR-15, não o da NHO 01."
+},
+{
+"t": "88 dB(A); exposição aceitável, com manutenção da condição existente.",
+"c": "O nível está certo, mas a conclusão não: aceitável é dose de até 50%."
+},
+{
+"t": "170 dB(A); exposição acima do valor teto.",
+"c": "Multiplicar o nível em decibéis pela dose não tem sentido: a escala é logarítmica."
+}
+],
+"correta": 1
+},
+{
+"norma": "NHO-08",
+"ref": "7.5 Cálculo do volume e da concentração",
+"enunciado": "Na coleta de material particulado conforme a NHO 08, a bomba operou com vazão média de 2,0 L/min durante 400 minutos, e o laboratório informou massa de 2,4 mg de particulado no filtro. A concentração no ar amostrado é de",
+"pagina": 21,
+"lote": "lote-01c",
+"id": "01c-014",
+"alternativas": [
+{
+"t": "0,003 mg/m³.",
+"c": "Dividiu a massa pelo volume em litros (800 L) sem converter para metros cúbicos."
+},
+{
+"t": "0,3 mg/m³.",
+"c": "Erro de uma casa decimal na conversão do volume."
+},
+{
+"t": "1,92 mg/m³.",
+"c": "Multiplicou a massa pelo volume (2,4 × 0,8) em vez de dividir."
+},
+{
+"t": "3,0 mg/m³.",
+"c": "V = 2,0 × 400 / 1.000 = 0,8 m³. C = 2,4 / 0,8 = 3,0 mg/m³."
+},
+{
+"t": "6,0 mg/m³.",
+"c": "Usou metade do volume realmente amostrado."
+}
+],
+"correta": 3
+},
+{
+"norma": "NHO-09",
+"ref": "Quadro 1 (Critério de julgamento e tomada de decisão)",
+"enunciado": "A avaliação da vibração de corpo inteiro de um operador de empilhadeira resultou em aren de 1,0 m/s² e VDVR de 15 m/s^1,75. Segundo o Quadro 1 da NHO 09, considerando o parâmetro mais desfavorável, a exposição está",
+"pagina": 40,
+"lote": "lote-01c",
+"id": "01c-015",
+"alternativas": [
+{
+"t": "na região aceitável, com atuação recomendada de manutenção da condição existente.",
+"c": "A região aceitável vai até aren de 0,5 m/s² e VDVR de 9,1 m/s^1,75."
+},
+{
+"t": "sem possibilidade de julgamento, pois os dois parâmetros indicaram faixas diferentes.",
+"c": "A divergência não impede o julgamento; adota-se a condição mais desfavorável."
+},
+{
+"t": "na região de incerteza, com atuação recomendada de medidas preventivas e corretivas visando à redução da exposição diária.",
+"c": "A aren de 1,0 m/s² cai na faixa de 0,9 a 1,1 (região de incerteza). O VDVR de 15 estaria só acima do nível de ação, mas prevalece a condição mais crítica."
+},
+{
+"t": "acima do nível de ação, fora da região de incerteza, com atuação recomendada apenas de medidas preventivas.",
+"c": "Valeria se só o VDVR fosse considerado (faixa entre 9,1 e 16,4)."
+},
+{
+"t": "acima do limite de exposição, com adoção imediata de medidas corretivas.",
+"c": "O limite é aren de 1,1 m/s² ou VDVR de 21 m/s^1,75, não ultrapassados."
+}
+],
+"correta": 2
+},
+{
+"norma": "NHO-10",
+"ref": "Quadro 1 (Critério de julgamento e tomada de decisão)",
+"enunciado": "De acordo com a NHO 10 (Avaliação da Exposição Ocupacional a Vibrações em Mãos e Braços), o nível de ação e o limite de exposição ocupacional diária, em aceleração resultante de exposição normalizada (aren), são, respectivamente,",
+"pagina": 38,
+"lote": "lote-01c",
+"id": "01c-016",
+"alternativas": [
+{
+"t": "0,5 m/s² e 1,1 m/s².",
+"c": "São os valores de corpo inteiro, da NHO 09."
+},
+{
+"t": "1,1 m/s² e 5,0 m/s².",
+"c": "Mistura o limite de corpo inteiro com o de mãos e braços."
+},
+{
+"t": "2,5 m/s² e 3,5 m/s².",
+"c": "3,5 m/s² é o início da região de incerteza, não o limite."
+},
+{
+"t": "2,5 m/s² e 5,0 m/s².",
+"c": "Nível de ação de 2,5 m/s² e limite de 5,0 m/s², os mesmos do Anexo I da NR-09 para mãos e braços."
+},
+{
+"t": "3,5 m/s² e 5,0 m/s².",
+"c": "3,5 m/s² não é o nível de ação; é o início da região de incerteza."
+}
+],
+"correta": 3
+},
+{
+"norma": "NHO-11",
+"ref": "6.4 Procedimento de medição",
+"enunciado": "Na avaliação dos níveis de iluminamento em ambiente interno, o avaliador verificou que o plano da tarefa visual não estava definido. Segundo a NHO 11, a leitura deve ser realizada a",
+"pagina": 18,
+"lote": "lote-01c",
+"id": "01c-017",
+"alternativas": [
+{
+"t": "0,50 m do piso.",
+"c": "Altura não prevista para essa situação."
+},
+{
+"t": "0,75 m do piso.",
+"c": "A leitura é feita no plano da tarefa visual ou, quando este não for definido, a 0,75 m do piso."
+},
+{
+"t": "1,00 m do piso.",
+"c": "Altura não prevista para essa situação."
+},
+{
+"t": "1,20 m do piso.",
+"c": "Altura não prevista para essa situação."
+},
+{
+"t": "1,50 m do piso.",
+"c": "Altura não prevista para essa situação."
+}
+],
+"correta": 1
+},
+{
+"norma": "CSCIP",
+"ref": "Artigos 25 e 26",
+"enunciado": "O Código de Segurança Contra Incêndio e Pânico (CSCIP) do Corpo de Bombeiros Militar do Paraná classifica as edificações e áreas de risco, para efeito de exigência das medidas de segurança, quanto",
+"pagina": 8,
+"lote": "lote-01c",
+"id": "01c-018",
+"alternativas": [
+{
+"t": "à altura, ao material construtivo e ao número de saídas de emergência.",
+"c": "Saídas de emergência são medida de segurança, e o material construtivo não é critério do artigo 25."
+},
+{
+"t": "à área construída, à lotação e ao grau de risco da NR-04.",
+"c": "O grau de risco da NR-04 serve ao dimensionamento do SESMT, sem relação com o CSCIP."
+},
+{
+"t": "à ocupação, à altura e ao número de brigadistas.",
+"c": "A brigada de incêndio é medida de segurança (artigo 26), não critério de classificação."
+},
+{
+"t": "à ocupação, à idade da construção e à carga de incêndio.",
+"c": "A idade da construção não é critério de classificação do artigo 25."
+},
+{
+"t": "à ocupação, à altura e à carga de incêndio.",
+"c": "São os três critérios do artigo 25, detalhados nas tabelas 1, 2 e 3 do Código."
+}
+],
+"correta": 4
+},
+{
+"norma": "NPT-016",
+"ref": "5.3.1",
+"enunciado": "Sobre o plano de emergência contra incêndio tratado na NPT 016 do Corpo de Bombeiros do Paraná, assinale a alternativa correta.",
+"pagina": 4,
+"lote": "lote-01c",
+"id": "01c-019",
+"alternativas": [
+{
+"t": "O acionamento do Corpo de Bombeiros só deve ocorrer depois de esgotado o combate pela brigada.",
+"c": "O apoio externo deve ser acionado de imediato, preferencialmente por um brigadista."
+},
+{
+"t": "Após o simulado, a avaliação das falhas pode ser feita na reunião ordinária seguinte, sem ata.",
+"c": "Imediatamente após o simulado deve haver reunião extraordinária, com ata."
+},
+{
+"t": "Devem ser realizados exercícios simulados de abandono de área, parciais e completos, com a participação de todos os ocupantes, sendo recomendada periodicidade máxima de um ano para os simulados completos.",
+"c": "É a redação do item 5.3.1."
+},
+{
+"t": "Os exercícios simulados completos devem ocorrer a cada dois anos, com a participação apenas da brigada de incêndio.",
+"c": "Participam todos os ocupantes, e a periodicidade máxima recomendada é de um ano."
+},
+{
+"t": "A elaboração do plano dispensa a análise preliminar dos riscos de incêndio quando há brigada constituída.",
+"c": "A análise preliminar dos riscos é necessária para elaborar o plano, com ou sem brigada."
+}
+],
+"correta": 2
+},
+{
+"norma": "NPT-017",
+"ref": "6.2",
+"enunciado": "Uma edificação que exige brigada de incêndio tem população potencialmente exposta de 1.050 pessoas e não contará com brigadistas profissionais. Segundo a proporção da NPT 017, a brigada deve ser composta por, no mínimo,",
+"pagina": 3,
+"lote": "lote-01c",
+"id": "01c-020",
+"alternativas": [
+{
+"t": "5 brigadistas orgânicos.",
+"c": "Arredondou para baixo. A norma manda considerar o número inteiro imediatamente superior."
+},
+{
+"t": "6 brigadistas orgânicos.",
+"c": "Um brigadista orgânico para cada 200 pessoas: 1.050/200 = 5,25, logo 6."
+},
+{
+"t": "10 brigadistas orgânicos.",
+"c": "Usou a proporção de 1 para cada 100, inexistente na norma."
+},
+{
+"t": "11 brigadistas orgânicos.",
+"c": "Usou a proporção de 1 para cada 100, com arredondamento para cima."
+},
+{
+"t": "21 brigadistas orgânicos.",
+"c": "Usou a proporção de 1 para cada 50."
+}
+],
+"correta": 1
+},
+{
+"norma": "NPT-021",
+"ref": "Tabela 1 (Distância máxima de caminhamento)",
+"enunciado": "Conforme a NPT 021 do Corpo de Bombeiros do Paraná, as distâncias máximas de caminhamento até o extintor portátil, para risco leve, risco moderado e risco elevado, são, respectivamente,",
+"pagina": 3,
+"lote": "lote-01c",
+"id": "01c-021",
+"alternativas": [
+{
+"t": "15 m, 20 m e 25 m.",
+"c": "Inverte a lógica: quanto maior o risco, menor a distância a percorrer."
+},
+{
+"t": "20 m, 15 m e 10 m.",
+"c": "Valores deslocados; o risco leve admite 25 m."
+},
+{
+"t": "25 m, 20 m e 15 m.",
+"c": "São os valores da Tabela 1 da NPT 021."
+},
+{
+"t": "25 m, 15 m e 10 m.",
+"c": "Só o valor do risco leve está certo."
+},
+{
+"t": "30 m, 20 m e 10 m.",
+"c": "Só o valor do risco moderado está certo."
+}
+],
+"correta": 2
+},
+{
+"norma": "NPT-021",
+"ref": "5.2.2.1",
+"enunciado": "Quanto à instalação de extintores, segundo a NPT 021, assinale a alternativa incorreta.",
+"pagina": 4,
+"lote": "lote-01c",
+"id": "01c-022",
+"alternativas": [
+{
+"t": "É permitida a proteção de toda a edificação unicamente por extintores sobrerrodas, desde que haja livre acesso.",
+"c": "É a afirmação errada. Admite-se, no máximo, a proteção da metade da área total do risco por sobrerrodas, com complemento de extintores portáteis."
+},
+{
+"t": "O extintor de pó ABC pode substituir qualquer tipo de extintor de classes específicas A, B e C dentro de uma edificação.",
+"c": "Afirmação certa: item 5.2.1.5.1."
+},
+{
+"t": "Deve ser instalado pelo menos um extintor a não mais de 5 m da entrada principal da edificação e das escadas nos demais pavimentos.",
+"c": "Afirmação certa: item 5.2.1.4."
+},
+{
+"t": "Os extintores não devem ser instalados em escadas.",
+"c": "Afirmação certa: item 5.2.1.3."
+},
+{
+"t": "A parte inferior do extintor portátil fixado em parede deve permanecer, no mínimo, a 0,10 m do piso acabado.",
+"c": "Afirmação certa: item 5.2.1.1."
+}
+],
+"correta": 0
+},
+{
+"norma": "ECA",
+"ref": "Art. 18-A",
+"enunciado": "Conforme o Estatuto da Criança e do Adolescente (Lei nº 8.069/1990), considera-se tratamento cruel ou degradante a conduta ou forma cruel de tratamento em relação à criança ou ao adolescente que",
+"pagina": 7,
+"lote": "lote-01c",
+"id": "01c-023",
+"alternativas": [
+{
+"t": "resulte em lesão corporal comprovada por laudo pericial.",
+"c": "A lei não exige laudo, e a lesão integra o conceito de castigo físico."
+},
+{
+"t": "resulte em sofrimento físico ou lesão.",
+"c": "É a definição de castigo físico, do inciso I. A banca costuma trocar os dois conceitos."
+},
+{
+"t": "seja repetida, pois um ato isolado não configura tratamento cruel.",
+"c": "A lei não exige repetição."
+},
+{
+"t": "seja praticada exclusivamente pelos pais ou responsáveis.",
+"c": "A proteção alcança também família ampliada, agentes públicos executores de medidas socioeducativas e qualquer pessoa encarregada de cuidar."
+},
+{
+"t": "humilhe, ameace gravemente ou ridicularize.",
+"c": "São as três hipóteses do inciso II do parágrafo único do artigo 18-A."
+}
+],
+"correta": 4
+},
+{
+"norma": "ECA",
+"ref": "Art. 121",
+"enunciado": "Sobre a medida socioeducativa de internação, analise as afirmativas a seguir e assinale a alternativa correta.",
+"afirmativas": [
+{
+"n": "I",
+"t": "Em nenhuma hipótese o período máximo de internação excederá a três anos.",
+"v": true,
+"c": "Verdadeira. Artigo 121, § 3º."
+},
+{
+"n": "II",
+"t": "A medida não comporta prazo determinado, devendo sua manutenção ser reavaliada, mediante decisão fundamentada, no máximo a cada seis meses.",
+"v": true,
+"c": "Verdadeira. Artigo 121, § 2º."
+},
+{
+"n": "III",
+"t": "A liberação será compulsória aos dezoito anos de idade.",
+"v": false,
+"c": "Falsa. A liberação compulsória ocorre aos vinte e um anos (artigo 121, § 5º)."
+},
+{
+"n": "IV",
+"t": "Na hipótese de descumprimento reiterado e injustificável de medida anteriormente imposta, o prazo de internação não poderá ser superior a três meses.",
+"v": true,
+"c": "Verdadeira. Artigo 122, § 1º."
+}
+],
+"pagina": 41,
+"lote": "lote-01c",
+"id": "01c-024",
+"alternativas": [
+{
+"t": "Apenas as afirmativas I, II e IV estão corretas.",
+"c": "Reúne exatamente as afirmativas verdadeiras."
+},
+{
+"t": "Apenas as afirmativas I e III estão corretas.",
+"c": "Inclui a III, que é falsa e deixa de fora a II e IV, que são verdadeiras."
+},
+{
+"t": "Todas as afirmativas estão corretas.",
+"c": "Inclui a III, que é falsa."
+},
+{
+"t": "Apenas as afirmativas II, III e IV estão corretas.",
+"c": "Inclui a III, que é falsa e deixa de fora a I, que é verdadeira."
+},
+{
+"t": "Apenas as afirmativas I e II estão corretas.",
+"c": "Deixa de fora a IV, que é verdadeira."
+}
+],
+"correta": 0
+},
+{
+"norma": "ECA",
+"ref": "Art. 136",
+"enunciado": "São atribuições do Conselho Tutelar, segundo o Estatuto da Criança e do Adolescente, exceto",
+"pagina": 44,
+"lote": "lote-01c",
+"id": "01c-025",
+"alternativas": [
+{
+"t": "decretar a perda ou a suspensão do poder familiar.",
+"c": "Não é atribuição do Conselho. A perda e a suspensão são decretadas judicialmente (artigo 24). Ao Conselho cabe representar ao Ministério Público para a ação."
+},
+{
+"t": "requisitar serviços públicos nas áreas de saúde, educação, serviço social, previdência, trabalho e segurança.",
+"c": "É atribuição do artigo 136, inciso III, alínea \"a\" (a redação atual diz \"assistência social\")."
+},
+{
+"t": "encaminhar ao Ministério Público notícia de fato que constitua infração administrativa ou penal contra os direitos da criança ou do adolescente.",
+"c": "É atribuição do artigo 136, inciso IV."
+},
+{
+"t": "expedir notificações.",
+"c": "É atribuição do artigo 136, inciso VII."
+},
+{
+"t": "assessorar o Poder Executivo local na elaboração da proposta orçamentária para planos e programas de atendimento dos direitos da criança e do adolescente.",
+"c": "É atribuição do artigo 136, inciso IX."
+}
+],
+"correta": 0
+},
+{
+"norma": "ECA",
+"ref": "Art. 132",
+"enunciado": "Em relação à composição e ao funcionamento do Conselho Tutelar, assinale a alternativa correta.",
+"pagina": 43,
+"lote": "lote-01c",
+"id": "01c-026",
+"alternativas": [
+{
+"t": "Para a candidatura, exige-se idade superior a 18 (dezoito) anos e residência no município.",
+"c": "A idade exigida é superior a vinte e um anos (artigo 133)."
+},
+{
+"t": "É composto de 7 (sete) membros, escolhidos pela população local para mandato de 3 (três) anos.",
+"c": "São cinco membros e mandato de quatro anos. Três anos era o prazo da redação antiga."
+},
+{
+"t": "É composto de 5 (cinco) membros, nomeados pelo prefeito para mandato de 4 (quatro) anos.",
+"c": "Os membros são escolhidos pela população local."
+},
+{
+"t": "Suas decisões podem ser revistas pelo Ministério Público, a pedido de quem tenha legítimo interesse.",
+"c": "A revisão cabe somente à autoridade judiciária (artigo 137)."
+},
+{
+"t": "É composto de 5 (cinco) membros, escolhidos pela população local para mandato de 4 (quatro) anos, permitida a recondução por novos processos de escolha.",
+"c": "É a regra do artigo 132, com a redação atual, que não limita a recondução a uma só."
+}
+],
+"correta": 4
+},
+{
+"norma": "ECA",
+"ref": "Art. 67",
+"enunciado": "Ao adolescente empregado ou aprendiz é vedado, segundo o ECA, o trabalho",
+"pagina": 23,
+"lote": "lote-01c",
+"id": "01c-027",
+"alternativas": [
+{
+"t": "realizado em período de férias escolares.",
+"c": "A vedação é ao trabalho em horários e locais que não permitam a frequência à escola."
+},
+{
+"t": "insalubre, salvo quando fornecido EPI adequado.",
+"c": "A vedação ao trabalho perigoso, insalubre ou penoso não tem essa ressalva."
+},
+{
+"t": "remunerado, qualquer que seja a atividade, antes dos dezoito anos.",
+"c": "O ECA admite trabalho remunerado do adolescente, com as proteções legais. O que é vedado, por exemplo, é o noturno, o perigoso, o insalubre e o penoso."
+},
+{
+"t": "noturno, realizado entre as vinte e duas horas de um dia e as cinco horas do dia seguinte.",
+"c": "É a vedação do artigo 67, inciso I, com esse exato intervalo."
+},
+{
+"t": "noturno, realizado entre as vinte horas de um dia e as seis horas do dia seguinte.",
+"c": "O intervalo legal é de 22h às 5h."
+}
+],
+"correta": 3
+}
+]
+}

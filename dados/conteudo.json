@@ -1,0 +1,3220 @@
+{
+"temas": [
+{
+"id": "NR-01",
+"t": "Disposições gerais e gerenciamento de riscos ocupacionais",
+"p": 9
+},
+{
+"id": "NR-04",
+"t": "SESMT",
+"p": 5
+},
+{
+"id": "NR-05",
+"t": "CIPA",
+"p": 7
+},
+{
+"id": "NR-06",
+"t": "Equipamento de proteção individual",
+"p": 6
+},
+{
+"id": "NR-07",
+"t": "PCMSO",
+"p": 5
+},
+{
+"id": "NR-08",
+"t": "Edificações",
+"p": 1
+},
+{
+"id": "NR-09",
+"t": "Agentes físicos, químicos e biológicos",
+"p": 4
+},
+{
+"id": "NR-10",
+"t": "Instalações e serviços em eletricidade",
+"p": 5
+},
+{
+"id": "NR-12",
+"t": "Máquinas e equipamentos",
+"p": 7
+},
+{
+"id": "NR-13",
+"t": "Caldeiras, vasos de pressão, tubulações e tanques",
+"p": 4
+},
+{
+"id": "NR-15",
+"t": "Atividades insalubres",
+"p": 4
+},
+{
+"id": "NR-16",
+"t": "Atividades perigosas",
+"p": 3
+},
+{
+"id": "NR-17",
+"t": "Ergonomia",
+"p": 4
+},
+{
+"id": "NR-18",
+"t": "Indústria da construção",
+"p": 4
+},
+{
+"id": "NR-21",
+"t": "Trabalhos a céu aberto",
+"p": 1
+},
+{
+"id": "NR-24",
+"t": "Condições sanitárias e de conforto",
+"p": 3
+},
+{
+"id": "NR-26",
+"t": "Sinalização de segurança",
+"p": 2
+},
+{
+"id": "NR-32",
+"t": "Serviços de saúde",
+"p": 5
+},
+{
+"id": "NR-35",
+"t": "Trabalho em altura",
+"p": 4
+},
+{
+"id": "NR-38",
+"t": "Limpeza urbana e resíduos sólidos",
+"p": 2
+},
+{
+"id": "NHO-01",
+"t": "Ruído",
+"p": 2
+},
+{
+"id": "NHO-08",
+"t": "Coleta de material particulado",
+"p": 1
+},
+{
+"id": "NHO-09",
+"t": "Vibração de corpo inteiro",
+"p": 1
+},
+{
+"id": "NHO-10",
+"t": "Vibração em mãos e braços",
+"p": 1
+},
+{
+"id": "NHO-11",
+"t": "Iluminamento em ambientes internos",
+"p": 1
+},
+{
+"id": "CSCIP",
+"t": "Código de segurança contra incêndio (PR)",
+"p": 1
+},
+{
+"id": "NPT-016",
+"t": "Plano de emergência contra incêndio",
+"p": 1
+},
+{
+"id": "NPT-017",
+"t": "Brigada de incêndio",
+"p": 1
+},
+{
+"id": "NPT-021",
+"t": "Extintores de incêndio",
+"p": 2
+},
+{
+"id": "ECA",
+"t": "Estatuto da Criança e do Adolescente",
+"p": 5
+}
+],
+"resumos": {
+"CSCIP": "## O que é\nÉ o Código de Segurança Contra Incêndio e Pânico do **Corpo de Bombeiros Militar do Paraná**.\n- O CBMPR normatiza, analisa, vistoria, licencia e fiscaliza (Art. 4º).\n- O primeiro objetivo é **proteger a vida** dos ocupantes (Art. 2º).\n- Aplica-se ao construir, reformar, **mudar o uso**, ampliar a área ou aumentar a altura (Art. 5º).\n\n## Responsabilidade\n- Edificação já construída: responde o **proprietário** ou o **responsável pelo uso** (Art. 17).\n- Não manter as medidas sujeita à **cassação** do CVCB e do CLCB, além de responsabilidade civil e penal (Art. 18).\n\n## Classificação (Art. 25)\nSão três critérios: **ocupação, altura e carga de incêndio**.\n\n| Risco | Carga de incêndio |\n|---|---|\n| Leve | Até **300** MJ/m² |\n| Moderado | Acima de 300 até **1.200** MJ/m² |\n| Elevado | Acima de **1.200** MJ/m² |\n\n| Tipo | Altura |\n|---|---|\n| I, térrea | Um pavimento |\n| II, baixa | Até 6 m |\n| III, baixa-média | Acima de 6 até 12 m |\n| IV, média | Acima de 12 até 23 m |\n| V, mediamente alta | Acima de 23 até 30 m |\n| VI, alta | Acima de 30 m |\n\n- Ocupação **mista**: soma das exigências de cada divisão, conforme o risco predominante (Art. 24).\n- Ocupação fora da tabela 1: analisa a **Comissão Técnica** (Art. 14).\n\n> Pegadinha: área e número de pessoas não estão entre os três critérios de classificação do artigo 25.",
+"ECA": "## Conceitos\n- **Criança**: até **12 anos incompletos**. **Adolescente**: entre **12 e 18** anos (Art. 2º).\n- **Prioridade absoluta**: dever da família, da comunidade, da sociedade em geral e do poder público (Art. 4º).\n- Liberdade, respeito e dignidade (Art. 15). O respeito é a inviolabilidade física, psíquica e moral, com preservação da imagem e da identidade (Art. 17).\n- Direito de ser educado **sem castigo físico** nem tratamento cruel ou degradante (Art. 18-A).\n- Suspeita ou confirmação de maus-tratos: comunicar ao **Conselho Tutelar** (Art. 13).\n\n> Pegadinha: basta a **suspeita**. Não é preciso ter certeza para comunicar.\n\n## Família e adoção\n- Regra: ficar na família. **Família substituta** é exceção (Art. 19), por **guarda, tutela ou adoção** (Art. 28).\n- Acolhimento: reavaliar no máximo a cada **3 meses**. No institucional, até **18 meses**, salvo necessidade comprovada (Art. 19).\n\n| Adoção | Regra |\n|---|---|\n| Idade do adotante (Art. 42) | Maior de **18 anos**, qualquer estado civil |\n| Diferença de idade (Art. 42) | No mínimo **16 anos** |\n| Não podem adotar (Art. 42) | **Ascendentes e irmãos** |\n| Consentimento do adotando (Art. 45) | Maior de **12 anos** |\n| Estágio de convivência (Art. 46) | Até **90 dias**, prorrogável por igual período |\n| Natureza (Art. 39) | **Irrevogável**, vedada por procuração |\n\n> Pegadinha: avós e irmãos não adotam, mas podem ter a guarda ou a tutela.\n\n## Educação\n- Educação básica obrigatória e gratuita dos **4 aos 17 anos**. Creche e pré-escola de **zero a 5** (Art. 54).\n- A escola comunica ao Conselho Tutelar: maus-tratos, faltas injustificadas reiteradas e evasão, esgotados os recursos escolares, e elevados níveis de repetência (Art. 56).\n\n## Trabalho do adolescente\n| Idade | Regra |\n|---|---|\n| Menos de 14 anos | Trabalho proibido |\n| 14 e 15 anos | Só como **aprendiz** |\n| 16 e 17 anos | Permitido, menos o noturno, perigoso ou insalubre |\n\n- Noturno: das **22h às 5h** (Art. 67).\n- Vedado também o penoso, o prejudicial à formação e o que impeça a escola (Art. 67).\n\n> Pegadinha: o texto do artigo 60 fala em 14 anos “salvo aprendiz”. A Constituição (art. 7º, XXXIII) proíbe antes dos **16**, salvo aprendiz a partir dos **14**. Leia se a questão pede a letra do ECA.\n\n## Viagem\n- Menor de **16 anos** não sai da comarca sem os pais, os responsáveis ou autorização judicial (Art. 83).\n- Dispensa: comarca vizinha no mesmo estado ou região metropolitana, ou acompanhado de ascendente ou colateral maior até o 3º grau (Art. 83).\n\n## Ato infracional\nÉ a conduta descrita como **crime ou contravenção** (Art. 103).\n- **Criança**: só medidas de **proteção** (Art. 105).\n- **Adolescente**: medidas **socioeducativas** (Art. 112): advertência, reparar o dano, serviços à comunidade, liberdade assistida, semiliberdade e internação.\n\n| Medida | Prazo |\n|---|---|\n| Internação antes da sentença (Art. 108) | Até **45 dias** |\n| Serviços à comunidade (Art. 117) | Até **6 meses** |\n| Liberdade assistida (Art. 118) | No mínimo **6 meses** |\n| Internação (Art. 121) | Até **3 anos**, reavaliada no máximo a cada **6 meses** |\n| Internação por descumprir medida anterior (Art. 122) | Até **3 meses** |\n\n- Liberação compulsória aos **21 anos** (Art. 121).\n- A internação cabe em ato com grave ameaça ou violência, reiteração de infrações graves ou descumprimento reiterado de medida (Art. 122).\n\n> Pegadinha: serviços à comunidade têm prazo **máximo** de 6 meses. Liberdade assistida, prazo **mínimo** de 6 meses.\n\n## Conselho Tutelar\n- Permanente, autônomo e **não jurisdicional** (Art. 131).\n- **5 membros**, mandato de **4 anos** (Art. 132).\n- Candidato: idoneidade moral, **mais de 21 anos** e residir no município (Art. 133).\n- Pode requisitar serviços públicos e aplicar medidas de proteção, mas não a colocação em família substituta (Art. 136).\n- Só a **autoridade judiciária** revê suas decisões (Art. 137).\n- Escolha a cada 4 anos, no primeiro domingo de **outubro** do ano seguinte ao da eleição presidencial. Posse em **10 de janeiro** (Art. 139).",
+"NHO-01": "## Para que serve\nMétodo da Fundacentro para **avaliar a exposição ao ruído**. É mais rigoroso que a NR-15.\n\n| Parâmetro | NHO 01 | NR-15 |\n|---|---|---|\n| Critério de referência | **85 dB(A)** por 8 h = dose de 100% | 85 dB(A) por 8 h |\n| Incremento que dobra a dose | **3 dB** | **5 dB** |\n| Nível limiar de integração | **80 dB(A)** | Não é definido no Anexo 1 |\n\n> Pegadinha: com 3 dB, 88 dB(A) já corta o tempo para **4 h**. Pela NR-15, isso só ocorre em 90 dB(A).\n\n## Como medir\n- De preferência, com **dosímetro** usado pelo próprio trabalhador (5.1.1.1).\n- Ponderação **“A”** e resposta **lenta (slow)** (6.2.1.1).\n- Microfone na **zona auditiva**: raio de **150 mm ± 50 mm** a partir da entrada do canal auditivo.\n\n## Ruído de impacto\n**Np = 160 − 10 log n**, em que n é o número de impactos na jornada.\nExemplo: 1.000 impactos. O log de 1.000 é 3, então Np = 160 − 30 = **130 dB**.\n\n## O que fazer com o resultado\n| Dose diária | NEN em dB(A) | Atuação |\n|---|---|---|\n| 0 a 50% | Até 82 | No mínimo, manter a condição existente |\n| 50 a 80% | 82 a 84 | Acima do nível de ação: medidas **preventivas** |\n| 80 a 100% | 84 a 85 | **Região de incerteza**: medidas preventivas e corretivas |\n| Acima de 100% | Acima de 85 | Medidas corretivas **imediatas** |\n\nNEN é o nível de exposição convertido para a jornada padrão de **8 horas**.",
+"NHO-08": "## Para que serve\nColeta de **material particulado sólido** suspenso no ar, para avaliar a exposição do trabalhador.\n\n## Frações\n| Fração | Diâmetro | Até onde chega |\n|---|---|---|\n| Inalável | Menor que **100 μm** | Entra pelo nariz e pela boca |\n| Torácica | Menor que **25 μm** | Passa pela laringe e chega às vias aéreas dos pulmões |\n| Respirável | Menor que **10 μm** | Região de **troca de gases** |\n\n> Pegadinha: quanto **menor** a partícula, mais fundo ela vai. A respirável é a mais fina.\n\n## Coleta\n- **Individual**: o dispositivo fica no trabalhador, na zona respiratória. **De área**: em ponto fixo (7.3.1).\n- Zona respiratória: região hemisférica com raio de **150 ± 50 mm** a partir das narinas.\n- Bomba: vazão de até **6,0 L/min**, com variação de até **± 5%** durante a coleta.\n- Só se aproveita a amostra de bomba com variação de vazão inferior a **5%** (7.5).\n\n## Cálculo\n- Volume em m³: V = vazão média (L/min) × tempo (min) ÷ **1.000** (7.5.1).\n- Concentração em mg/m³: C = massa (mg) ÷ V (7.5.2).\n\nExemplo: 2 L/min durante 400 min dão 800 L, ou 0,8 m³. Com 1,6 mg coletado, C = 1,6 ÷ 0,8 = **2 mg/m³**.",
+"NHO-09": "## Para que serve\nAvalia a exposição à **vibração de corpo inteiro**, comum em motoristas e operadores de máquinas.\n\n- **aren**: aceleração resultante de exposição **normalizada** (m/s²), referida à jornada de 8 horas.\n- **VDVR**: valor da dose de vibração **resultante** (m/s^1,75).\n\n| | aren | VDVR |\n|---|---|---|\n| Nível de ação | **0,5** m/s² | **9,1** m/s^1,75 |\n| Limite de exposição | **1,1** m/s² | **21** m/s^1,75 |\n\n## O que fazer com o resultado\n| aren (m/s²) | VDVR (m/s^1,75) | Atuação |\n|---|---|---|\n| 0 a 0,5 | 0 a 9,1 | No mínimo, manter a condição existente |\n| Entre 0,5 e 0,9 | Entre 9,1 e 16,4 | Medidas **preventivas** |\n| 0,9 a 1,1 | 16,4 a 21 | **Região de incerteza**: preventivas e corretivas |\n| Acima de 1,1 | Acima de 21 | Corretivas **imediatas** |\n\n> Pegadinha: não misture com mãos e braços (NHO 10), que usa 2,5 e 5 m/s². Corpo inteiro tem números **menores**.",
+"NHO-10": "## Para que serve\nAvalia a exposição à **vibração em mãos e braços**, comum em lixadeiras, marteletes e motosserras.\n\nO parâmetro é a **aren**, em m/s², referida à jornada de 8 horas. Aqui **não** se usa VDVR.\n\n| aren (m/s²) | Atuação |\n|---|---|\n| 0 a **2,5** | No mínimo, manter a condição existente |\n| Entre 2,5 e 3,5 | Acima do **nível de ação**: medidas preventivas |\n| 3,5 a 5,0 | **Região de incerteza**: preventivas e corretivas |\n| Acima de **5,0** | Acima do **limite**: corretivas imediatas |\n\n> Pegadinha: o nível de ação (2,5) é a metade do limite (5). No corpo inteiro não é: 0,5 e 1,1.",
+"NHO-11": "## Para que serve\nAvalia a **iluminação** em ambientes internos de trabalho. A iluminância é medida em **lux**.\n\n## Como medir\n- No **plano da tarefa** visual. Se ele não for definido, a **0,75 m** do piso (6.4).\n- Na área da tarefa, **ponto a ponto** (6.4).\n- Com o sistema de iluminação em condição típica de operação (6.4).\n- Com luz externa, na situação **mais desfavorável**, como em dia nublado (6.2).\n- Antes, há uma avaliação **preliminar**: ofuscamento, cintilação, sombras e contraste (6.1).\n\n## Ajuste da iluminância mínima (5.1)\n| Sobe pelo menos um nível | Pode descer um nível |\n|---|---|\n| Trabalho visual crítico | Detalhes excepcionalmente **grandes** |\n| Trabalhador com visão abaixo do normal | **Alto** contraste |\n| Contraste excepcionalmente **baixo** | Sempre com justificativa técnica |\n\n## Aparência da cor da lâmpada\n| Aparência | Temperatura de cor |\n|---|---|\n| Quente | Abaixo de 3.300 K |\n| Intermediária | 3.300 a 5.300 K |\n| Fria | Acima de 5.300 K |\n\n> Pegadinha: quanto **maior** o número em kelvin, mais **fria** é a aparência da luz.",
+"NPT-016": "## Plano de emergência contra incêndio\n- Começa por uma **análise preliminar dos riscos**, representados em planta de risco (5.1.1).\n- Fica em local de permanência humana **constante**, como a portaria (8.2).\n\n**Procedimentos básicos (5.1.6):** alerta, análise da situação, apoio externo, primeiros socorros, eliminação de riscos, abandono de área, isolamento da área, confinamento, combate ao incêndio e investigação.\n\n- **Qualquer pessoa** pode dar o alerta (5.1.6.1).\n- O Corpo de Bombeiros é acionado de imediato, **de preferência** por um brigadista (5.1.6.3).\n\n## Prazos\n| Item | Regra |\n|---|---|\n| Simulado completo (5.3.1) | Período máximo recomendado de **1 ano**, com **todos** os ocupantes |\n| Reunião após o simulado (5.3.2) | **Imediata**, extraordinária, com ata |\n| Revisão do plano (5.5.1) | Alteração significativa, possibilidade de melhoria ou **12 meses** |\n| Auditoria (5.6) | A cada **12 meses**, de preferência antes da revisão |\n\n> Pegadinha: participam do simulado **todos os ocupantes**, não só a brigada.",
+"NPT-017": "## Quem é quem\n| Termo | Significado |\n|---|---|\n| Brigadista **orgânico** (4.1.1) | Integra a população fixa e **não** atua só nisso |\n| Brigadista **profissional** (4.1.2) | Função **exclusiva** e habitual de prevenção e combate |\n\n## Dimensionamento\n- **1 orgânico para cada 200 pessoas**, com arredondamento para o inteiro superior (6.2).\n- Divisões F-6 (casas de shows) e F-7 (eventos temporários): no mínimo **5** orgânicos (6.1.2.1).\n- **1 profissional** substitui **5 orgânicos** na conta (6.2.1).\n- Brigada só do estabelecimento ou do evento: população acrescida de **30%** (6.1.1).\n\nExemplo: 450 pessoas ÷ 200 = 2,25. Arredonda para **3** brigadistas.\n\n## Formação\n- Quem forma brigadista orgânico: no mínimo **360 h** na área de segurança do trabalho ou contra incêndio (7.1).\n- **Mais de 2 anos** afastado da atividade: recapacitação (7.4), com no mínimo **50%** da carga (7.4.1).\n\n## Atuação\n- Prioridade no sinistro: **evacuar** a edificação (8.2.3).\n- Prevenção: analisar riscos, notificar irregularidades, orientar, participar de simulados (10.3.1).\n- Emergência: alarme e abandono, acionar os bombeiros, cortar energia, primeiros socorros, combate ao **princípio** de incêndio (10.3.2).\n- Uniforme que se confunda com o do bombeiro militar é **vedado** (8.1.6).\n\n> Pegadinha: combate ao fogo não vem antes da evacuação.",
+"NPT-021": "## Distância máxima até o extintor\n| Risco | Distância |\n|---|---|\n| Leve | **25 m** |\n| Moderado | **20 m** |\n| Elevado | **15 m** |\n\n- Sem o layout da edificação: **30% a menos** (5.1.4.1). Exemplo: 20 m viram 14 m.\n- Sobrerrodas: a distância **mais a metade** (5.1.5). Exemplo: 20 m viram 30 m.\n\n> Pegadinha: risco maior, distância **menor**.\n\n## Capacidade mínima do portátil (5.1.1)\n| Agente | Capacidade |\n|---|---|\n| Água | **2-A** |\n| Espuma mecânica | **2-A : 10-B** |\n| CO2 | **5-B:C** |\n| Pó BC | **20-B:C** |\n| Pó ABC | **2-A : 20-B:C** |\n\nClasse **A**: sólidos. **B**: líquidos inflamáveis. **C**: equipamento elétrico energizado.\n\n## Instalação\n- Suporte na parede a no máximo **1,6 m** do piso (5.2.1.1).\n- Suporte sobre o piso: entre **0,10 m e 0,20 m**, de preferência (5.2.1.2).\n- Proibido em **escadas** (5.2.1.3).\n- Um extintor a no máximo **5 m** da entrada principal e, nos outros pavimentos, das escadas (5.2.1.4).\n- Por pavimento, no mínimo **2 unidades**: uma para A e outra para B e C, ou duas de pó ABC (5.2.1.5).\n- Até **100 m²**, basta **uma** unidade de pó ABC (5.2.1.6).\n- O sobrerrodas protege no máximo **metade** da área (5.2.2.1).",
+"NR-01": "## O que a norma organiza\nA NR-01 traz as regras gerais e o **Gerenciamento de Riscos Ocupacionais (GRO)**. O documento que materializa o GRO é o **PGR**.\n- O texto atual do capítulo 1.5 inclui os **fatores psicossociais** entre os fatores ergonômicos (1.5.3.1.4).\n- O PGR é implementado **por estabelecimento** e pode ser dividido por unidade operacional, setor ou atividade (1.5.3.1.1.1).\n- Um sistema de gestão de SST pode atender ao PGR, se cumprir a NR (1.5.3.1.2).\n- Para dizer se há insalubridade ou periculosidade, valem a NR-15 e a NR-16, não a NR-01 (1.5.2).\n\n## Deveres\n| Quem | Principais deveres |\n|---|---|\n| Empregador (1.4.1) | Cumprir as normas, informar riscos e medidas, dar ordens de serviço, permitir que representantes acompanhem a fiscalização, adotar as medidas na ordem de prioridade |\n| Empresa com CIPA (1.4.1.1) | Regras de conduta contra assédio, canal de denúncias e capacitação no mínimo a cada **12 meses** |\n| Trabalhador (1.4.2) | Cumprir as normas e ordens de serviço, fazer os exames, colaborar e usar o EPI |\n\n- Recusa **injustificada** é **ato faltoso** (1.4.2.1).\n- O trabalhador pode interromper a atividade em risco **grave e iminente**, avisando o superior **imediatamente** (1.4.3).\n- O empregador não pode exigir a volta enquanto não corrigir a situação (1.4.3.1).\n\n## Ordem das medidas de prevenção\n1º eliminar o fator de risco. 2º proteção **coletiva**. 3º medidas **administrativas** ou de organização do trabalho. 4º proteção **individual** (1.4.1, g).\n\n> Pegadinha: a banca coloca o EPI antes das medidas administrativas. Ele é sempre o último.\n\n## Avaliação de riscos\n- **Nível de risco** = severidade combinada com probabilidade (1.5.4.4.2).\n- Mais de uma consequência possível: vale a de **maior magnitude** (1.5.4.4.4.1).\n- O levantamento preliminar é feito **antes** do funcionamento, para as atividades existentes e nas mudanças (1.5.4.2.1).\n- A identificação traz descrição do perigo, fontes ou circunstâncias e grupo de trabalhadores sujeitos (1.5.4.3.1).\n- Entram também perigos **externos** previsíveis (1.5.4.3.2).\n\n**Revisão (1.5.4.4.6):** a cada **2 anos**, ou antes, em caso de:\n- implementação de medidas de prevenção;\n- inovação ou mudança que crie ou altere riscos;\n- ineficácia das medidas, acidente ou doença do trabalho;\n- mudança nos requisitos legais;\n- pedido justificado dos trabalhadores ou da CIPA.\n\nCom certificação em sistema de gestão de SST, o prazo pode chegar a **3 anos** (1.5.4.4.6.1).\n\n## Documentos do PGR\n| Documento | Pontos que caem |\n|---|---|\n| Inventário de riscos (1.5.7.3.2) | Processos e ambientes, atividades, perigos, grupos expostos, avaliação e classificação dos riscos |\n| Plano de ação (1.5.5.2.1) | Medidas a introduzir, aprimorar ou manter, com cronograma, responsáveis e forma de acompanhar |\n\n- Histórico das atualizações do inventário: no mínimo **20 anos** (1.5.7.3.3.1).\n- O número de trabalhadores atingidos aumenta a **prioridade** da ação (1.5.5.2.1.1).\n- Os documentos ficam disponíveis aos trabalhadores interessados, aos sindicatos e à Inspeção do Trabalho (1.5.7.2.1).\n\n> Pegadinha: o inventário se guarda por 20 anos. Os documentos da CIPA, por 5.\n\n## Capacitação\n- **Inicial**: antes de o trabalhador começar suas funções. **Periódico**: conforme a NR ou, se ela for omissa, conforme o **empregador** (1.7.1.2.2).\n- **Eventual** (1.7.1.2.3): mudança que altere riscos, acidente grave ou fatal que indique a necessidade, ou retorno de afastamento superior a **180 dias**.\n- Aproveitamento na mesma organização, sem prazo fixado em NR: feito há **menos de 2 anos** (1.7.6).\n- A validade conta do treinamento **mais antigo** aproveitado (1.7.6.1.1).\n\n## Tratamento diferenciado\n| Quem | Regra |\n|---|---|\n| MEI (1.8.1) | Dispensado do PGR. A contratante o inclui no PGR dela |\n| ME e EPP de graus 1 e 2 (1.8.4) | Dispensadas do PGR se não houver exposição a agentes **físicos, químicos e biológicos** e declararem isso |\n| Dispensa do PCMSO (1.8.6) | Exige também ausência de riscos **ergonômicos** |\n\n> Pegadinha: a dispensa do PCMSO não dispensa os exames médicos nem o **ASO** (1.8.7.1).",
+"NR-04": "## Para que serve\nO SESMT promove a saúde e protege a integridade do trabalhador. É um serviço de **profissionais**. A CIPA é uma comissão de **representantes**.\n\n## Quem compõe e quanto trabalha\n| Profissional | Jornada mínima |\n|---|---|\n| Técnico de segurança e auxiliar ou técnico de enfermagem do trabalho | **44 h** por semana (4.3.5) |\n| Engenheiro, médico e enfermeiro | **15 h** (tempo parcial) ou **30 h** (tempo integral) por semana (4.3.7) |\n\n- A carga de um cargo pode ser dividida, desde que cada profissional cumpra no mínimo **metade** (4.3.7.1).\n- É vedada outra atividade durante o horário do SESMT (4.3.8).\n- A coordenação é de **um dos integrantes** do serviço (4.3.4).\n\n> Pegadinha: o coordenador não precisa ser o médico nem o engenheiro.\n\n## O que o SESMT faz (4.3.1)\n- Elabora ou participa do **inventário de riscos** e acompanha o **PGR**.\n- Implementa medidas de prevenção conforme a classificação de risco.\n- Elabora plano de trabalho com metas e indicadores.\n- Orienta sobre as NRs e mantém interação com a **CIPA**.\n- Propõe a **interrupção imediata** das atividades em risco grave e iminente.\n- Conduz ou acompanha a investigação de acidentes e doenças.\n\n## Modalidades\n| Modalidade | Quando |\n|---|---|\n| Individual (4.4.2) | O estabelecimento se enquadra sozinho no Anexo II |\n| Regionalizado (4.4.3) | Um estabelecimento se enquadra e outro não |\n| Estadual (4.4.4) | Nenhum se enquadra sozinho, mas a soma na mesma UF alcança o limite |\n| Compartilhado (4.4.5) | Organizações da **mesma atividade econômica**, no mesmo município ou em municípios **limítrofes**, ainda que em estados diferentes |\n\n> Pegadinha: \"nenhum se enquadra, mas a soma sim\" é **estadual**. \"Um sim, outro não\" é **regionalizado**.\n\n## Dimensionamento\n- Depende do **número de empregados** e do **maior grau de risco** entre a atividade principal e a preponderante (4.5.1).\n- Principal é a que consta no **CNPJ** (4.5.1.1). Preponderante é a que ocupa **mais trabalhadores** (4.5.1.2).\n- Empate de trabalhadores: vale a de **maior** grau de risco (4.5.1.2.1).\n- Contratados não eventuais entram na conta (4.5.2), salvo os já atendidos pelo SESMT da contratada (4.5.2.2).\n- Regionalizado ou estadual: ME e EPP de graus 1 e 2 contam pela **metade** (4.5.3.1).\n\n## Construção\n- Canteiro ou frente com **menos de 1.000** trabalhadores, na mesma UF, não é estabelecimento: integra a empresa de engenharia principal (4.5.4).\n- Engenheiro, médico e enfermeiro podem ficar **centralizados**. Técnicos e auxiliares são dimensionados **por canteiro** (4.5.4.1).\n\n## Registro e PCMSO\n- Registro em sistema eletrônico no portal **gov.br** (4.6.1).\n- Havendo SESMT, o médico responsável pelo PCMSO é indicado entre os médicos do serviço (4.7.3).",
+"NR-05": "## O que é e quem precisa ter\nA CIPA (Comissão Interna de Prevenção de Acidentes e de Assédio) existe para prevenir acidentes e doenças do trabalho. É obrigatória para organizações e órgãos públicos com empregados regidos pela CLT (5.2.1).\n- É constituída **por estabelecimento**, conforme o Quadro I (5.4.1).\n- Tem representantes da organização, **designados**, e dos empregados, **eleitos** (5.4.3 e 5.4.4).\n- Estabelecimento fora do Quadro I e sem SESMT nomeia **um representante** da NR-05, com formalização **anual** (5.4.13 e 5.4.14).\n- Havendo SESMT nesse caso, ele cumpre as atribuições da CIPA (5.4.13.1). O MEI é dispensado de nomear (5.4.13.2).\n\n## Quem faz o quê\n| Quem | Atribuição |\n|---|---|\n| CIPA | Acompanha a identificação de perigos, registra a percepção de riscos (mapa de risco ou outra técnica), elabora plano de trabalho, propõe interrupção em risco grave e iminente, promove a SIPAT todo ano com o SESMT |\n| Organização | Dá meios e tempo aos membros, permite a colaboração dos trabalhadores, fornece informações |\n| Presidente | Convoca e coordena as reuniões |\n| Vice-presidente | Substitui o presidente |\n| Presidente e vice, juntos | Coordenam a CIPA, divulgam decisões e constituem a comissão eleitoral |\n\n> Pegadinha: o presidente é **designado** pela organização, entre os representantes dela. O vice é **escolhido pelos eleitos**, entre os titulares. A banca troca os dois.\n\n## Mandato e garantias\n- Mandato de **1 ano**, permitida **uma** reeleição (5.4.6).\n- Posse no **primeiro dia útil** após o fim do mandato anterior (5.4.7).\n- Eleito para cargo de direção: vedada a dispensa arbitrária **do registro da candidatura até 1 ano após o mandato** (5.4.12).\n- Candidato inscrito: garantia de emprego **até a eleição** (5.5.3, d).\n- O eleito não pode ser transferido para outro estabelecimento sem anuência, salvo as hipóteses da CLT (5.4.11).\n- A CIPA não é reduzida nem desativada antes do fim do mandato, mesmo com menos empregados. Exceção: encerramento do estabelecimento (5.4.10).\n\n> Pegadinha: fim de contrato por **prazo determinado** não é dispensa arbitrária (5.4.12.1).\n\n## Linha do tempo da eleição\n| Prazo | O que acontece |\n|---|---|\n| 60 dias antes do fim do mandato, no mínimo | Convocação da eleição |\n| 15 dias corridos, no mínimo | Período de inscrição |\n| 30 dias antes do fim do mandato, no mínimo | Realização da eleição |\n| 30 dias após o resultado, no máximo | Denúncias à inspeção do trabalho |\n| 10 dias da ciência | Nova votação, se só a votação for anulada |\n| 10 dias, no máximo | Envio da documentação ao sindicato, quando pedida |\n\n**Participação mínima (5.5.4):**\n- 1º dia: menos de 50% votaram? Não apura e prorroga para o dia seguinte.\n- 2º dia: vale com pelo menos **1/3**, somados os votos já registrados.\n- 3º dia: vale com **qualquer número**.\n\n**Empate:** maior tempo de serviço **no estabelecimento** (5.5.7).\n\n## Funcionamento\n- Reuniões ordinárias **mensais**. ME e EPP de graus de risco 1 e 2 podem fazer **bimestrais** (5.6.1).\n- Extraordinárias: acidente **grave ou fatal**, ou pedido de **uma das representações** (5.6.4).\n- Perde o mandato o titular com **mais de 4** faltas a reuniões **ordinárias** sem justificativa (5.6.6).\n- Sem suplentes, nos **6 primeiros meses**: eleição extraordinária, válida com 1/3, com prazos pela **metade** (5.6.7.1).\n- Saída definitiva do presidente ou do vice: substituto em **2 dias úteis** (5.6.7.2 e 5.6.7.3).\n- Decisões, de preferência, por **consenso** (5.6.8).\n\n## Treinamento\n| Grau de risco | Carga total | Mínimo presencial |\n|---|---|---|\n| 1 | 8 h | Pode ser todo a distância |\n| 2 | 12 h | 4 h |\n| 3 | 16 h | 8 h |\n| 4 | 20 h | 8 h |\n\n- Máximo de **8 horas por dia** (5.7.4.1).\n- Antes da posse. No primeiro mandato, até **30 dias** após a posse (5.7.1 e 5.7.1.1).\n- Pode ser aproveitado na mesma organização se feito há **menos de 2 anos** (5.7.3).\n- Integrante do SESMT é dispensado (5.7.4.5).\n\n## Empresas contratadas\n- Prestadora que se enquadra no Quadro I, somando os empregados na UF: CIPA **centralizada** (5.8.1).\n- CIPA **própria** no estabelecimento da contratante de grau 3 ou 4, se atingir o Quadro I, considerando o grau de risco **da contratante** (5.8.1.1). Dispensa em serviço de até **180 dias**.\n- Sem CIPA própria, mas com **5 ou mais** empregados no local: nomeia representante (5.8.2).\n- Treinamento do nomeado: grau de risco **da contratante** (5.8.4).\n\n## Para fechar\n- Documentos da CIPA: guardar por **5 anos** (5.9.2).\n- Mudou o **grau de risco** do estabelecimento? O redimensionamento da CIPA é feito na **próxima eleição** (5.9.3).\n- O Anexo I tem regras próprias para a indústria da construção.",
+"NR-06": "## Conceitos\n- **EPI**: dispositivo ou produto de uso **individual**, usado contra riscos à segurança e à saúde.\n- **Equipamento conjugado**: vários dispositivos que o **fabricante** conjugou contra um ou mais riscos (6.3.2).\n- Sem indicação do **CA**, o EPI não pode ser vendido nem utilizado (6.4.1).\n\n## Quem faz o quê\n| Organização (6.5.1) | Trabalhador (6.6.1) |\n|---|---|\n| Adquirir somente EPI aprovado | Usar só para a finalidade |\n| Orientar e treinar | Cumprir a orientação sobre o uso |\n| Fornecer gratuitamente, adequado ao risco | Guardar, conservar e **limpar** |\n| Registrar o fornecimento | Comunicar extravio, dano ou alteração que o torne impróprio |\n| Exigir o uso | Comunicar à **organização** |\n| **Higienização** e manutenção periódica, quando aplicáveis | |\n| Substituir **imediatamente** se danificado ou extraviado | |\n| Comunicar irregularidade ao **órgão competente** | |\n\n> Pegadinha: **limpeza** é do trabalhador. **Higienização** e manutenção periódica são da organização.\n\n## Registro e seleção\n- O registro pode ser em livro, ficha ou sistema eletrônico, inclusive **biométrico** (6.5.1).\n- Se for eletrônico, deve permitir a extração de relatórios (6.5.1.1).\n- A seleção considera a atividade, as medidas de prevenção, a eficácia e o **conforto**, entre outros critérios (6.5.2).\n- Participam o SESMT, quando houver, os empregados usuários e a **CIPA** (6.5.2.2).\n- A seleção consta do PGR. Quem é dispensado do PGR registra as atividades e os EPI respectivos (6.5.2.1.1).\n- Lentes corretivas: a adaptação é **sem ônus** para o empregado (6.5.4).\n\n## Fabricante e importador (6.8.1)\n- Vender só com CA e responsabilizar-se pela qualidade.\n- Fornecer manual em **português**, que pode ser eletrônico (6.8.1.2).\n- Adaptar o EPI para pessoa com deficiência, quando solicitado e tecnicamente possível.\n- A adaptação para pessoa com deficiência **não invalida** o CA (6.9.5).\n\n## Certificado de Aprovação\n- A validade fica vinculada ao prazo da **avaliação da conformidade** (6.9.2).\n- Depois da compra, vale o prazo de validade do **equipamento** informado pelo fabricante (6.9.2.1.1).\n- Todo EPI traz: **nome comercial** do fabricante ou importador, **lote** e **número do CA** (6.9.3).\n- É vedada a cessão do CA. Outro fabricante precisa do seu próprio (6.9.4).\n- Cabe ao órgão nacional emitir, renovar, suspender e cancelar o CA e fiscalizar a qualidade (6.10.1).\n\n> Pegadinha: CA vencido depois da compra não torna o EPI imprestável. O que conta é a validade do equipamento.\n\n## Anexo I\nÉ a lista oficial de EPI por parte do corpo: cabeça, olhos e face, audição, respiração, tronco, membros superiores, membros inferiores, corpo inteiro e queda com diferença de nível.",
+"NR-07": "## O que é o PCMSO\nPrograma médico que protege a saúde dos empregados em relação aos riscos do **PGR**.\n- Não tem caráter de **seleção de pessoal** (7.3.2.2).\n- Vigilância **passiva**: demanda espontânea do empregado. **Ativa**: exames dirigidos (7.3.2.1).\n- O empregador indica o médico responsável e custeia tudo, **sem ônus** para o empregado (7.4.1).\n- Falta de médico do trabalho na localidade: pode ser médico de **outra especialidade** (7.5.2).\n\n## Os cinco exames (7.5.6)\n| Exame | Quando |\n|---|---|\n| Admissional | Antes de assumir as atividades |\n| Periódico, exposto a risco | A cada **ano** ou menos, a critério do médico (7.5.8) |\n| Periódico, não exposto | A cada **2 anos** (7.5.8) |\n| Retorno ao trabalho | Antes de voltar, após ausência de **30 dias ou mais** por doença ou acidente (7.5.9) |\n| Mudança de risco | **Antes** da data da mudança (7.5.10) |\n| Demissional | Até **10 dias** do término do contrato (7.5.11) |\n\nO demissional é dispensável se o último exame clínico ocupacional foi há menos de **135 dias** (graus 1 e 2) ou **90 dias** (graus 3 e 4) (7.5.11).\n\n> Pegadinha: a banca inverte 135 e 90. Risco **maior**, prazo **menor**.\n\n## Exames complementares\n- Exposição a agentes dos Quadros 1 e 2 do Anexo I: a cada **6 meses**, com tolerância de até **45 dias** (7.5.13).\n- Atividade sazonal: pode ser **anual**, junto do período de atividade (7.5.14).\n- Admissão: aceitam-se exames dos **90 dias** anteriores, a critério do médico (7.5.17).\n\n## ASO\n- Emitido para cada exame **clínico** e disponível ao empregado (7.5.19).\n- Traz a definição de **apto ou inapto** (7.5.19.1).\n- Constatada doença do trabalho ou agravamento, a organização deve (7.5.19.5): emitir a **CAT**, afastar da situação quando necessário, encaminhar à Previdência se passar de **15 dias** e reavaliar os riscos.\n\n## Prontuário e relatório\n- Prontuário: no mínimo **20 anos** após o desligamento (7.6.1.1).\n- Relatório analítico **anual** (7.6.2), apresentado e discutido com SESMT e **CIPA** (7.6.5).\n- Relatório simplificado: graus 1 e 2 com até **25** empregados, graus 3 e 4 com até **10** (7.6.6).\n- MEI, ME e EPP dispensados do PCMSO: admissional, demissional e periódico a cada **2 anos** (7.7.1).\n\n## Anexos que mais caem\n| Tema | Número |\n|---|---|\n| Repouso auditivo antes da audiometria (Anexo II) | **14 h** |\n| Audiometria aceita na demissão (Anexo II) | Até **120 dias** antes |\n| Limiar auditivo aceitável (Anexo II) | Até **25 dB(NA)** |\n| Controle do ex-exposto a asbesto (Anexo III) | No mínimo **30 anos** |",
+"NR-08": "## Ideia central\nA NR-08 fixa requisitos para as **edificações**, para dar segurança e conforto a quem trabalha nelas.\n- Pé-direito: segue o **código de obras local** ou as posturas municipais, com as normas técnicas (8.3.1).\n\n> Pegadinha: a NR-08 atual **não fixa 3 metros** de pé-direito. Quem fala em número (2,50 m) é a NR-24, quando falta código de obras.\n\n## Circulação\n- Pisos sem **saliências nem depressões** que atrapalhem pessoas ou materiais (8.3.2.1).\n- Aberturas em pisos e paredes protegidas contra queda de **pessoas ou objetos** (8.3.2.2).\n- Pisos, escadas fixas e rampas suportam cargas **permanentes e móveis** (8.3.2.3).\n- **Antiderrapante** onde houver risco de escorregar: pisos, escadas fixas, rampas, corredores e passagens (8.3.2.4).\n- Andares acima do solo com proteção contra quedas (8.3.2.5).\n\n## Proteção contra intempéries\n- Pisos e paredes impermeabilizados e protegidos contra umidade, sempre que necessário (8.3.3.2).\n- Coberturas protegem contra a chuva (8.3.3.3).\n- Evitar tanto o **excesso** quanto a **falta** de insolação (8.3.3.4).",
+"NR-09": "## O que ela é hoje\nA NR-09 trata da **avaliação e do controle das exposições** a agentes **físicos, químicos e biológicos**. O antigo PPRA acabou: o programa agora é o **PGR**, da NR-01.\n\n> Pegadinha: risco ergonômico e de acidente não entram na NR-09. Estão no PGR.\n\n## Passo a passo\n- **1º** Identificar as exposições: descrição das atividades, agente e forma de exposição, possíveis lesões, fatores determinantes, medidas existentes e grupos expostos (9.3.1).\n- **2º** **Análise preliminar** das atividades e dos dados disponíveis. Ela decide se é preciso medir (9.4.1).\n- **3º** Avaliação **quantitativa**, quando necessária (9.4.2).\n- **4º** Resultados no **inventário de riscos** do PGR (9.4.3).\n- **5º** Medidas de controle no **plano de ação** do PGR (9.5.3).\n\nA avaliação quantitativa serve para comprovar o controle, dimensionar a exposição dos grupos e subsidiar as medidas de prevenção (9.4.2).\n\n## Nível de ação\nÉ o valor acima do qual se faz controle **sistemático**, para reduzir a chance de passar do limite (9.6.1.2).\n\n| Agente | Nível de ação | Limite |\n|---|---|---|\n| Químicos (9.6.1) | **Metade** do limite | O da NR-15 ou, na falta, o da **ACGIH** (9.6.1.1) |\n| Ruído (9.6.1) | **Metade da dose** | Dose de 100% |\n| Vibração em mãos e braços (Anexo I) | aren **2,5** m/s² | aren **5** m/s² |\n| Vibração de corpo inteiro (Anexo I) | aren **0,5** m/s² ou VDVR 9,1 m/s^1,75 | aren **1,1** m/s² ou VDVR 21,0 m/s^1,75 |\n\n> Pegadinha: metade da **dose** de ruído não é metade dos decibéis. Pela NR-15, equivale a **80 dB(A)** em 8 horas.\n\n## Calor\nO Anexo III trata da exposição ocupacional ao calor. A avaliação quantitativa segue a **NHO 06** da Fundacentro.",
+"NR-10": "## Documentos\n- **Toda** empresa mantém **esquemas unifilares** atualizados (10.2.3).\n- Carga instalada **superior a 75 kW**: também o **Prontuário de Instalações Elétricas** (10.2.4).\n- Os documentos técnicos são elaborados por profissional legalmente habilitado (10.2.7).\n\n## Ordem das medidas coletivas\n- **1º** **Desenergização** (10.2.8.2).\n- **2º** Na impossibilidade, **tensão de segurança** (10.2.8.2).\n- **3º** Se nem isso for possível: isolação das partes vivas, obstáculos, barreiras, sinalização, seccionamento automático, bloqueio do religamento (10.2.8.2.1).\n\nO EPI vem quando a proteção coletiva for inviável ou insuficiente (10.2.9.1). **Adorno pessoal** é vedado (10.2.9.3).\n\n## Desenergizar e reenergizar\n| Desenergizar (10.5.1) | Reenergizar (10.5.2) |\n|---|---|\n| 1. Seccionar | 1. Retirar ferramentas e equipamentos |\n| 2. Impedir a reenergização | 2. Retirar os não envolvidos da zona controlada |\n| 3. Constatar ausência de tensão | 3. Remover aterramento e proteções adicionais |\n| 4. Aterrar, com equipotencialização | 4. Remover a sinalização |\n| 5. Proteger os elementos energizados na zona controlada | 5. Destravar e religar |\n| 6. Sinalizar | |\n\n> Pegadinha: primeiro **constata** a ausência de tensão, só depois **aterra**.\n\n## Tensões\n| Situação | Corrente alternada | Corrente contínua |\n|---|---|---|\n| Intervenção só por trabalhador que atenda ao item 10.8 (10.6.1) | **50 V** ou mais | Acima de **120 V** |\n| Alta tensão (Glossário) | Acima de **1.000 V** | Acima de **1.500 V** |\n\n- Operações elementares em baixa tensão, como ligar e desligar, podem ser feitas por pessoa não advertida, se o material estiver em perfeito estado (10.6.1.2).\n- O responsável **suspende** os trabalhos diante de risco não previsto que não possa ser eliminado de imediato (10.6.5).\n\n## Alta tensão\n- Serviço energizado em AT e no SEP **não pode ser individual** (10.7.3).\n- Exige **ordem de serviço** específica, com data e local, assinada por superior (10.7.4).\n- Superior e equipe fazem **avaliação prévia** (10.7.5).\n- É preciso comunicação permanente com a equipe ou o centro de operação (10.7.9).\n\n## Quem é quem\n| Termo | Significado |\n|---|---|\n| Qualificado (10.8.1) | Concluiu curso na área elétrica reconhecido pelo sistema oficial de ensino |\n| Habilitado (10.8.2) | Qualificado **com registro** no conselho de classe |\n| Capacitado (10.8.3) | Treinado por habilitado e autorizado, trabalha **sob responsabilidade** dele |\n| Autorizado (10.8.4) | Um dos anteriores, com **anuência formal** da empresa |\n\n> Pegadinha: a capacitação só vale **na empresa que capacitou** (10.8.3.1).\n\n## Treinamento\n- Básico: **40 h**. Complementar (SEP): mais **40 h** (Anexo III).\n- Reciclagem **bienal** e também em troca de função ou empresa, afastamento **superior a 3 meses** e mudança significativa (10.8.8.2).\n- Comandos: **verde** com “D” desliga, **vermelho** com “L” liga (10.3.9).\n\n> Pegadinha: na NR-10, vermelho é **ligado**. É o contrário da intuição.",
+"NR-12": "## Alcance\nVale para máquinas **novas e usadas** (12.1.2).\n\n**Não se aplica (12.1.4) a:** máquinas movidas por força humana ou animal, peças de museu, eletrodomésticos, equipamentos estáticos e ferramentas portáteis e certificadas nas condições da norma. Máquinas comprovadamente para **exportação** também ficam fora (12.1.3).\n\n## Ordem das medidas (12.1.8)\n1º proteção **coletiva**. 2º **administrativa** ou de organização do trabalho. 3º **individual**.\n\n> Pegadinha: procedimento de trabalho não pode ser a **única** medida de proteção (12.14.1.1).\n\n## Partida, parada e comandos\n- Ao energizar, a máquina **não** pode voltar a funcionar sozinha (12.4.2).\n- Interface de operação de máquina fabricada a partir de **24/03/2012**: até **25 V** CA ou **60 V** CC (12.4.13).\n- Proibidos nos circuitos: **chave geral** como partida e parada, chave tipo **faca** e partes energizadas expostas (12.3.8).\n\n## Sistemas de segurança\n| Proteção | Característica |\n|---|---|\n| Fixa (12.5.4) | Permanente ou removível só com **ferramenta** |\n| Móvel (12.5.4) | Abre **sem ferramenta** e fica ligada à estrutura |\n\n- Deve ser móvel quando o acesso à zona de perigo for necessário **mais de uma vez por turno** (12.5.6).\n- Com **intertravamento**: abrir a proteção para a máquina.\n- Com intertravamento **e bloqueio**: quando dá para abrir antes de o risco ser eliminado (12.5.6).\n- Quem instala: profissional habilitado, qualificado ou capacitado, autorizado pela empresa (12.5.2.1).\n- Itens de segurança são **parte da máquina**, nunca opcionais (12.5.16).\n\n## Parada de emergência\n- Obrigatória, com uma ou mais por máquina (12.6.1).\n- **Não** serve para partida nem acionamento (12.6.1.1).\n- Dispensa: **autopropelidas** e máquinas em que ela não reduz o risco (12.6.1.2).\n- É medida **auxiliar** e **prevalece** sobre todos os outros comandos (12.6.3).\n- O acionador fica **retido** (12.6.5) e exige **rearme manual**, só após corrigir o evento (12.6.8).\n\n> Pegadinha: parada de emergência não substitui a proteção da zona de perigo.\n\n## Sinalização e manual\n- Inscrições em **português** (12.12.4). A palavra “perigo” sozinha não basta (12.12.4.1).\n- Toda máquina tem manual em português (12.13.1). Se faltar, o empregador **reconstitui**, com profissional habilitado ou qualificado (12.13.5).\n\n## Procedimentos e capacitação\n- No início de cada turno, o operador faz **inspeção rotineira** (12.14.2). O registro dessa inspeção não é obrigatório (12.14.2.1).\n- Carga horária da capacitação: a que garanta trabalho seguro, definida pelo **empregador** (12.16.3).\n- Reciclagem: em **mudança significativa** que traga novos riscos (12.16.8). Não há prazo fixo.\n- Operador de autopropelida porta **cartão** com nome, função e foto, renovado em até **1 ano**, mediante exame médico (12.16.10).\n- Transportador contínuo não pode **reverter** o movimento para parar durante o processo (12.8.5).",
+"NR-13": "## A que se aplica\nCaldeiras, vasos de pressão, tubulações e tanques metálicos de armazenamento.\n- Vaso de pressão: entra quando **P.V for maior que 8**, entre outros casos (13.2.1).\n- Tanque metálico: diâmetro externo maior que **3 m** e capacidade acima de **20.000 L** (13.2.1).\n- Fora da norma: extintores, vasos com menos de **150 mm** de diâmetro interno e panelas de cocção, entre outros (13.2.2).\n\n**PLH** é quem tem competência legal para a profissão de **engenheiro** nessas atividades (13.3.2).\n\n## Caldeiras\n| Categoria | Pressão de operação (13.4.1.1) |\n|---|---|\n| A | **1.960 kPa** ou mais |\n| B | Acima de **60 kPa** e abaixo de 1.960 kPa |\n\n**Prazo máximo da inspeção periódica:**\n| Caldeira | Sem SPIE (13.4.4.4) | Com SPIE (13.4.4.5) |\n|---|---|---|\n| Categoria B | 12 meses | 24 meses |\n| Categoria A | 12 meses, ou 24 com teste das válvulas de segurança aos 12 | 30 meses |\n| Recuperação de álcalis | 18 meses | 24 meses |\n\n- Com sistemas de automação de segurança, os prazos chegam a **30 meses** na categoria B (13.4.4.4) e **48 meses** na categoria A com SPIE (13.4.4.5).\n- **25 anos** de uso: avaliação de integridade na inspeção seguinte (13.4.4.6).\n- Inspeção extraordinária: dano, reparo relevante, mudança de local ou parada por **mais de 6 meses** (13.4.4.10).\n- Ambiente **aberto**: **3 m** de outras instalações e no mínimo **2 saídas** em direções distintas (13.4.2.3).\n- Ambiente **fechado**: prédio separado, 2 saídas e sensor de vazamento de gás, se for a gás (13.4.2.4).\n\n> Pegadinha: parada que exige inspeção extraordinária: caldeira, **6 meses**. Vaso, **12 meses**.\n\n## Vasos de pressão\nA categoria vai de **I** (mais crítica) a **V** e combina a **classe do fluido** com o **grupo P.V** (13.5.1.1).\n\n| Classe | Fluidos (13.5.1.1.1) |\n|---|---|\n| A | Inflamáveis, combustíveis a 200 °C ou mais, tóxicos até 20 ppm, hidrogênio e acetileno |\n| B | Combustíveis abaixo de 200 °C, tóxicos acima de 20 ppm |\n| C | Vapor de água, asfixiantes simples, ar comprimido |\n| D | Os demais |\n\n**Exames (externo / interno), em anos (13.5.4.5):**\n| Categoria | Sem SPIE | Com SPIE |\n|---|---|---|\n| I | 1 / 3 | 3 / 6 |\n| II | 2 / 4 | 4 / 8 |\n| III | 3 / 6 | 5 / 10 |\n| IV | 4 / 8 | 6 / 12 |\n| V | 5 / 10 | 7 / a critério |\n\n## Documentos e acidentes\n- Prontuário extraviado: o empregador **reconstitui**, com o fabricante ou PLH (13.4.1.6 e 13.5.1.6).\n- Relatório de inspeção: até **60 dias**, ou **90** em parada geral de manutenção (13.3.8).\n- Acidente grave: comunicar até o **segundo dia útil** (13.3.11.1).\n\n## Grave e iminente risco (13.3.1)\nOperar sem os dispositivos de segurança, com a inspeção periódica da **caldeira** atrasada, com bloqueio inadvertido do dispositivo ou caldeira sem operador qualificado, entre outros casos.",
+"NR-15": "## Quando há insalubridade\n| Como se caracteriza | Anexos |\n|---|---|\n| Acima do **limite de tolerância** | 1, 2, 3, 5, 11 e 12 |\n| Pela **atividade** (qualitativa) | 6, 13 e 14 |\n| Por **laudo de inspeção** no local | 7, 8, 9 e 10 |\n\nFrio (Anexo 9) e umidade (Anexo 10) dependem de laudo.\n\n## Adicional\n| Grau | Percentual (15.2) |\n|---|---|\n| Máximo | **40%** |\n| Médio | **20%** |\n| Mínimo | **10%** |\n\n- A NR-15 calcula sobre o **salário mínimo** da região (15.2).\n- Dois agentes: só o de **grau mais elevado**. É vedado acumular (15.3).\n- Eliminada ou neutralizada a insalubridade, **cessa** o adicional (15.4).\n- Eliminar ou neutralizar: medidas que levem o ambiente aos limites, ou uso de EPI (15.4.1).\n\n> Pegadinha: insalubridade é sobre o salário mínimo. Periculosidade (30%) é sobre o salário do empregado.\n\n## Ruído contínuo ou intermitente (Anexo 1)\nMedir com circuito **“A”** e resposta **lenta (SLOW)**, perto do ouvido do trabalhador.\n\n| dB(A) | Tempo máximo |\n|---|---|\n| 85 | 8 h |\n| 90 | 4 h |\n| 95 | 2 h |\n| 100 | 1 h |\n| 105 | 30 min |\n| 110 | 15 min |\n| 115 | 7 min |\n\n- A cada **5 dB(A)** a mais, o tempo cai pela **metade**.\n- Também caem: 86 = 7 h, 87 = 6 h, 88 = 5 h.\n- Nível intermediário: usa-se o tempo do nível **imediatamente mais elevado**.\n- Acima de **115 dB(A)** sem proteção: risco **grave e iminente**.\n\n**Exposição a níveis diferentes:** some C1/T1 + C2/T2 + ... Se passar de **1**, está acima do limite.\nExemplo: 4 h a 85 dB(A) e 2 h a 90 dB(A). A conta é 4/8 + 2/4 = 0,5 + 0,5 = **1,0**. Está no limite, sem ultrapassar.\n\n## Ruído de impacto (Anexo 2)\nPicos com duração **menor que 1 segundo**, a intervalos **maiores que 1 segundo**.\n\n| Medição | Limite | Grave e iminente sem proteção |\n|---|---|---|\n| Linear | **130 dB** | Acima de **140 dB** |\n| Circuito C, resposta FAST | **120 dB(C)** | Acima de **130 dB(C)** |\n\n## Outros anexos\n- Ar comprimido e mergulho (Anexo 6): grau **máximo**.\n- Asfixiantes simples (Anexo 11): oxigênio no mínimo em **18%** do volume.\n- Lixo urbano e esgotos (Anexo 14): grau **máximo**.",
+"NR-16": "## Adicional\n- **30%** sobre o salário, sem gratificações, prêmios ou participação nos lucros (16.2).\n- Não soma com a insalubridade: o empregado pode **optar** pelo adicional de insalubridade que lhe for devido (16.2.1).\n- Quem caracteriza ou descaracteriza é o **empregador**, com laudo de **Médico do Trabalho ou Engenheiro de Segurança** (16.3).\n- As áreas de risco são delimitadas sob responsabilidade do **empregador** (16.8).\n\n> Pegadinha: o técnico de segurança não assina o laudo de periculosidade.\n\n## Inflamáveis\n- Transporte até **200 litros** de líquidos ou **135 kg** de gasosos liquefeitos não gera periculosidade (16.6).\n- O tanque de **consumo próprio** do veículo não conta (16.6.1).\n- Líquido **combustível**: ponto de fulgor maior que **60 °C** e até **93 °C** (16.7).\n\n## Atividades com anexo próprio\n| Atividade | Ponto principal |\n|---|---|\n| Segurança pessoal ou patrimonial (Anexo III) | Exposição a roubo ou violência física, nas condições do anexo |\n| Energia elétrica (Anexo IV) | Alta tensão energizada, trabalho em proximidade, SEP e baixa tensão sem as medidas de proteção coletiva da NR-10 |\n| Motocicleta (Anexo V) | Deslocamento em **via aberta à circulação pública** |\n\n**Eletricidade, não é devido em:** instalações desenergizadas e liberadas, extrabaixa tensão e operações elementares em baixa tensão.\n\n**Motocicleta, não é devido em:** percurso só entre casa e trabalho, vias internas ou privadas e uso eventual, entre outros casos do anexo.",
+"NR-17": "## Avaliar primeiro\n- **Avaliação ergonômica preliminar**: sempre que a situação de trabalho exigir adaptação (17.3.1). Pode ser qualitativa, semiquantitativa, quantitativa ou combinada (17.3.1.1).\n- **AET**: análise aprofundada, por etapas (17.3.3), só nas hipóteses abaixo.\n\n**A AET é exigida quando (17.3.2):**\n- for preciso avaliação mais aprofundada;\n- as ações adotadas forem inadequadas ou insuficientes;\n- o acompanhamento de saúde do PCMSO sugerir;\n- a análise de acidentes e doenças apontar causa ligada às condições de trabalho.\n\n- MEI e ME/EPP de graus **1 e 2** não são obrigados à AET (17.3.4).\n- Mas ME/EPP fazem a AET nas duas últimas hipóteses acima (17.3.4.1).\n- O relatório da AET fica guardado por **20 anos** (17.3.7).\n- Os empregados devem ser **ouvidos** no processo (17.3.8).\n\n> Pegadinha: nem toda empresa precisa de AET. A avaliação preliminar é a regra, a AET é a exceção.\n\n## Organização do trabalho\n- Considerar normas de produção, modo operatório, exigência de tempo, ritmo, conteúdo das tarefas e aspectos cognitivos (17.4.1).\n- Pausas contam como **trabalho efetivo** (17.4.3.1).\n- A pausa não pode vir com aumento da cadência individual e deve ser fora do posto (17.4.3.2).\n\n## Cargas\n- É vedado exigir carga que comprometa a saúde (17.5.1).\n- Para **mulher** e **menor**, o peso deve ser reduzido (17.5.1.1).\n- Transporte manual não eventual (17.5.4): uma ou mais medidas, como meios facilitadores, peso adequado e alternância ou pausa em períodos de no máximo **2 horas**.\n\n## Mobiliário\n- O mobiliário deve ter **regulagens** (17.6.1). Se der para alternar entre em pé e sentado, o posto deve favorecer isso (17.6.2).\n- Assento (17.6.6): altura ajustável, borda frontal **arredondada**, encosto para a região **lombar**.\n- Trabalho em pé: assentos para descanso nas pausas (17.6.7).\n\n## Conforto no ambiente\n| Item | Valor |\n|---|---|\n| Temperatura em ambiente climatizado (17.8.4.2) | **18 a 25 °C** |\n| Ruído de fundo, sem norma específica (17.8.4.1.2) | Até **65 dB(A)** |\n\n> Pegadinha: 65 dB(A) é **conforto**. 85 dB(A) é limite de **insalubridade**.\n\n## Anexos\n| Checkout (Anexo I) | Teleatendimento (Anexo II) |\n|---|---|\n| Vedado premiar por número de mercadorias | Máximo **6 h** por dia e **30 h** por semana, com as pausas incluídas |\n| Vedado exigir segurança patrimonial | **2 pausas de 10 min**, fora do posto |\n| | Intervalo de **20 min** para repouso e alimentação |\n\n> Pegadinha: o limite semanal era de **36 h** e caiu para **30 h** em dezembro de 2026 (Portaria MTE 2.141). Por acordo ou convenção coletiva, a transição permite até **36 h** por semana até 15/12/2027, com 2 dias de repouso.\n\nAs pausas do teleatendimento ficam depois dos **primeiros** e antes dos **últimos 60 minutos** de trabalho.",
+"NR-18": "## PGR da obra\n- É obrigatório no **canteiro** e elaborado por **profissional legalmente habilitado** em segurança do trabalho (18.4.2).\n- Canteiro com até **7 m** de altura **e** no máximo **10 trabalhadores**: pode ser profissional **qualificado** (18.4.2.1).\n- Deve estar atualizado conforme a **etapa** da obra (18.4.3.1).\n- As contratadas entregam o **inventário de riscos** delas ao contratante (18.4.4).\n\n> Pegadinha: as duas condições (7 m e 10 trabalhadores) precisam ocorrer **juntas**.\n\n## Áreas de vivência\n| Item | Regra |\n|---|---|\n| Sanitário (18.5.3) | 1 conjunto para cada **20** ou fração |\n| Chuveiro (18.5.3) | 1 para cada **10** ou fração |\n| Distância até o sanitário (18.5.5) | Até **150 m** |\n| Bebedouro (18.5.6) | 1 para cada **25** ou fração |\n| Distância até a água (18.5.6.1) | **100 m** na horizontal e **15 m** na vertical |\n\n> Pegadinha: bebedouro na NR-18 é 1 para **25**. Na NR-24 é 1 para **50**.\n\n## Escavação e demolição\n- Demolição exige **Plano de Demolição**, com profissional legalmente habilitado (18.7.1.1).\n- Escavação com mais de **1,25 m**: liberação do profissional habilitado (18.7.2.3) e **talude ou escoramento** (18.7.2.8).\n- Borda com faixa livre de cargas de no mínimo **1 m** (18.7.2.7).\n- Escoramentos inspecionados **diariamente** (18.7.2.11).\n- Tubulão escavado manualmente: até **15 m** (18.7.2.16).\n- Tubulão com **ar comprimido** é proibido (18.7.2.23).\n\n## Escadas e rampas\n| Item | Medida |\n|---|---|\n| Desnível que exige escada ou rampa (18.8.1) | Acima de **0,4 m** |\n| Rampa (18.8.2) | Menos de **15°** |\n| Escada móvel (18.8.2) | **50° a 75°** |\n| Escada fixa vertical (18.8.2) | **75° a 90°** |\n| Escada de uso coletivo (18.8.6.1) | Largura mínima **0,8 m**, patamar a cada **2,9 m** |\n| Fixa vertical com SPIQ (18.8.6.3) | Acima de **2 m** |\n| Escada de mão (18.8.6.13) | Até **7 m**, passando **1 m** do piso superior |\n| Escada dupla (18.8.6.16) | Até **6 m** fechada |\n\n- Escada de mão com **montante único** é proibida (18.8.6.14).\n- Escada dupla não serve para **transpor nível** (18.8.6.17).\n- Rampa acima de **6°**: peças transversais a cada **0,4 m**, no máximo (18.8.7.2).\n\n## Proteção contra quedas\n- A proteção **coletiva** é obrigatória onde houver risco de queda (18.9.1).\n- Periferia: a partir dos serviços necessários à **concretagem da primeira laje** (18.9.4).\n\n| Guarda-corpo (18.9.4.2) | Altura | Resistência |\n|---|---|---|\n| Travessão superior | **1,2 m** | 90 kgf/m |\n| Travessão intermediário | **0,7 m** | 66 kgf/m |\n| Rodapé | **0,15 m** | 22 kgf/m |\n\n## Eletricidade e aquecimento\n- Instalações temporárias seguem projeto de profissional legalmente habilitado (18.6.2). O **DR** é obrigatório nas situações previstas (18.6.9).\n- É proibido trabalhar em telhado sob chuva ou vento forte e sobre superfície instável ou escorregadia.",
+"NR-21": "## Trabalho a céu aberto\n- **Abrigos** obrigatórios contra intempéries, **ainda que rústicos** (21.1).\n- Medidas especiais contra insolação excessiva, calor, frio, umidade e ventos inconvenientes (21.2).\n- Trabalhador que mora no local: alojamento em condições sanitárias adequadas (21.3).\n- Região pantanosa ou alagadiça: **profilaxia de endemias** é imperativa (21.4).\n\n## Moradia\n| Exigência | Medida |\n|---|---|\n| Cômodos mínimos (21.12) | Dormitório, cozinha e compartimento sanitário |\n| Fossa negra até o poço (21.13) | No mínimo **15 m** |\n| Fossa negra até a casa (21.13) | No mínimo **10 m** |\n\n- Moradia **coletiva da família** é vedada em qualquer hipótese (21.6.1).\n\n> Pegadinha: a banca inverte as distâncias. O **poço** fica mais longe (15 m), porque é a água de beber.",
+"NR-24": "## Proporções\n| Item | Regra |\n|---|---|\n| Instalação sanitária (24.2.2) | 1 para cada **20** ou fração, separada por sexo |\n| Lavatório com material infectante ou tóxico (24.2.2.1) | 1 para cada **10** |\n| Chuveiro com material infectante ou tóxico (24.3.5) | 1 para cada **10** |\n| Chuveiro com poeira que impregne pele e roupa (24.3.5) | 1 para cada **20** |\n| Bebedouro (24.9.1.1) | 1 para cada **50** ou fração |\n\n- Sanitário **único**, de uso comum: comércio, escritório ou similar com até **10** trabalhadores, com privacidade (24.2.2.2).\n- Sanitário móvel: no máximo **150 m** do posto (24.2.4.9), com limpeza no mínimo **diária** (24.2.4.3).\n- É proibido usar **toalha coletiva** (24.3.4) e **copo coletivo** (24.9.1).\n\n## Vestiário\n- É obrigatório quando a atividade exige troca de roupa ou o uso de vestimenta imposto pela empresa, ou quando há exigência de chuveiro (24.4.1).\n- Com material infectante ou tóxico: armário **duplo** ou dois armários simples (24.4.5).\n\n## Refeições\n| Até 30 trabalhadores (24.5.2) | Mais de 30 (24.5.3) |\n|---|---|\n| Local destinado **ou adaptado**, limpo, arejado, com assentos e mesas ou balcões | Local **destinado a esse fim**, fora da área de trabalho |\n\n> Pegadinha: conta o número por **turno** ou grupo que come junto, porque a norma permite dividir os trabalhadores em grupos (24.5.1.1).\n\n## Alojamento\n| Item | Regra |\n|---|---|\n| Pessoas por quarto (24.7.3) | Até **8** |\n| Camas na mesma vertical (24.7.3) | Até **2** |\n| Área por cama simples (24.7.3) | **3,00 m²** |\n| Área por beliche (24.7.3) | **4,50 m²** |\n| Sanitário fora do dormitório (24.7.2.1) | Até **50 m** |\n\n- É vedado preparar **qualquer alimento** nos quartos (24.7.5.2).\n\n## Vestimenta e edificação\n- A vestimenta de trabalho é **gratuita** (24.8.2) e não substitui o EPI (24.8.3).\n- Sem código de obras: pé-direito de **2,50 m**, ou **3,00 m** em quarto com beliche (24.9.7.1).\n\n## Redação nova\nParte da norma muda em **12/01/2027**, antes da prova. Já estude assim: água potável, **filtrada e fresca** (24.9.1) e proibição também do **sabonete em barra** nos lavatórios (24.3.4).",
+"NR-26": "## Cores\n- Servem para indicar e advertir sobre riscos, conforme as normas técnicas (26.3.1).\n- Usar cores **não dispensa** outras formas de prevenção (26.3.3).\n- O uso deve ser o **mais reduzido possível**, para não causar distração, confusão e fadiga (26.3.4).\n\n> Pegadinha: mais cor não é mais segurança. A norma pede o mínimo necessário.\n\n## Produtos químicos\n- A classificação segue o **GHS** (26.4.1.1).\n- Sem lista nacional harmonizada, pode ser usada lista **internacional** (26.4.1.1.1.1).\n\n**A rotulagem preventiva traz (26.4.2.2):**\n- identificação e composição do produto;\n- **pictograma** de perigo;\n- **palavra de advertência**;\n- frases de perigo e de precaução;\n- informações suplementares.\n\n| Situação | Regra |\n|---|---|\n| Produto **não** perigoso pelo GHS (26.4.2.3) | Rótulo **simplificado** |\n| Saneante registrado na Anvisa (26.4.2.4) | **Dispensado** da rotulagem preventiva da NR-26 |\n\n## Ficha e treinamento\n- A ficha com dados de segurança é elaborada pelo **fabricante** ou, na importação, pelo **fornecedor nacional** (26.4.3.1).\n- O **empregador** garante o acesso dos trabalhadores à ficha (26.5.1).\n- Treinamento: entender o rótulo e a ficha, conhecer perigos, riscos, uso seguro e emergência (26.5.2).\n\n> Pegadinha: quem **elabora** a ficha é o fabricante. Quem **dá acesso** a ela é o empregador.",
+"NR-32": "## Alcance\nServiço de saúde é qualquer edificação de assistência à saúde da população e toda ação de saúde, em **qualquer nível de complexidade** (32.1.2).\n\n## Risco biológico\n- Lavatório **exclusivo** para as mãos, com água corrente, sabonete líquido, toalha descartável e lixeira de abertura sem contato manual (32.2.4.3).\n- Luva **não substitui** lavar as mãos: antes **e** depois do uso (32.2.4.3.2).\n- Ferida no braço ou na mão: só trabalha após **avaliação médica** com liberação (32.2.4.4).\n- É vedado (32.2.4.5): fumar, usar **adornos**, manusear lentes de contato, comer e beber no posto, guardar alimento em local impróprio e usar calçado **aberto**.\n- Não sair do trabalho com a vestimenta nem com o EPI usados (32.2.4.6.2).\n- A vestimenta é fornecida **sem ônus** (32.2.4.6.1).\n- Acidente com risco biológico: emitir **CAT**, com ou sem afastamento (32.2.3.5).\n\n## Perfurocortantes\n- Quem **usou** é quem **descarta** (32.2.4.14).\n- Vedados o **reencape** e a desconexão manual de agulhas (32.2.4.15).\n- Coletor cheio até **5 cm abaixo do bocal** (32.5.3.2).\n- É obrigatório o plano de prevenção de acidentes com perfurocortantes (32.2.4.16).\n\n> Pegadinha: o descarte não é da equipe de limpeza. É de quem usou o material.\n\n## Vacinação\n- Gratuita: **tétano, difteria, hepatite B** e as do PCMSO (32.2.4.17.1).\n- O registro fica no prontuário (32.2.4.17.6), e o trabalhador recebe comprovante (32.2.4.17.7).\n\n## Risco químico\n- Manter o rótulo do fabricante na embalagem original (32.3.1).\n- É vedado **reutilizar** embalagens de produtos químicos (32.3.3).\n- Cilindros de gases inflamáveis e oxidantes: no mínimo **8 m** ou barreira vedada e resistente ao fogo (32.3.8.3).\n- Gases anestésicos: a gestante só trabalha na área com autorização médica por escrito (32.3.9.3.4).\n- Quimioterápicos: preparo em área **exclusiva** (32.3.9.4.1), com cabine **Classe II B2** (32.3.9.4.5).\n- **Gestantes e nutrizes** são afastadas da manipulação de quimioterápicos (32.3.9.4.6).\n\n## Radiação ionizante\n| Tema | Regra |\n|---|---|\n| Plano de Proteção Radiológica (32.4.2) | Mantido no local e aprovado pela **CNEN**. No radiodiagnóstico, pela **Vigilância Sanitária** |\n| Gravidez confirmada (32.4.4) | **Afastar** e remanejar |\n| Dosimetria individual (32.4.5.2) | **Mensal** |\n| Suspeita de exposição acidental (32.4.5.3) | Dosímetro lido em até **24 h** |\n| Registro individual (32.4.7) e prontuário (32.4.8) | **30 anos** após o término da ocupação |\n| Raios X (32.4.15.3.2) | Um equipamento por sala |\n\n> Pegadinha: prontuário comum, **20 anos** (NR-07). Com radiação ionizante, **30 anos**.\n\n## Resíduos\n- A segregação é feita **no local em que são gerados** (32.5.3).\n- Recipientes de sala de cirurgia e de parto não precisam de tampa (32.5.3.1).",
+"NR-35": "## Quando se aplica\nDiferença de nível **acima de 2,0 m** do nível inferior, **com risco de queda** (35.2.1).\n\n> Pegadinha: exatamente 2,0 m não basta. E, sem risco de queda, a norma não se aplica.\n\n## Autorização\n- Só trabalha quem for **formalmente autorizado** (35.4.1): capacitado e com saúde avaliada como **apta** (35.4.1.1).\n- A autorização consta dos documentos funcionais (35.4.1.3).\n- A aptidão consta do **ASO** (35.4.4.1).\n\n## Treinamento\n| Tipo | Regra |\n|---|---|\n| Inicial (35.4.2.1) | Mínimo **8 h**, antes de começar |\n| Periódico (35.4.2.2) | A cada **2 anos**, mínimo **8 h** |\n\nÉ teórico e prático e deve ser **presencial** (35.4.5).\n\n## Planejamento\nHierarquia (35.5.2): 1º **evitar** o trabalho em altura. 2º **eliminar** o risco de queda. 3º **minimizar** as consequências.\n\n| Atividade | Documento |\n|---|---|\n| Toda (35.5.5) | **Análise de Risco** |\n| Rotineira (35.5.6) | A AR pode estar no **procedimento operacional** |\n| Não rotineira (35.5.7) | AR **e Permissão de Trabalho** |\n\n- Todo trabalho em altura tem **supervisão**, na forma definida pela AR (35.5.3).\n- A PT vale pela duração da atividade, restrita ao **turno ou jornada**, e pode ser revalidada (35.5.8.2).\n- Documentação arquivada por no mínimo **5 anos** (35.3.1).\n\n> Pegadinha: rotineira dispensa a **PT**, nunca a **AR**.\n\n## Proteção contra quedas\n- A proteção **coletiva** (SPCQ) vem primeiro e é projetada por profissional legalmente habilitado (35.6.3.1).\n- A individual (SPIQ) entra quando a coletiva é impossível, insuficiente ou em emergência (35.6.3).\n- Força de impacto máxima no trabalhador: **6 kN** (35.6.7).\n- Retenção de queda e acesso por cordas: cinturão tipo **paraquedista** (35.6.9).\n- Talabarte de retenção: com **absorvedor de energia** integrado (35.6.9.1.1).\n- Talabarte não pode ter **nós** nem ser ligado a outro talabarte (35.6.11.1.1).\n\n| Inspeção do SPIQ | Quando |\n|---|---|\n| Inicial (35.6.6.1) | Entre o recebimento e o primeiro uso |\n| Rotineira (35.6.6.2) | Antes do início dos trabalhos |\n| Periódica (35.6.6.3) | No mínimo a cada **12 meses** |\n\nRegistram-se as iniciais, as periódicas e as rotineiras que **recusarem** algum elemento (35.6.6.4).\n\n## Emergência\n- Procedimentos com equipe, tempo estimado de resgate e técnicas, para reduzir a **suspensão inerte** (35.7.1).\n- Quem resgata deve estar capacitado também em **primeiros socorros** (35.7.3).",
+"NR-38": "## Alcance\nVale para a **limpeza urbana** e o manejo de resíduos sólidos: coleta, varrição, poda de árvores e outras atividades da lista (38.2.1).\n\n## Condições de trabalho\n- Pontos de apoio nas rotas para necessidades fisiológicas e refeições (38.3.2).\n- Veículo com **água, sabão e material para enxugar as mãos** (38.3.3).\n- Água potável e fresca, com recipiente **individual** (38.3.4 e 38.3.4.1).\n- Vacinação prevista no PCMSO, principalmente **tétano e hepatite B** (38.4.1). A **recusa** é registrada no prontuário (38.4.1.4).\n\n## Coleta e plataforma\n- É vedado transportar trabalhador na parte **externa** entre a empresa e a área de coleta (38.6.1).\n- A plataforma só pode existir em veículo **coletor compactador** (38.6.2.1).\n- Ninguém fica na plataforma durante a **compactação** (38.6.2.1.1) nem na **marcha à ré** (38.6.2.2).\n- Subir e descer só com o veículo **parado**. No setor, o caminhão anda a no máximo **10 km/h** (38.6.2.2).\n- A marcha à ré só ocorre com o motorista **vendo todos** os trabalhadores (38.5.3.2).\n- Colocar resíduos no caminhão só com ele **parado** (38.6.3).\n\n> Pegadinha: a plataforma é permitida **dentro do setor** de coleta. No trajeto da empresa até o setor, não.\n\n## Varrição e poda\n- Varrição de preferência no **contrafluxo** do trânsito (38.7.1).\n- Toda poda tem **Análise de Riscos** (38.8.1). A PT, quando necessária, vale no máximo **24 h** (38.8.3.2.1).\n- Proibidas a **escalada livre** e a ancoragem no galho a ser cortado (38.8.4.1).\n\n## Treinamento e vestimenta\n| Item | Regra |\n|---|---|\n| Treinamento inicial (38.9.10) | **4 h** teóricas e **4 h** práticas |\n| Coletor ou varredor novo (38.9.8) | **10 primeiros dias** com colega experiente |\n| Vestimentas (38.10.5) | No mínimo **2**, gratuitas |\n| Troca da vestimenta (38.10.5.1) | A cada **6 meses** ou imediatamente se danificada |"
+},
+"cartoes": [
+{
+"id": "cscip-c16e096",
+"n": "CSCIP",
+"f": "Quais os três critérios de classificação das edificações no CSCIP?",
+"v": "Ocupação, altura e carga de incêndio.",
+"r": "Artigo 25",
+"pag": 8
+},
+{
+"id": "cscip-c366cbf",
+"n": "CSCIP",
+"f": "A quem cabe normatizar, analisar, vistoriar, licenciar e fiscalizar a prevenção de incêndio no Paraná?",
+"v": "Ao Corpo de Bombeiros Militar do Paraná (CBMPR).",
+"r": "Artigo 4º",
+"pag": 3
+},
+{
+"id": "cscip-cf9cc93",
+"n": "CSCIP",
+"f": "Primeiro objetivo listado no CSCIP?",
+"v": "Proteger a vida dos ocupantes em caso de incêndio.",
+"r": "Artigo 2º",
+"pag": 3
+},
+{
+"id": "cscip-ccdbeb4",
+"n": "CSCIP",
+"f": "Em edificação já construída, quem responde por adequá-la ao CSCIP?",
+"v": "O proprietário ou o responsável pelo uso.",
+"r": "Artigo 17",
+"pag": 6
+},
+{
+"id": "cscip-cc29baf",
+"n": "CSCIP",
+"f": "Quem não mantém as medidas contra incêndio fica sujeito a quê?",
+"v": "Cassação do CVCB e do CLCB, além de responsabilidade civil e penal.",
+"r": "Artigo 18",
+"pag": 6
+},
+{
+"id": "cscip-c67d900",
+"n": "CSCIP",
+"f": "Mudar o uso da edificação exige observar o CSCIP?",
+"v": "Sim, assim como construir, reformar, ampliar a área e aumentar a altura.",
+"r": "Artigo 5º",
+"pag": 3
+},
+{
+"id": "cscip-cfab8e7",
+"n": "CSCIP",
+"f": "Ocupação mista: como se definem as medidas de segurança?",
+"v": "Pelo somatório das exigências de cada divisão, conforme o risco predominante.",
+"r": "Artigo 24",
+"pag": 8
+},
+{
+"id": "cscip-cc1ac57",
+"n": "CSCIP",
+"f": "Quem analisa ocupação que não está na tabela 1 do CSCIP?",
+"v": "A Comissão Técnica.",
+"r": "Artigo 14",
+"pag": 6
+},
+{
+"id": "eca-c4270bf",
+"n": "ECA",
+"f": "Quem é criança e quem é adolescente para o ECA?",
+"v": "Criança: até 12 anos incompletos. Adolescente: entre 12 e 18 anos.",
+"r": "Art. 2º",
+"pag": 1
+},
+{
+"id": "eca-cbd732f",
+"n": "ECA",
+"f": "De quem é o dever de garantir os direitos com absoluta prioridade?",
+"v": "Da família, da comunidade, da sociedade em geral e do poder público.",
+"r": "Art. 4º",
+"pag": 1
+},
+{
+"id": "eca-c41ac2c",
+"n": "ECA",
+"f": "Suspeita de castigo físico ou maus-tratos: a quem comunicar?",
+"v": "Obrigatoriamente ao Conselho Tutelar.",
+"r": "Art. 13",
+"pag": 5
+},
+{
+"id": "eca-c546deb",
+"n": "ECA",
+"f": "Tempo máximo de acolhimento institucional?",
+"v": "18 meses, salvo necessidade comprovada no superior interesse.",
+"r": "Art. 19",
+"pag": 8
+},
+{
+"id": "eca-c59b94b",
+"n": "ECA",
+"f": "De quanto em quanto tempo se reavalia a criança em acolhimento?",
+"v": "No máximo a cada 3 meses.",
+"r": "Art. 19",
+"pag": 8
+},
+{
+"id": "eca-cb73a50",
+"n": "ECA",
+"f": "Quais as três formas de colocação em família substituta?",
+"v": "Guarda, tutela e adoção.",
+"r": "Art. 28",
+"pag": 11
+},
+{
+"id": "eca-c0c5b48",
+"n": "ECA",
+"f": "Quem não pode adotar?",
+"v": "Ascendentes e irmãos do adotando.",
+"r": "Art. 42",
+"pag": 14
+},
+{
+"id": "eca-c199167",
+"n": "ECA",
+"f": "Idade mínima para adotar?",
+"v": "18 anos, independentemente do estado civil.",
+"r": "Art. 42",
+"pag": 14
+},
+{
+"id": "eca-c8b98cb",
+"n": "ECA",
+"f": "A adoção pode ser desfeita ou feita por procuração?",
+"v": "Não: é irrevogável, e a procuração é vedada.",
+"r": "Art. 39",
+"pag": 13
+},
+{
+"id": "eca-c0ae0c1",
+"n": "ECA",
+"f": "A partir de que idade o adotando precisa consentir?",
+"v": "Maior de 12 anos.",
+"r": "Art. 45",
+"pag": 14
+},
+{
+"id": "eca-c9273ad",
+"n": "ECA",
+"f": "Prazo máximo do estágio de convivência na adoção?",
+"v": "90 dias.",
+"r": "Art. 46",
+"pag": 14
+},
+{
+"id": "eca-c25add9",
+"n": "ECA",
+"f": "Faixa da educação básica obrigatória e gratuita?",
+"v": "Dos 4 aos 17 anos.",
+"r": "Art. 54",
+"pag": 22
+},
+{
+"id": "eca-cbc3352",
+"n": "ECA",
+"f": "Que horário é trabalho noturno proibido ao adolescente?",
+"v": "Das 22h às 5h.",
+"r": "Art. 67",
+"pag": 23
+},
+{
+"id": "eca-cf7d69a",
+"n": "ECA",
+"f": "Além do noturno, que trabalhos são vedados ao adolescente?",
+"v": "Perigoso, insalubre, penoso, prejudicial à formação ou que impeça a escola.",
+"r": "Art. 67",
+"pag": 23
+},
+{
+"id": "eca-cfbc3a2",
+"n": "ECA",
+"f": "Menor de que idade não viaja para fora da comarca sem pais ou autorização judicial?",
+"v": "Menor de 16 anos.",
+"r": "Art. 83",
+"pag": 27
+},
+{
+"id": "eca-cf88fb3",
+"n": "ECA",
+"f": "O que é ato infracional?",
+"v": "Conduta descrita como crime ou contravenção penal.",
+"r": "Art. 103",
+"pag": 38
+},
+{
+"id": "eca-cc0d09e",
+"n": "ECA",
+"f": "O que se aplica à criança que pratica ato infracional?",
+"v": "Só as medidas de proteção do art. 101.",
+"r": "Art. 105",
+"pag": 38
+},
+{
+"id": "eca-cf14d5d",
+"n": "ECA",
+"f": "Prazo máximo da internação antes da sentença?",
+"v": "45 dias.",
+"r": "Art. 108",
+"pag": 39
+},
+{
+"id": "eca-c2a9a01",
+"n": "ECA",
+"f": "Quais as medidas socioeducativas?",
+"v": "Advertência, reparar o dano, prestar serviços à comunidade, liberdade assistida, semiliberdade e internação.",
+"r": "Art. 112",
+"pag": 39
+},
+{
+"id": "eca-cc2d4db",
+"n": "ECA",
+"f": "Tempo máximo da prestação de serviços à comunidade?",
+"v": "6 meses.",
+"r": "Art. 117",
+"pag": 40
+},
+{
+"id": "eca-c35ca7e",
+"n": "ECA",
+"f": "Prazo mínimo da liberdade assistida?",
+"v": "6 meses.",
+"r": "Art. 118",
+"pag": 40
+},
+{
+"id": "eca-c49b06b",
+"n": "ECA",
+"f": "De quanto em quanto tempo se reavalia a internação?",
+"v": "No máximo a cada 6 meses.",
+"r": "Art. 121",
+"pag": 41
+},
+{
+"id": "eca-c3701d9",
+"n": "ECA",
+"f": "Quantos membros tem o Conselho Tutelar?",
+"v": "5, com mandato de 4 anos.",
+"r": "Art. 132",
+"pag": 43
+},
+{
+"id": "eca-c825267",
+"n": "ECA",
+"f": "Idade mínima para se candidatar ao Conselho Tutelar?",
+"v": "Superior a 21 anos.",
+"r": "Art. 133",
+"pag": 43
+},
+{
+"id": "eca-ca510c7",
+"n": "ECA",
+"f": "Quem pode rever decisão do Conselho Tutelar?",
+"v": "A autoridade judiciária, a pedido de quem tenha legítimo interesse.",
+"r": "Art. 137",
+"pag": 45
+},
+{
+"id": "nho01-ce4fac9",
+"n": "NHO-01",
+"f": "Critério de referência da NHO 01 para ruído contínuo?",
+"v": "85 dB(A) por 8 horas, que corresponde a 100% da dose.",
+"r": "5.1",
+"pag": 15
+},
+{
+"id": "nho01-c5bede0",
+"n": "NHO-01",
+"f": "Incremento de duplicação de dose na NHO 01?",
+"v": "3 dB. A NR-15 usa 5 dB.",
+"r": "5.1",
+"pag": 15
+},
+{
+"id": "nho01-ce6e004",
+"n": "NHO-01",
+"f": "Nível limiar de integração na NHO 01?",
+"v": "80 dB(A).",
+"r": "5.1",
+"pag": 15
+},
+{
+"id": "nho01-c61b97e",
+"n": "NHO-01",
+"f": "Fórmula do limite para ruído de impacto na NHO 01?",
+"v": "Np = 160 − 10 log n, sendo n o número de impactos na jornada.",
+"r": "5.2",
+"pag": 21
+},
+{
+"id": "nho01-c08094b",
+"n": "NHO-01",
+"f": "Região de incerteza do ruído na NHO 01?",
+"v": "Dose de 80% a 100%, ou NEN de 84 a 85 dB(A).",
+"r": "6.6.1.3",
+"pag": 35
+},
+{
+"id": "nho01-c8618f1",
+"n": "NHO-01",
+"f": "Nível de ação para ruído na NHO 01?",
+"v": "Dose de 50%, ou NEN de 82 dB(A).",
+"r": "6.6.1.3",
+"pag": 35
+},
+{
+"id": "nho01-cdb28c3",
+"n": "NHO-01",
+"f": "Atuação recomendada com dose acima de 100%?",
+"v": "Adoção imediata de medidas corretivas.",
+"r": "6.6.1.3",
+"pag": 35
+},
+{
+"id": "nho01-cbb805d",
+"n": "NHO-01",
+"f": "Circuitos do dosímetro de ruído na NHO 01?",
+"v": "Ponderação \"A\" e resposta lenta (slow).",
+"r": "6.2.1.1",
+"pag": 24
+},
+{
+"id": "nho01-c769a5b",
+"n": "NHO-01",
+"f": "O que é zona auditiva?",
+"v": "Região com raio de 150 mm ± 50 mm a partir da entrada do canal auditivo.",
+"r": "4.1",
+"pag": 12
+},
+{
+"id": "nho08-c362de1",
+"n": "NHO-08",
+"f": "Diâmetro das partículas do particulado inalável?",
+"v": "Menor que 100 μm: entra pelas narinas e pela boca.",
+"r": "5.9",
+"pag": 12
+},
+{
+"id": "nho08-c096fc1",
+"n": "NHO-08",
+"f": "Diâmetro das partículas do particulado torácico?",
+"v": "Menor que 25 μm: passa pela laringe e chega às vias aéreas dos pulmões.",
+"r": "5.10",
+"pag": 12
+},
+{
+"id": "nho08-cbc68fb",
+"n": "NHO-08",
+"f": "Diâmetro das partículas do particulado respirável?",
+"v": "Menor que 10 μm: chega à região de troca de gases.",
+"r": "5.11",
+"pag": 12
+},
+{
+"id": "nho08-ca475e6",
+"n": "NHO-08",
+"f": "O que é zona respiratória?",
+"v": "Região hemisférica com raio de 150 ± 50 mm a partir das narinas.",
+"r": "5.21",
+"pag": 14
+},
+{
+"id": "nho08-cbae644",
+"n": "NHO-08",
+"f": "Variação máxima da vazão da bomba durante a coleta?",
+"v": "± 5%.",
+"r": "5.1",
+"pag": 11
+},
+{
+"id": "nho08-ca944dd",
+"n": "NHO-08",
+"f": "Vazão máxima exigida da bomba de amostragem?",
+"v": "Até 6,0 L/min.",
+"r": "5.1",
+"pag": 11
+},
+{
+"id": "nho08-c19d893",
+"n": "NHO-08",
+"f": "Qual amostra é aproveitada quanto à variação de vazão?",
+"v": "A de bomba com variação inferior a 5%.",
+"r": "7.5",
+"pag": 21
+},
+{
+"id": "nho09-c8f87b4",
+"n": "NHO-09",
+"f": "Nível de ação para vibração de corpo inteiro na NHO 09?",
+"v": "aren de 0,5 m/s² e VDVR de 9,1 m/s^1,75.",
+"r": "5",
+"pag": 18
+},
+{
+"id": "nho09-c802fc1",
+"n": "NHO-09",
+"f": "Limite de exposição para vibração de corpo inteiro na NHO 09?",
+"v": "aren de 1,1 m/s² e VDVR de 21 m/s^1,75.",
+"r": "5",
+"pag": 18
+},
+{
+"id": "nho09-c0706b3",
+"n": "NHO-09",
+"f": "Região de incerteza na vibração de corpo inteiro?",
+"v": "aren de 0,9 a 1,1 m/s² ou VDVR de 16,4 a 21 m/s^1,75.",
+"r": "Quadro 1",
+"pag": 39
+},
+{
+"id": "nho09-c9813c5",
+"n": "NHO-09",
+"f": "Atuação na região de incerteza da vibração de corpo inteiro?",
+"v": "Medidas preventivas e corretivas para reduzir a exposição diária.",
+"r": "Quadro 1",
+"pag": 39
+},
+{
+"id": "nho09-caabe11",
+"n": "NHO-09",
+"f": "O que significa VDVR?",
+"v": "Valor da dose de vibração resultante.",
+"r": "5.1",
+"pag": 19
+},
+{
+"id": "nho09-c95a8a2",
+"n": "NHO-09",
+"f": "Quais os dois parâmetros da avaliação de vibração de corpo inteiro?",
+"v": "Aceleração resultante de exposição normalizada (aren) e valor da dose de vibração resultante (VDVR).",
+"r": "5.1",
+"pag": 19
+},
+{
+"id": "nho10-c16ba0c",
+"n": "NHO-10",
+"f": "Nível de ação para vibração em mãos e braços na NHO 10?",
+"v": "aren de 2,5 m/s².",
+"r": "5",
+"pag": 15
+},
+{
+"id": "nho10-c460c59",
+"n": "NHO-10",
+"f": "Limite de exposição para vibração em mãos e braços na NHO 10?",
+"v": "aren de 5 m/s².",
+"r": "5",
+"pag": 15
+},
+{
+"id": "nho10-c6c52d3",
+"n": "NHO-10",
+"f": "Região de incerteza na vibração em mãos e braços?",
+"v": "aren de 3,5 a 5,0 m/s².",
+"r": "Quadro 1",
+"pag": 38
+},
+{
+"id": "nho10-c2245be",
+"n": "NHO-10",
+"f": "Atuação com aren acima de 5,0 m/s² em mãos e braços?",
+"v": "Adoção imediata de medidas corretivas.",
+"r": "Quadro 1",
+"pag": 38
+},
+{
+"id": "nho10-c63cd99",
+"n": "NHO-10",
+"f": "aren entre 2,5 e 3,5 m/s² em mãos e braços: o que fazer?",
+"v": "Está acima do nível de ação: no mínimo, medidas preventivas.",
+"r": "Quadro 1",
+"pag": 38
+},
+{
+"id": "nho11-c7480d3",
+"n": "NHO-11",
+"f": "Em que unidade se mede a iluminância?",
+"v": "Lux.",
+"r": "6.3.1",
+"pag": 18
+},
+{
+"id": "nho11-c340c8e",
+"n": "NHO-11",
+"f": "Onde se mede o iluminamento?",
+"v": "No plano da tarefa visual ou, se não definido, a 0,75 m do piso.",
+"r": "6.4",
+"pag": 18
+},
+{
+"id": "nho11-c61d5f2",
+"n": "NHO-11",
+"f": "Quando a iluminância deve subir pelo menos um nível na escala?",
+"v": "Trabalho visual crítico, trabalhador com visão abaixo do normal ou tarefa de contraste excepcionalmente baixo.",
+"r": "5.1",
+"pag": 16
+},
+{
+"id": "nho11-ccd0e59",
+"n": "NHO-11",
+"f": "Quando a iluminância pode ser reduzida em um nível?",
+"v": "Com detalhes excepcionalmente grandes ou de alto contraste, com justificativa técnica.",
+"r": "5.1",
+"pag": 16
+},
+{
+"id": "nho11-c9acdd1",
+"n": "NHO-11",
+"f": "Com interferência de luz externa, em que condição se mede?",
+"v": "Na mais desfavorável, como em dia nublado.",
+"r": "6.2",
+"pag": 17
+},
+{
+"id": "nho11-c6788a8",
+"n": "NHO-11",
+"f": "Como se mede na área da tarefa?",
+"v": "Ponto a ponto, onde a tarefa é efetivamente executada.",
+"r": "6.4",
+"pag": 18
+},
+{
+"id": "npt016-cb7fb8d",
+"n": "NPT-016",
+"f": "Periodicidade máxima recomendada para o simulado completo de abandono?",
+"v": "1 ano.",
+"r": "5.3.1",
+"pag": 4
+},
+{
+"id": "npt016-cb1fa80",
+"n": "NPT-016",
+"f": "Quem participa do exercício simulado de abandono?",
+"v": "Todos os ocupantes da edificação.",
+"r": "5.3.1",
+"pag": 4
+},
+{
+"id": "npt016-c640f68",
+"n": "NPT-016",
+"f": "O que se faz imediatamente após o simulado?",
+"v": "Reunião extraordinária para avaliar e corrigir falhas, com ata.",
+"r": "5.3.2",
+"pag": 5
+},
+{
+"id": "npt016-c8ea1cd",
+"n": "NPT-016",
+"f": "Quando o plano de emergência deve ser revisado?",
+"v": "Alteração significativa, possibilidade de melhoria ou 12 meses da última revisão.",
+"r": "5.5.1",
+"pag": 5
+},
+{
+"id": "npt016-cd52470",
+"n": "NPT-016",
+"f": "Com que frequência se audita o plano de emergência?",
+"v": "A cada 12 meses, preferencialmente antes da revisão.",
+"r": "5.6",
+"pag": 6
+},
+{
+"id": "npt016-c9523cf",
+"n": "NPT-016",
+"f": "O que se faz antes de elaborar o plano de emergência?",
+"v": "Análise preliminar dos riscos de incêndio, representados em planta de risco.",
+"r": "5.1.1",
+"pag": 2
+},
+{
+"id": "npt016-c156bcb",
+"n": "NPT-016",
+"f": "Onde o plano de emergência deve ficar disponível?",
+"v": "Em local de permanência humana constante, como a portaria.",
+"r": "8.2",
+"pag": 7
+},
+{
+"id": "npt017-cc0357c",
+"n": "NPT-017",
+"f": "Proporção de brigadistas orgânicos?",
+"v": "1 para cada 200 pessoas, arredondando para o inteiro superior.",
+"r": "6.2",
+"pag": 3
+},
+{
+"id": "npt017-cbebe34",
+"n": "NPT-017",
+"f": "Mínimo de brigadistas orgânicos nas divisões F-6 e F-7?",
+"v": "5.",
+"r": "6.1.2.1",
+"pag": 3
+},
+{
+"id": "npt017-c3a04d7",
+"n": "NPT-017",
+"f": "Após quanto tempo afastado o brigadista precisa de recapacitação?",
+"v": "Mais de 2 anos fora da atividade.",
+"r": "7.4",
+"pag": 4
+},
+{
+"id": "npt017-c8bf56d",
+"n": "NPT-017",
+"f": "Carga horária mínima da recapacitação do brigadista?",
+"v": "50% da carga horária definida no Anexo B.",
+"r": "7.4.1",
+"pag": 4
+},
+{
+"id": "npt017-c68db48",
+"n": "NPT-017",
+"f": "Carga horária da formação de quem capacita brigadistas orgânicos?",
+"v": "No mínimo 360 horas em segurança do trabalho ou contra incêndio.",
+"r": "7.1",
+"pag": 3
+},
+{
+"id": "npt017-c333247",
+"n": "NPT-017",
+"f": "O brigadista pode usar uniforme parecido com o do bombeiro militar?",
+"v": "Não. Deve haver diferenciação evidente.",
+"r": "8.1.6",
+"pag": 5
+},
+{
+"id": "npt017-c3e42a7",
+"n": "NPT-017",
+"f": "O que o brigadista prioriza em caso de sinistro?",
+"v": "A evacuação da edificação.",
+"r": "8.2.3",
+"pag": 5
+},
+{
+"id": "npt021-cf5d775",
+"n": "NPT-021",
+"f": "Distância máxima até o extintor nos riscos leve, moderado e elevado?",
+"v": "25 m, 20 m e 15 m.",
+"r": "Tabela 1",
+"pag": 3
+},
+{
+"id": "npt021-c97dc80",
+"n": "NPT-021",
+"f": "Sem o layout da edificação, o que acontece com as distâncias da Tabela 1?",
+"v": "Diminuem 30%.",
+"r": "5.1.4.1",
+"pag": 2
+},
+{
+"id": "npt021-c839636",
+"n": "NPT-021",
+"f": "Distância máxima para o extintor sobrerrodas?",
+"v": "A da Tabela 1 acrescida da metade.",
+"r": "5.1.5",
+"pag": 2
+},
+{
+"id": "npt021-c9fce9f",
+"n": "NPT-021",
+"f": "Altura máxima do suporte do extintor na parede?",
+"v": "1,6 m do piso.",
+"r": "5.2.1.1",
+"pag": 3
+},
+{
+"id": "npt021-c3cd63f",
+"n": "NPT-021",
+"f": "Altura recomendada do suporte do extintor sobre o piso?",
+"v": "Entre 0,10 m e 0,20 m.",
+"r": "5.2.1.2",
+"pag": 3
+},
+{
+"id": "npt021-c990a98",
+"n": "NPT-021",
+"f": "Distância máxima do extintor até a entrada principal?",
+"v": "5 m.",
+"r": "5.2.1.4",
+"pag": 3
+},
+{
+"id": "npt021-cf02dba",
+"n": "NPT-021",
+"f": "Pode instalar extintor em escada?",
+"v": "Não.",
+"r": "5.2.1.3",
+"pag": 3
+},
+{
+"id": "npt021-cd84d7a",
+"n": "NPT-021",
+"f": "Quantas unidades extintoras por pavimento?",
+"v": "No mínimo 2: uma para classe A e outra para classes B e C. Podem ser duas iguais de pó ABC.",
+"r": "5.2.1.5",
+"pag": 3
+},
+{
+"id": "npt021-cbf127e",
+"n": "NPT-021",
+"f": "Até que área basta uma única unidade de pó ABC?",
+"v": "Até 100 m² de área construída.",
+"r": "5.2.1.6",
+"pag": 3
+},
+{
+"id": "npt021-ce53e9d",
+"n": "NPT-021",
+"f": "Que parte da área o extintor sobrerrodas pode proteger?",
+"v": "No máximo a metade. O restante fica com extintores portáteis.",
+"r": "5.2.2.1",
+"pag": 4
+},
+{
+"id": "npt021-c959546",
+"n": "NPT-021",
+"f": "Capacidade extintora mínima do extintor portátil de água?",
+"v": "2-A.",
+"r": "5.1.1",
+"pag": 2
+},
+{
+"id": "npt021-ce1b497",
+"n": "NPT-021",
+"f": "Capacidade extintora mínima do portátil de pó ABC?",
+"v": "2-A : 20-B:C.",
+"r": "5.1.1",
+"pag": 2
+},
+{
+"id": "npt021-cae3137",
+"n": "NPT-021",
+"f": "Capacidade extintora mínima do portátil de CO2?",
+"v": "5-B:C.",
+"r": "5.1.1",
+"pag": 2
+},
+{
+"id": "nr01-cc22891",
+"n": "NR-01",
+"f": "Quais documentos o PGR deve conter, no mínimo?",
+"v": "Inventário de riscos e plano de ação.",
+"r": "1.5.7.1",
+"pag": 10
+},
+{
+"id": "nr01-c542d5e",
+"n": "NR-01",
+"f": "De quanto em quanto tempo a avaliação de riscos deve ser revista?",
+"v": "A cada 2 anos, ou antes, se ocorrer uma das situações previstas na norma.",
+"r": "1.5.4.4.6",
+"pag": 7
+},
+{
+"id": "nr01-cbc7d61",
+"n": "NR-01",
+"f": "Qual o prazo de revisão da avaliação de riscos para quem tem certificação em sistema de gestão de SST?",
+"v": "Até 3 anos.",
+"r": "1.5.4.4.6.1",
+"pag": 8
+},
+{
+"id": "nr01-c85968d",
+"n": "NR-01",
+"f": "Por quanto tempo se guarda o histórico das atualizações do inventário de riscos?",
+"v": "No mínimo 20 anos, ou o período fixado em norma específica.",
+"r": "1.5.7.3.3.1",
+"pag": 11
+},
+{
+"id": "nr01-c6c95f9",
+"n": "NR-01",
+"f": "O nível de risco ocupacional resulta da combinação de quê?",
+"v": "Severidade das possíveis lesões ou agravos com a probabilidade de sua ocorrência.",
+"r": "1.5.4.4.2",
+"pag": 7
+},
+{
+"id": "nr01-c0b357a",
+"n": "NR-01",
+"f": "Se um perigo pode ter mais de uma consequência, qual define a severidade?",
+"v": "A de maior magnitude.",
+"r": "1.5.4.4.4.1",
+"pag": 7
+},
+{
+"id": "nr01-c56cedd",
+"n": "NR-01",
+"f": "Qual a ordem de prioridade das medidas de prevenção na NR-01?",
+"v": "1º eliminar o fator de risco; 2º proteção coletiva; 3º medidas administrativas ou de organização do trabalho; 4º proteção individual.",
+"r": "1.4.1",
+"pag": 2
+},
+{
+"id": "nr01-c51653c",
+"n": "NR-01",
+"f": "O gerenciamento de riscos inclui os fatores psicossociais relacionados ao trabalho?",
+"v": "Sim, entre os fatores ergonômicos.",
+"r": "1.5.3.1.4",
+"pag": 5
+},
+{
+"id": "nr01-c43e3aa",
+"n": "NR-01",
+"f": "O PGR é implementado por empresa ou por estabelecimento?",
+"v": "Por estabelecimento, podendo ser por unidade operacional, setor ou atividade.",
+"r": "1.5.3.1.1.1",
+"pag": 5
+},
+{
+"id": "nr01-c30e0cb",
+"n": "NR-01",
+"f": "Qual critério aumenta a prioridade de uma ação no plano de ação?",
+"v": "O número de trabalhadores possivelmente atingidos.",
+"r": "1.5.5.2.1.1",
+"pag": 8
+},
+{
+"id": "nr01-c041167",
+"n": "NR-01",
+"f": "Com que frequência mínima a empresa com CIPA faz ações de capacitação sobre assédio e violência no trabalho?",
+"v": "No mínimo a cada 12 meses, para todos os níveis hierárquicos.",
+"r": "1.4.1.1",
+"pag": 3
+},
+{
+"id": "nr01-c61787b",
+"n": "NR-01",
+"f": "Quais os três tipos de treinamento da NR-01?",
+"v": "Inicial, periódico e eventual.",
+"r": "1.7.1.2",
+"pag": 12
+},
+{
+"id": "nr01-cfb7693",
+"n": "NR-01",
+"f": "Quando ocorre o treinamento eventual?",
+"v": "Mudança que altere os riscos; acidente grave ou fatal que indique a necessidade; retorno de afastamento superior a 180 dias.",
+"r": "1.7.1.2.3",
+"pag": 12
+},
+{
+"id": "nr01-c3378bc",
+"n": "NR-01",
+"f": "Se a NR não fixar a periodicidade do treinamento, quem define?",
+"v": "O empregador.",
+"r": "1.7.1.2.2",
+"pag": 12
+},
+{
+"id": "nr01-c5e9aa7",
+"n": "NR-01",
+"f": "Aproveitando um treinamento anterior, de que data conta a validade do novo?",
+"v": "Da data do treinamento mais antigo aproveitado.",
+"r": "1.7.6.1.1",
+"pag": 13
+},
+{
+"id": "nr01-cb79fd1",
+"n": "NR-01",
+"f": "Sem periodicidade fixada em NR, até quando se aproveita um treinamento feito na mesma organização?",
+"v": "Se ministrado há menos de 2 anos.",
+"r": "1.7.6",
+"pag": 13
+},
+{
+"id": "nr01-c6bfb50",
+"n": "NR-01",
+"f": "O MEI precisa elaborar PGR?",
+"v": "Não. Mas a contratante deve incluí-lo no PGR dela quando ele atuar em suas dependências.",
+"r": "1.8.1",
+"pag": 14
+},
+{
+"id": "nr01-cf9f258",
+"n": "NR-01",
+"f": "A recusa injustificada do empregado a usar o EPI é o quê?",
+"v": "Ato faltoso.",
+"r": "1.4.2.1",
+"pag": 4
+},
+{
+"id": "nr01-cb17e03",
+"n": "NR-01",
+"f": "O empregador pode exigir o retorno ao trabalho durante o risco grave e iminente?",
+"v": "Não, enquanto não forem adotadas as medidas corretivas.",
+"r": "1.4.3.1",
+"pag": 4
+},
+{
+"id": "nr01-c241dd2",
+"n": "NR-01",
+"f": "Quem está dispensado do PCMSO continua obrigado a quê?",
+"v": "A realizar os exames médicos e emitir o ASO.",
+"r": "1.8.7.1",
+"pag": 15
+},
+{
+"id": "nr04-c3ae482",
+"n": "NR-04",
+"f": "Quais profissionais compõem o SESMT?",
+"v": "Médico do trabalho, engenheiro de segurança, técnico de segurança, enfermeiro do trabalho e auxiliar ou técnico em enfermagem do trabalho.",
+"r": "4.3.2",
+"pag": 2
+},
+{
+"id": "nr04-cd657e1",
+"n": "NR-04",
+"f": "Qual a jornada do técnico de segurança do trabalho no SESMT?",
+"v": "44 horas por semana.",
+"r": "4.3.5",
+"pag": 3
+},
+{
+"id": "nr04-cf24f18",
+"n": "NR-04",
+"f": "Qual a dedicação mínima semanal do engenheiro, do médico e do enfermeiro no SESMT?",
+"v": "15 horas em tempo parcial ou 30 horas em tempo integral.",
+"r": "4.3.7",
+"pag": 3
+},
+{
+"id": "nr04-c13739d",
+"n": "NR-04",
+"f": "Quem coordena o SESMT?",
+"v": "Um dos profissionais integrantes do próprio serviço.",
+"r": "4.3.4",
+"pag": 2
+},
+{
+"id": "nr04-ce6cfff",
+"n": "NR-04",
+"f": "Em quais modalidades o SESMT deve ser constituído?",
+"v": "Individual, regionalizado ou estadual.",
+"r": "4.4.1",
+"pag": 3
+},
+{
+"id": "nr04-c22859f",
+"n": "NR-04",
+"f": "Quando se constitui SESMT regionalizado?",
+"v": "Quando há estabelecimento que se enquadra no Anexo II e outro que não se enquadra.",
+"r": "4.4.3",
+"pag": 3
+},
+{
+"id": "nr04-c536d49",
+"n": "NR-04",
+"f": "Quando se constitui SESMT estadual?",
+"v": "Quando nenhum estabelecimento se enquadra sozinho, mas a soma dos trabalhadores na mesma unidade da federação alcança os limites do Anexo II.",
+"r": "4.4.4",
+"pag": 4
+},
+{
+"id": "nr04-cb1705b",
+"n": "NR-04",
+"f": "Quem pode constituir SESMT compartilhado?",
+"v": "Organizações de mesma atividade econômica, no mesmo município ou em municípios limítrofes, ainda que em estados diferentes.",
+"r": "4.4.5",
+"pag": 4
+},
+{
+"id": "nr04-c511dbf",
+"n": "NR-04",
+"f": "O que define o dimensionamento do SESMT?",
+"v": "O número de empregados e o maior grau de risco entre a atividade principal e a preponderante.",
+"r": "4.5.1",
+"pag": 4
+},
+{
+"id": "nr04-ce0582a",
+"n": "NR-04",
+"f": "O que é atividade econômica preponderante?",
+"v": "A que ocupa o maior número de trabalhadores.",
+"r": "4.5.1.2",
+"pag": 4
+},
+{
+"id": "nr04-cf34236",
+"n": "NR-04",
+"f": "Duas atividades com o mesmo número de trabalhadores: qual é a preponderante?",
+"v": "A de maior grau de risco.",
+"r": "4.5.1.2.1",
+"pag": 4
+},
+{
+"id": "nr04-cb8e748",
+"n": "NR-04",
+"f": "Trabalhadores de contratadas já atendidos pelo SESMT delas entram no cálculo da contratante?",
+"v": "Não, são excluídos.",
+"r": "4.5.2.2",
+"pag": 4
+},
+{
+"id": "nr04-ca031f5",
+"n": "NR-04",
+"f": "Canteiros com menos de quantos trabalhadores não contam como estabelecimento?",
+"v": "Menos de 1.000, na mesma unidade da federação. Integram a empresa de engenharia principal.",
+"r": "4.5.4",
+"pag": 5
+},
+{
+"id": "nr04-c650504",
+"n": "NR-04",
+"f": "No SESMT regionalizado ou estadual, como contam os estabelecimentos de ME e EPP de graus de risco 1 e 2?",
+"v": "Pela metade do número de trabalhadores.",
+"r": "4.5.3.1",
+"pag": 5
+},
+{
+"id": "nr04-cfdab7a",
+"n": "NR-04",
+"f": "Quem indica o médico responsável pelo PCMSO, havendo SESMT?",
+"v": "A organização, entre os médicos do SESMT.",
+"r": "4.7.3",
+"pag": 6
+},
+{
+"id": "nr04-cc8da82",
+"n": "NR-04",
+"f": "Onde o SESMT é registrado?",
+"v": "Em sistema eletrônico no portal gov.br.",
+"r": "4.6.1",
+"pag": 5
+},
+{
+"id": "nr05-c0a73cc",
+"n": "NR-05",
+"f": "Como se escolhem o presidente e o vice-presidente da CIPA?",
+"v": "Presidente: designado pela organização, entre seus representantes. Vice: escolhido pelos eleitos, entre os titulares.",
+"r": "5.4.5",
+"pag": 3
+},
+{
+"id": "nr05-ce13bdf",
+"n": "NR-05",
+"f": "Qual a duração do mandato dos eleitos da CIPA?",
+"v": "1 ano, permitida uma reeleição.",
+"r": "5.4.6",
+"pag": 3
+},
+{
+"id": "nr05-cb33eb7",
+"n": "NR-05",
+"f": "Quando os membros da CIPA tomam posse?",
+"v": "No primeiro dia útil após o término do mandato anterior.",
+"r": "5.4.7",
+"pag": 3
+},
+{
+"id": "nr05-c8eb2e5",
+"n": "NR-05",
+"f": "De quando até quando vai a estabilidade do eleito para cargo de direção da CIPA?",
+"v": "Do registro da candidatura até 1 ano após o final do mandato.",
+"r": "5.4.12",
+"pag": 4
+},
+{
+"id": "nr05-c81fd04",
+"n": "NR-05",
+"f": "Até quando vai a garantia de emprego do candidato apenas inscrito?",
+"v": "Até a eleição.",
+"r": "5.5.3",
+"pag": 5
+},
+{
+"id": "nr05-ca50b05",
+"n": "NR-05",
+"f": "O término de contrato por prazo determinado é dispensa arbitrária do cipeiro?",
+"v": "Não.",
+"r": "5.4.12.1",
+"pag": 4
+},
+{
+"id": "nr05-c11bf2e",
+"n": "NR-05",
+"f": "Em que única hipótese a CIPA pode ser desativada antes do fim do mandato?",
+"v": "Encerramento das atividades do estabelecimento.",
+"r": "5.4.10",
+"pag": 4
+},
+{
+"id": "nr05-c309f39",
+"n": "NR-05",
+"f": "Com que antecedência mínima a eleição da CIPA deve ser convocada?",
+"v": "60 dias antes do término do mandato em curso.",
+"r": "5.5.1",
+"pag": 4
+},
+{
+"id": "nr05-ce8f2fb",
+"n": "NR-05",
+"f": "Qual o período mínimo de inscrição de candidatos à CIPA?",
+"v": "15 dias corridos.",
+"r": "5.5.3",
+"pag": 5
+},
+{
+"id": "nr05-c7dae91",
+"n": "NR-05",
+"f": "Com que antecedência mínima a eleição deve ser realizada?",
+"v": "30 dias antes do término do mandato.",
+"r": "5.5.3",
+"pag": 5
+},
+{
+"id": "nr05-c204eb8",
+"n": "NR-05",
+"f": "Menos de 50% votaram no 1º dia. O que acontece?",
+"v": "Não há apuração. Prorroga para o dia seguinte, válida com pelo menos 1/3 dos empregados.",
+"r": "5.5.4",
+"pag": 5
+},
+{
+"id": "nr05-c2d4613",
+"n": "NR-05",
+"f": "No 2º dia não se alcançou 1/3. O que acontece?",
+"v": "Prorroga mais um dia, válida com qualquer número de participantes.",
+"r": "5.5.4.1",
+"pag": 5
+},
+{
+"id": "nr05-c8f2a3f",
+"n": "NR-05",
+"f": "Qual o prazo para denúncias sobre o processo eleitoral?",
+"v": "Até 30 dias após a divulgação do resultado.",
+"r": "5.5.5",
+"pag": 5
+},
+{
+"id": "nr05-c5bf994",
+"n": "NR-05",
+"f": "Anulada só a votação, em quanto tempo se convoca a nova?",
+"v": "10 dias, a contar da ciência, garantidas as inscrições anteriores.",
+"r": "5.5.5.2",
+"pag": 6
+},
+{
+"id": "nr05-ce01da3",
+"n": "NR-05",
+"f": "Qual o critério de desempate na eleição da CIPA?",
+"v": "Maior tempo de serviço no estabelecimento.",
+"r": "5.5.7",
+"pag": 6
+},
+{
+"id": "nr05-c3c0940",
+"n": "NR-05",
+"f": "Quem constitui a comissão eleitoral quando já existe CIPA?",
+"v": "O presidente e o vice-presidente, entre os membros da CIPA. Sem CIPA, a organização.",
+"r": "5.5.2",
+"pag": 4
+},
+{
+"id": "nr05-c82de69",
+"n": "NR-05",
+"f": "Qual a periodicidade das reuniões ordinárias?",
+"v": "Mensal. ME e EPP de graus de risco 1 e 2 podem adotar a bimestral.",
+"r": "5.6.1",
+"pag": 6
+},
+{
+"id": "nr05-ccf2c6d",
+"n": "NR-05",
+"f": "Quando há reunião extraordinária?",
+"v": "Acidente grave ou fatal, ou solicitação de uma das representações.",
+"r": "5.6.4",
+"pag": 6
+},
+{
+"id": "nr05-cf75bb4",
+"n": "NR-05",
+"f": "Quantas faltas fazem o titular perder o mandato?",
+"v": "Mais de 4 reuniões ordinárias, sem justificativa.",
+"r": "5.6.6",
+"pag": 6
+},
+{
+"id": "nr05-cb2a630",
+"n": "NR-05",
+"f": "Em quanto tempo se substitui o presidente afastado em definitivo?",
+"v": "2 dias úteis, por indicação da organização, de preferência entre os membros da CIPA.",
+"r": "5.6.7.2",
+"pag": 7
+},
+{
+"id": "nr05-ca9c253",
+"n": "NR-05",
+"f": "Quando cabe eleição extraordinária?",
+"v": "Vacância sem suplentes nos 6 primeiros meses do mandato. Vale com 1/3 e os prazos caem pela metade.",
+"r": "5.6.7.1",
+"pag": 7
+},
+{
+"id": "nr05-c637e1b",
+"n": "NR-05",
+"f": "Carga horária do treinamento da CIPA por grau de risco?",
+"v": "GR 1: 8 h. GR 2: 12 h. GR 3: 16 h. GR 4: 20 h.",
+"r": "5.7.4",
+"pag": 8
+},
+{
+"id": "nr05-ce71ab0",
+"n": "NR-05",
+"f": "Qual a parte presencial mínima do treinamento da CIPA?",
+"v": "GR 2: 4 h. GR 3 e 4: 8 h. GR 1 pode ser todo a distância.",
+"r": "5.7.4.2",
+"pag": 8
+},
+{
+"id": "nr05-c66df43",
+"n": "NR-05",
+"f": "No primeiro mandato, qual o prazo do treinamento?",
+"v": "Até 30 dias a partir da data da posse.",
+"r": "5.7.1.1",
+"pag": 7
+},
+{
+"id": "nr05-ccadcbb",
+"n": "NR-05",
+"f": "Com quantos empregados na contratante a prestadora nomeia representante da NR-05?",
+"v": "5 ou mais, quando desobrigada de CIPA própria.",
+"r": "5.8.2",
+"pag": 9
+},
+{
+"id": "nr05-ca27b8f",
+"n": "NR-05",
+"f": "Até quantos dias de serviço a contratada é dispensada de CIPA própria?",
+"v": "Até 180 dias de duração.",
+"r": "5.8.1.1.1",
+"pag": 8
+},
+{
+"id": "nr05-ce31c2e",
+"n": "NR-05",
+"f": "Qual grau de risco define o treinamento do nomeado da contratada?",
+"v": "O da contratante.",
+"r": "5.8.4",
+"pag": 9
+},
+{
+"id": "nr05-c9b3377",
+"n": "NR-05",
+"f": "Por quanto tempo se guarda a documentação da CIPA?",
+"v": "5 anos, no estabelecimento, à disposição da inspeção do trabalho.",
+"r": "5.9.2",
+"pag": 10
+},
+{
+"id": "nr05-ce6a001",
+"n": "NR-05",
+"f": "Com que frequência ocorre a SIPAT e quem a promove?",
+"v": "Todo ano, pela CIPA em conjunto com o SESMT, onde houver.",
+"r": "5.3.1",
+"pag": 2
+},
+{
+"id": "nr05-c5c2040",
+"n": "NR-05",
+"f": "Quem está dispensado do treinamento da CIPA?",
+"v": "O integrante do SESMT.",
+"r": "5.7.4.5",
+"pag": 8
+},
+{
+"id": "nr06-c4aa7f6",
+"n": "NR-06",
+"f": "O que é Equipamento Conjugado de Proteção Individual?",
+"v": "O composto por vários dispositivos que o fabricante conjugou contra um ou mais riscos.",
+"r": "6.3.2",
+"pag": 2
+},
+{
+"id": "nr06-cefbf19",
+"n": "NR-06",
+"f": "Sem o que nenhum EPI pode ser vendido ou utilizado?",
+"v": "Sem a indicação do Certificado de Aprovação (CA).",
+"r": "6.4.1",
+"pag": 2
+},
+{
+"id": "nr06-c52db58",
+"n": "NR-06",
+"f": "Quem faz a limpeza, a guarda e a conservação do EPI?",
+"v": "O trabalhador.",
+"r": "6.6.1",
+"pag": 4
+},
+{
+"id": "nr06-c6c3089",
+"n": "NR-06",
+"f": "Quem faz a higienização e a manutenção periódica do EPI?",
+"v": "A organização, quando aplicáveis.",
+"r": "6.5.1",
+"pag": 2
+},
+{
+"id": "nr06-c59e1dc",
+"n": "NR-06",
+"f": "EPI danificado ou extraviado: qual o prazo para substituir?",
+"v": "Imediatamente.",
+"r": "6.5.1",
+"pag": 2
+},
+{
+"id": "nr06-cd46d42",
+"n": "NR-06",
+"f": "Como o fornecimento do EPI pode ser registrado?",
+"v": "Em livros, fichas ou sistema eletrônico, inclusive biométrico.",
+"r": "6.5.1",
+"pag": 2
+},
+{
+"id": "nr06-c44a5d4",
+"n": "NR-06",
+"f": "Quem participa da seleção do EPI?",
+"v": "A organização, com o SESMT, quando houver, ouvidos os empregados usuários e a CIPA.",
+"r": "6.5.2.2",
+"pag": 4
+},
+{
+"id": "nr06-c22994b",
+"n": "NR-06",
+"f": "Quem é dispensado do PGR precisa registrar a seleção do EPI?",
+"v": "Sim: registro com as atividades exercidas e os respectivos EPI.",
+"r": "6.5.2.1.1",
+"pag": 3
+},
+{
+"id": "nr06-cd8e1c1",
+"n": "NR-06",
+"f": "O empregado que usa lentes corretivas paga pela adaptação do EPI?",
+"v": "Não, é sem ônus para ele.",
+"r": "6.5.4",
+"pag": 4
+},
+{
+"id": "nr06-cc445d9",
+"n": "NR-06",
+"f": "A que está vinculada a validade do CA?",
+"v": "Ao prazo da avaliação da conformidade do equipamento.",
+"r": "6.9.2",
+"pag": 5
+},
+{
+"id": "nr06-cb205ce",
+"n": "NR-06",
+"f": "Que marcações todo EPI deve trazer?",
+"v": "Nome comercial do fabricante ou importador, lote de fabricação e número do CA.",
+"r": "6.9.3",
+"pag": 5
+},
+{
+"id": "nr06-c85499c",
+"n": "NR-06",
+"f": "Um fabricante pode ceder seu CA para outro usar?",
+"v": "Não. O outro deve obter CA próprio.",
+"r": "6.9.4",
+"pag": 6
+},
+{
+"id": "nr06-c2df3e7",
+"n": "NR-06",
+"f": "Em que língua deve estar o manual de instruções do EPI importado?",
+"v": "Em português.",
+"r": "6.8.1",
+"pag": 5
+},
+{
+"id": "nr06-c21480e",
+"n": "NR-06",
+"f": "Quem adapta o EPI com CA para pessoas com deficiência?",
+"v": "O fabricante ou importador, quando solicitado e se tecnicamente possível.",
+"r": "6.8.1",
+"pag": 5
+},
+{
+"id": "nr06-cb77804",
+"n": "NR-06",
+"f": "Quem deve comunicar ao órgão competente irregularidade observada no EPI?",
+"v": "A organização. O trabalhador comunica à organização.",
+"r": "6.5.1",
+"pag": 2
+},
+{
+"id": "nr07-c651888",
+"n": "NR-07",
+"f": "Quais os cinco exames médicos obrigatórios do PCMSO?",
+"v": "Admissional, periódico, de retorno ao trabalho, de mudança de riscos ocupacionais e demissional.",
+"r": "7.5.6",
+"pag": 3
+},
+{
+"id": "nr07-cc50295",
+"n": "NR-07",
+"f": "Qual o prazo do exame clínico demissional?",
+"v": "Até 10 dias contados do término do contrato.",
+"r": "7.5.11",
+"pag": 4
+},
+{
+"id": "nr07-c3ba28b",
+"n": "NR-07",
+"f": "Quando o exame clínico demissional pode ser dispensado?",
+"v": "Se o último exame ocupacional foi há menos de 135 dias (graus de risco 1 e 2) ou 90 dias (graus 3 e 4).",
+"r": "7.5.11",
+"pag": 4
+},
+{
+"id": "nr07-cee330d",
+"n": "NR-07",
+"f": "A partir de quantos dias de ausência se exige exame de retorno ao trabalho?",
+"v": "30 dias ou mais, por doença ou acidente.",
+"r": "7.5.9",
+"pag": 4
+},
+{
+"id": "nr07-c7d965c",
+"n": "NR-07",
+"f": "Quando se faz o exame de mudança de risco ocupacional?",
+"v": "Obrigatoriamente antes da data da mudança.",
+"r": "7.5.10",
+"pag": 4
+},
+{
+"id": "nr07-cd59a70",
+"n": "NR-07",
+"f": "Periodicidade do exame clínico de empregado exposto a riscos classificados no PGR?",
+"v": "A cada ano ou intervalo menor, a critério do médico.",
+"r": "7.5.8",
+"pag": 4
+},
+{
+"id": "nr07-c71aa9e",
+"n": "NR-07",
+"f": "Periodicidade do exame clínico dos empregados não expostos a riscos?",
+"v": "A cada 2 anos.",
+"r": "7.5.8",
+"pag": 4
+},
+{
+"id": "nr07-c11dfd1",
+"n": "NR-07",
+"f": "Por quanto tempo se guarda o prontuário médico?",
+"v": "No mínimo 20 anos após o desligamento, salvo previsão diversa nos anexos.",
+"r": "7.6.1.1",
+"pag": 6
+},
+{
+"id": "nr07-cbaaf98",
+"n": "NR-07",
+"f": "Exames complementares de quantos dias antes podem ser aceitos na admissão?",
+"v": "Dos 90 dias anteriores, a critério do médico.",
+"r": "7.5.17",
+"pag": 5
+},
+{
+"id": "nr07-c5b2c3f",
+"n": "NR-07",
+"f": "Exames dos Quadros 1 e 2 do Anexo I: periodicidade e tolerância?",
+"v": "A cada 6 meses, com antecipação ou adiamento de até 45 dias.",
+"r": "7.5.13",
+"pag": 5
+},
+{
+"id": "nr07-cdfd115",
+"n": "NR-07",
+"f": "Com que frequência se elabora o relatório analítico do PCMSO?",
+"v": "Anualmente.",
+"r": "7.6.2",
+"pag": 6
+},
+{
+"id": "nr07-c923926",
+"n": "NR-07",
+"f": "Quem pode fazer relatório analítico simplificado?",
+"v": "Graus de risco 1 e 2 com até 25 empregados; graus 3 e 4 com até 10.",
+"r": "7.6.6",
+"pag": 7
+},
+{
+"id": "nr07-c4bea03",
+"n": "NR-07",
+"f": "Afastamento superior a quantos dias leva o empregado à Previdência Social?",
+"v": "Superior a 15 dias.",
+"r": "7.5.19.5",
+"pag": 6
+},
+{
+"id": "nr07-c26695d",
+"n": "NR-07",
+"f": "Repouso auditivo mínimo antes da audiometria?",
+"v": "14 horas.",
+"r": "Anexo II, item 3.4",
+"pag": 15
+},
+{
+"id": "nr07-c20c66b",
+"n": "NR-07",
+"f": "Audiometria aceita na demissão: feita até quantos dias antes do fim do contrato?",
+"v": "120 dias.",
+"r": "Anexo II, item 4.1.1",
+"pag": 15
+},
+{
+"id": "nr07-cb587e2",
+"n": "NR-07",
+"f": "Limiares auditivos aceitáveis são até quantos dB(NA)?",
+"v": "25 dB(NA) em todas as frequências examinadas.",
+"r": "Anexo II, item 5.1",
+"pag": 16
+},
+{
+"id": "nr07-c737713",
+"n": "NR-07",
+"f": "Por quanto tempo se oferece exame de controle ao ex-empregado exposto a asbesto?",
+"v": "No mínimo 30 anos após o término do contrato.",
+"r": "Anexo III, item 2.17",
+"pag": 22
+},
+{
+"id": "nr07-c1df7b5",
+"n": "NR-07",
+"f": "Quem indica e quem custeia o PCMSO?",
+"v": "O empregador, sem ônus para o empregado.",
+"r": "7.4.1",
+"pag": 3
+},
+{
+"id": "nr08-c754435",
+"n": "NR-08",
+"f": "Quem define o pé-direito dos locais de trabalho?",
+"v": "O código de obras local ou as posturas municipais, atendidas as normas técnicas oficiais.",
+"r": "8.3.1",
+"pag": 1
+},
+{
+"id": "nr08-cd0d87c",
+"n": "NR-08",
+"f": "O que os pisos dos locais de trabalho não podem apresentar?",
+"v": "Saliências nem depressões que prejudiquem a circulação ou a movimentação de materiais.",
+"r": "8.3.2.1",
+"pag": 1
+},
+{
+"id": "nr08-ce0773a",
+"n": "NR-08",
+"f": "Como devem ficar as aberturas nos pisos e paredes?",
+"v": "Protegidas, para impedir a queda de pessoas ou objetos.",
+"r": "8.3.2.2",
+"pag": 1
+},
+{
+"id": "nr08-cccc84f",
+"n": "NR-08",
+"f": "Onde devem ser usados materiais antiderrapantes?",
+"v": "Em pisos, escadas fixas, rampas, corredores e passagens com risco de escorregamento.",
+"r": "8.3.2.4",
+"pag": 1
+},
+{
+"id": "nr08-c75cb16",
+"n": "NR-08",
+"f": "Quais cargas pisos, escadas fixas e rampas devem suportar?",
+"v": "As permanentes e as móveis a que se destinam.",
+"r": "8.3.2.3",
+"pag": 1
+},
+{
+"id": "nr08-cc35012",
+"n": "NR-08",
+"f": "O que deve ter o andar acima do solo?",
+"v": "Proteção contra queda de pessoas ou objetos.",
+"r": "8.3.2.5",
+"pag": 2
+},
+{
+"id": "nr08-c510069",
+"n": "NR-08",
+"f": "O que a edificação deve evitar quanto ao sol?",
+"v": "Tanto a insolação excessiva quanto a falta de insolação.",
+"r": "8.3.3.4",
+"pag": 2
+},
+{
+"id": "nr09-c026ee3",
+"n": "NR-09",
+"f": "Quais agentes a NR-09 abrange?",
+"v": "Físicos, químicos e biológicos.",
+"r": "9.2.1",
+"pag": 2
+},
+{
+"id": "nr09-caec7da",
+"n": "NR-09",
+"f": "Qual o primeiro passo antes de avaliar a exposição quantitativamente?",
+"v": "Análise preliminar das atividades e dos dados já disponíveis.",
+"r": "9.4.1",
+"pag": 2
+},
+{
+"id": "nr09-c80de3d",
+"n": "NR-09",
+"f": "Qual o nível de ação para agentes químicos?",
+"v": "Metade do limite de tolerância.",
+"r": "9.6.1",
+"pag": 3
+},
+{
+"id": "nr09-c762ab8",
+"n": "NR-09",
+"f": "Qual o nível de ação para ruído?",
+"v": "Metade da dose.",
+"r": "9.6.1",
+"pag": 3
+},
+{
+"id": "nr09-cd65bcc",
+"n": "NR-09",
+"f": "Na falta de limite na NR-15, qual referência se usa?",
+"v": "Os limites da ACGIH.",
+"r": "9.6.1.1",
+"pag": 3
+},
+{
+"id": "nr09-c96a758",
+"n": "NR-09",
+"f": "O que é nível de ação?",
+"v": "O valor acima do qual devem ser adotadas ações de controle sistemático para reduzir a chance de ultrapassar o limite de exposição.",
+"r": "9.6.1.2",
+"pag": 3
+},
+{
+"id": "nr09-cb0bc9f",
+"n": "NR-09",
+"f": "Vibração em mãos e braços: nível de ação e limite?",
+"v": "aren de 2,5 m/s² e de 5 m/s².",
+"r": "Anexo I, itens 5.2.2 e 5.2.3",
+"pag": 5
+},
+{
+"id": "nr09-c012653",
+"n": "NR-09",
+"f": "Vibração de corpo inteiro: nível de ação?",
+"v": "aren de 0,5 m/s² ou VDVR de 9,1 m/s^1,75.",
+"r": "Anexo I, item 5.3.2",
+"pag": 6
+},
+{
+"id": "nr09-c49fa32",
+"n": "NR-09",
+"f": "Vibração de corpo inteiro: limite de exposição?",
+"v": "aren de 1,1 m/s² ou VDVR de 21,0 m/s^1,75.",
+"r": "Anexo I, item 5.3.3",
+"pag": 6
+},
+{
+"id": "nr09-c668731",
+"n": "NR-09",
+"f": "Qual norma orienta a avaliação quantitativa do calor?",
+"v": "A NHO 06 da Fundacentro.",
+"r": "Anexo III, item 3.3",
+"pag": 16
+},
+{
+"id": "nr09-ca9c8f0",
+"n": "NR-09",
+"f": "Onde as medidas de controle das exposições devem ser incorporadas?",
+"v": "Ao plano de ação do PGR.",
+"r": "9.5.3",
+"pag": 3
+},
+{
+"id": "nr10-c1433f5",
+"n": "NR-10",
+"f": "A partir de que carga instalada se exige o Prontuário de Instalações Elétricas?",
+"v": "Superior a 75 kW.",
+"r": "10.2.4",
+"pag": 1
+},
+{
+"id": "nr10-ca79c91",
+"n": "NR-10",
+"f": "O que toda empresa deve manter atualizado, mesmo com carga menor?",
+"v": "Os esquemas unifilares das instalações elétricas.",
+"r": "10.2.3",
+"pag": 1
+},
+{
+"id": "nr10-c607394",
+"n": "NR-10",
+"f": "Qual a medida de proteção coletiva prioritária em eletricidade?",
+"v": "A desenergização. Na impossibilidade, a tensão de segurança.",
+"r": "10.2.8.2",
+"pag": 2
+},
+{
+"id": "nr10-cfa8ea5",
+"n": "NR-10",
+"f": "Sequência da desenergização?",
+"v": "Seccionar; impedir a reenergização; constatar ausência de tensão; aterrar; proteger elementos energizados; sinalizar.",
+"r": "10.5.1",
+"pag": 5
+},
+{
+"id": "nr10-c1c5f00",
+"n": "NR-10",
+"f": "Primeiro e último passos da reenergização?",
+"v": "Primeiro, retirar ferramentas e equipamentos. Por último, destravar e religar o seccionamento.",
+"r": "10.5.2",
+"pag": 5
+},
+{
+"id": "nr10-c339af6",
+"n": "NR-10",
+"f": "A partir de que tensão só trabalhador que atenda ao item 10.8 pode intervir?",
+"v": "50 V ou mais em corrente alternada, ou acima de 120 V em corrente contínua.",
+"r": "10.6.1",
+"pag": 5
+},
+{
+"id": "nr10-c9aef88",
+"n": "NR-10",
+"f": "O que é alta tensão para a NR-10?",
+"v": "Acima de 1.000 V em corrente alternada ou 1.500 V em corrente contínua.",
+"r": "Glossário, item 1",
+"pag": 11
+},
+{
+"id": "nr10-c730cca",
+"n": "NR-10",
+"f": "Serviço energizado em alta tensão pode ser individual?",
+"v": "Não. Nem o executado no Sistema Elétrico de Potência.",
+"r": "10.7.3",
+"pag": 6
+},
+{
+"id": "nr10-cd68cda",
+"n": "NR-10",
+"f": "O que é trabalhador qualificado na NR-10?",
+"v": "Quem comprova conclusão de curso específico na área elétrica reconhecido pelo Sistema Oficial de Ensino.",
+"r": "10.8.1",
+"pag": 7
+},
+{
+"id": "nr10-c9a6553",
+"n": "NR-10",
+"f": "O que é profissional legalmente habilitado na NR-10?",
+"v": "O previamente qualificado e com registro no conselho de classe.",
+"r": "10.8.2",
+"pag": 7
+},
+{
+"id": "nr10-cffdf69",
+"n": "NR-10",
+"f": "A capacitação vale em outra empresa?",
+"v": "Não, só na empresa que capacitou.",
+"r": "10.8.3.1",
+"pag": 7
+},
+{
+"id": "nr10-c35fe4b",
+"n": "NR-10",
+"f": "O que torna um trabalhador autorizado na NR-10?",
+"v": "Ser qualificado, capacitado ou habilitado e ter anuência formal da empresa.",
+"r": "10.8.4",
+"pag": 7
+},
+{
+"id": "nr10-c31b001",
+"n": "NR-10",
+"f": "De quanto em quanto tempo é a reciclagem da NR-10?",
+"v": "A cada 2 anos (bienal).",
+"r": "10.8.8.2",
+"pag": 8
+},
+{
+"id": "nr10-c263439",
+"n": "NR-10",
+"f": "Afastamento de quanto tempo exige reciclagem na NR-10?",
+"v": "Superior a 3 meses.",
+"r": "10.8.8.2",
+"pag": 8
+},
+{
+"id": "nr10-cfa0468",
+"n": "NR-10",
+"f": "Carga horária mínima do curso básico e do complementar (SEP)?",
+"v": "40 horas cada um.",
+"r": "Anexo III",
+"pag": 16
+},
+{
+"id": "nr10-c2c80c7",
+"n": "NR-10",
+"f": "Pode usar adorno pessoal em instalações elétricas?",
+"v": "Não, nem em suas proximidades.",
+"r": "10.2.9.3",
+"pag": 3
+},
+{
+"id": "nr12-cf2cafa",
+"n": "NR-12",
+"f": "Ordem de prioridade das medidas de proteção em máquinas?",
+"v": "1º coletiva; 2º administrativa ou de organização do trabalho; 3º individual.",
+"r": "12.1.8",
+"pag": 3
+},
+{
+"id": "nr12-c1c6cf4",
+"n": "NR-12",
+"f": "O que é proteção fixa?",
+"v": "A mantida de forma permanente ou por fixação que só permite remoção com ferramentas.",
+"r": "12.5.4",
+"pag": 11
+},
+{
+"id": "nr12-c69c166",
+"n": "NR-12",
+"f": "O que é proteção móvel?",
+"v": "A que pode ser aberta sem o uso de ferramentas.",
+"r": "12.5.4",
+"pag": 11
+},
+{
+"id": "nr12-c733360",
+"n": "NR-12",
+"f": "Quando a proteção deve ser móvel?",
+"v": "Quando o acesso à zona de perigo for necessário mais de uma vez por turno.",
+"r": "12.5.6",
+"pag": 11
+},
+{
+"id": "nr12-c147319",
+"n": "NR-12",
+"f": "O botão de emergência pode servir para ligar ou parar a máquina na rotina?",
+"v": "Não pode ser usado como dispositivo de partida ou de acionamento.",
+"r": "12.6.1.1",
+"pag": 14
+},
+{
+"id": "nr12-cb54d8e",
+"n": "NR-12",
+"f": "Quais máquinas dispensam parada de emergência?",
+"v": "As autopropelidas e aquelas em que ela não reduz o risco.",
+"r": "12.6.1.2",
+"pag": 14
+},
+{
+"id": "nr12-cf061f9",
+"n": "NR-12",
+"f": "O que a parada de emergência exige para religar?",
+"v": "Rearme manual, só depois de corrigido o evento que a motivou.",
+"r": "12.6.8",
+"pag": 15
+},
+{
+"id": "nr12-ca57146",
+"n": "NR-12",
+"f": "O que a NR-12 proíbe nos circuitos elétricos das máquinas?",
+"v": "Chave geral como partida e parada, chave tipo faca e partes energizadas expostas.",
+"r": "12.3.8",
+"pag": 7
+},
+{
+"id": "nr12-caef004",
+"n": "NR-12",
+"f": "Tensão máxima da interface de operação em máquinas fabricadas a partir de 24/03/2012?",
+"v": "25 V em corrente alternada ou 60 V em corrente contínua.",
+"r": "12.4.13",
+"pag": 9
+},
+{
+"id": "nr12-c3083ac",
+"n": "NR-12",
+"f": "A máquina pode voltar a funcionar sozinha quando a energia retorna?",
+"v": "Não. Os comandos devem impedir o funcionamento automático ao energizar.",
+"r": "12.4.2",
+"pag": 7
+},
+{
+"id": "nr12-cca0893",
+"n": "NR-12",
+"f": "Transportador contínuo pode reverter o movimento para parar durante o processo?",
+"v": "Não, é proibido.",
+"r": "12.8.5",
+"pag": 17
+},
+{
+"id": "nr12-cddbc26",
+"n": "NR-12",
+"f": "Quem instala sistemas de segurança em máquinas?",
+"v": "Profissional habilitado, qualificado ou capacitado, quando autorizado pela empresa.",
+"r": "12.5.2.1",
+"pag": 11
+},
+{
+"id": "nr12-ca51f19",
+"n": "NR-12",
+"f": "A placa de advertência pode trazer só a palavra \"perigo\"?",
+"v": "Não. Deve indicar claramente o risco e a parte da máquina.",
+"r": "12.12.4.1",
+"pag": 22
+},
+{
+"id": "nr12-c79fa4e",
+"n": "NR-12",
+"f": "Qual a carga horária da capacitação na NR-12?",
+"v": "A definida pelo empregador, que garanta trabalho seguro.",
+"r": "12.16.3",
+"pag": 26
+},
+{
+"id": "nr12-cc5331e",
+"n": "NR-12",
+"f": "Quando se faz a reciclagem na NR-12?",
+"v": "Quando houver mudança significativa em instalações, operação, métodos ou organização que traga novos riscos.",
+"r": "12.16.8",
+"pag": 27
+},
+{
+"id": "nr12-cd06656",
+"n": "NR-12",
+"f": "O que o operador de máquina autopropelida deve portar?",
+"v": "Cartão de identificação com nome, função e fotografia.",
+"r": "12.16.10",
+"pag": 27
+},
+{
+"id": "nr12-cd3c7dd",
+"n": "NR-12",
+"f": "Itens de segurança podem ser vendidos como opcionais?",
+"v": "Não. São partes integrantes da máquina.",
+"r": "12.5.16",
+"pag": 13
+},
+{
+"id": "nr13-cb92166",
+"n": "NR-13",
+"f": "Quais as categorias de caldeiras pela pressão de operação?",
+"v": "A: 1.960 kPa ou mais. B: acima de 60 kPa e abaixo de 1.960 kPa.",
+"r": "13.4.1.1",
+"pag": 6
+},
+{
+"id": "nr13-c3241b2",
+"n": "NR-13",
+"f": "Prazo máximo da inspeção periódica de caldeiras A e B?",
+"v": "12 meses.",
+"r": "13.4.4.4",
+"pag": 10
+},
+{
+"id": "nr13-c22b648",
+"n": "NR-13",
+"f": "Prazo da inspeção da caldeira de recuperação de álcalis?",
+"v": "18 meses, em qualquer categoria.",
+"r": "13.4.4.4",
+"pag": 10
+},
+{
+"id": "nr13-cb8a7a6",
+"n": "NR-13",
+"f": "Quando a caldeira categoria A pode ter inspeção em 24 meses?",
+"v": "Se aos 12 meses forem testadas as pressões de abertura das válvulas de segurança.",
+"r": "13.4.4.4",
+"pag": 10
+},
+{
+"id": "nr13-c262aa1",
+"n": "NR-13",
+"f": "Com SPIE, qual o prazo da inspeção de caldeiras B e A?",
+"v": "B: 24 meses. A: 30 meses.",
+"r": "13.4.4.5",
+"pag": 10
+},
+{
+"id": "nr13-cfc4585",
+"n": "NR-13",
+"f": "Com quantos anos de uso a caldeira passa por avaliação de integridade?",
+"v": "Ao completar 25 anos, na inspeção seguinte.",
+"r": "13.4.4.6",
+"pag": 10
+},
+{
+"id": "nr13-c212988",
+"n": "NR-13",
+"f": "Caldeira parada por quanto tempo exige inspeção extraordinária?",
+"v": "Mais de 6 meses.",
+"r": "13.4.4.10",
+"pag": 11
+},
+{
+"id": "nr13-c50b448",
+"n": "NR-13",
+"f": "Vaso de pressão parado por quanto tempo exige inspeção extraordinária?",
+"v": "Mais de 12 meses.",
+"r": "13.5.4.10",
+"pag": 18
+},
+{
+"id": "nr13-c4bb5fb",
+"n": "NR-13",
+"f": "Prazo para elaborar o relatório de inspeção de segurança?",
+"v": "60 dias, ou 90 dias em parada geral de manutenção.",
+"r": "13.3.8",
+"pag": 5
+},
+{
+"id": "nr13-cae3432",
+"n": "NR-13",
+"f": "Prazo para comunicar acidente grave com equipamento da NR-13?",
+"v": "Até o segundo dia útil após a ocorrência.",
+"r": "13.3.11.1",
+"pag": 5
+},
+{
+"id": "nr13-cfce5d0",
+"n": "NR-13",
+"f": "Atraso na inspeção periódica de caldeira é o quê?",
+"v": "Condição de grave e iminente risco.",
+"r": "13.3.1",
+"pag": 3
+},
+{
+"id": "nr13-ca7b2bc",
+"n": "NR-13",
+"f": "Quem pode ser PLH na NR-13?",
+"v": "Quem tem competência legal para exercer a profissão de engenheiro nessas atividades.",
+"r": "13.3.2",
+"pag": 3
+},
+{
+"id": "nr13-c7ed110",
+"n": "NR-13",
+"f": "Vaso categoria I sem SPIE: prazos de exame externo e interno?",
+"v": "1 ano e 3 anos.",
+"r": "13.5.4.5",
+"pag": 17
+},
+{
+"id": "nr13-c2941e7",
+"n": "NR-13",
+"f": "Distância mínima da caldeira em ambiente aberto até outras instalações?",
+"v": "3 metros.",
+"r": "13.4.2.3",
+"pag": 8
+},
+{
+"id": "nr13-cc5ec5c",
+"n": "NR-13",
+"f": "Quantas saídas a área de caldeiras em ambiente aberto deve ter?",
+"v": "Pelo menos 2, em direções distintas.",
+"r": "13.4.2.3",
+"pag": 8
+},
+{
+"id": "nr15-cf5c0c9",
+"n": "NR-15",
+"f": "Quais os percentuais do adicional de insalubridade?",
+"v": "40% grau máximo, 20% grau médio e 10% grau mínimo.",
+"r": "15.2",
+"pag": 1
+},
+{
+"id": "nr15-cd0ad01",
+"n": "NR-15",
+"f": "Sobre que base a NR-15 calcula o adicional de insalubridade?",
+"v": "Sobre o salário mínimo da região.",
+"r": "15.2",
+"pag": 1
+},
+{
+"id": "nr15-c1cff9a",
+"n": "NR-15",
+"f": "Dois fatores de insalubridade ao mesmo tempo: quanto se recebe?",
+"v": "Só o adicional do grau mais elevado. É vedado acumular.",
+"r": "15.3",
+"pag": 2
+},
+{
+"id": "nr15-c72669a",
+"n": "NR-15",
+"f": "O que acontece com o adicional quando a insalubridade é eliminada ou neutralizada?",
+"v": "Cessa o pagamento.",
+"r": "15.4",
+"pag": 2
+},
+{
+"id": "nr15-c9c00b0",
+"n": "NR-15",
+"f": "Limite de tolerância para ruído contínuo em 8 horas?",
+"v": "85 dB(A).",
+"r": "Anexo 1",
+"pag": 2
+},
+{
+"id": "nr15-c142ea4",
+"n": "NR-15",
+"f": "Pelo Anexo 1, quantos dB(A) a mais reduzem pela metade o tempo de exposição ao ruído?",
+"v": "5 dB(A). Exemplo: 85 dB(A) por 8 h e 90 dB(A) por 4 h.",
+"r": "Anexo 1",
+"pag": 2
+},
+{
+"id": "nr15-c5984a3",
+"n": "NR-15",
+"f": "Acima de quantos dB(A) ninguém pode ficar sem proteção adequada?",
+"v": "115 dB(A).",
+"r": "Anexo 1, item 5",
+"pag": 2
+},
+{
+"id": "nr15-caf93d6",
+"n": "NR-15",
+"f": "Limite de tolerância para ruído de impacto?",
+"v": "130 dB (linear) ou 120 dB(C) em resposta rápida (FAST).",
+"r": "Anexo 2",
+"pag": 4
+},
+{
+"id": "nr15-c8269f8",
+"n": "NR-15",
+"f": "Ruído de impacto que gera risco grave e iminente sem proteção?",
+"v": "Acima de 140 dB (linear) ou de 130 dB(C) em FAST.",
+"r": "Anexo 2",
+"pag": 4
+},
+{
+"id": "nr15-c1e3bd8",
+"n": "NR-15",
+"f": "Em que circuitos se mede o ruído contínuo na NR-15?",
+"v": "Compensação \"A\" e resposta lenta (SLOW).",
+"r": "Anexo 1, item 2",
+"pag": 2
+},
+{
+"id": "nr15-cb42458",
+"n": "NR-15",
+"f": "Trabalho sob ar comprimido e mergulho: qual o grau de insalubridade?",
+"v": "Grau máximo.",
+"r": "Anexo 6, itens 1.3.19 e 2.14.2",
+"pag": 13
+},
+{
+"id": "nr15-c994eae",
+"n": "NR-15",
+"f": "Frio e umidade geram insalubridade com base em quê?",
+"v": "Laudo de inspeção no local de trabalho.",
+"r": "Anexos 9 e 10",
+"pag": 81
+},
+{
+"id": "nr15-c392ee2",
+"n": "NR-15",
+"f": "Asfixiante simples: concentração mínima de oxigênio no ambiente?",
+"v": "18% em volume.",
+"r": "Anexo 11, item 3",
+"pag": 81
+},
+{
+"id": "nr15-c4fc1a2",
+"n": "NR-15",
+"f": "Coleta de lixo urbano e trabalho em esgotos: qual o grau de insalubridade?",
+"v": "Grau máximo (agentes biológicos).",
+"r": "Anexo 14",
+"pag": 110
+},
+{
+"id": "nr16-cb40d5d",
+"n": "NR-16",
+"f": "Qual o percentual do adicional de periculosidade?",
+"v": "30% sobre o salário, sem gratificações, prêmios ou participação nos lucros.",
+"r": "16.2",
+"pag": 1
+},
+{
+"id": "nr16-c58609a",
+"n": "NR-16",
+"f": "Dá para receber insalubridade e periculosidade juntas?",
+"v": "A norma prevê a opção pelo adicional de insalubridade que for devido.",
+"r": "16.2.1",
+"pag": 1
+},
+{
+"id": "nr16-c779d80",
+"n": "NR-16",
+"f": "Quem elabora o laudo de periculosidade?",
+"v": "Médico do Trabalho ou Engenheiro de Segurança do Trabalho.",
+"r": "16.3",
+"pag": 1
+},
+{
+"id": "nr16-cabbd19",
+"n": "NR-16",
+"f": "De quem é a responsabilidade de caracterizar a periculosidade?",
+"v": "Do empregador, mediante laudo técnico.",
+"r": "16.3",
+"pag": 1
+},
+{
+"id": "nr16-ccbcd6d",
+"n": "NR-16",
+"f": "Até que quantidade o transporte de inflamáveis não gera periculosidade?",
+"v": "200 litros de líquidos ou 135 quilos de gasosos liquefeitos.",
+"r": "16.6",
+"pag": 2
+},
+{
+"id": "nr16-c88a4de",
+"n": "NR-16",
+"f": "O combustível do tanque de consumo próprio do veículo conta para a periculosidade?",
+"v": "Não.",
+"r": "16.6.1",
+"pag": 2
+},
+{
+"id": "nr16-c68f867",
+"n": "NR-16",
+"f": "Ponto de fulgor do líquido combustível na NR-16?",
+"v": "Maior que 60 °C e até 93 °C.",
+"r": "16.7",
+"pag": 2
+},
+{
+"id": "nr16-cb3fe48",
+"n": "NR-16",
+"f": "Quem delimita as áreas de risco?",
+"v": "O empregador é o responsável.",
+"r": "16.8",
+"pag": 2
+},
+{
+"id": "nr16-c04c018",
+"n": "NR-16",
+"f": "Ir de casa ao trabalho de moto gera periculosidade?",
+"v": "Não, se o uso for só nesse percurso.",
+"r": "Anexo V, item 3.2",
+"pag": 16
+},
+{
+"id": "nr16-cbf8e78",
+"n": "NR-16",
+"f": "Quando o trabalho com motocicleta é perigoso?",
+"v": "Quando o deslocamento é em via aberta à circulação pública.",
+"r": "Anexo V, item 3.1",
+"pag": 16
+},
+{
+"id": "nr17-cb9f259",
+"n": "NR-17",
+"f": "O que é obrigatório primeiro: avaliação ergonômica preliminar ou AET?",
+"v": "A avaliação preliminar. A AET só nas hipóteses previstas na norma.",
+"r": "17.3.1",
+"pag": 2
+},
+{
+"id": "nr17-c891cd1",
+"n": "NR-17",
+"f": "Quando a AET é exigida?",
+"v": "Avaliação mais aprofundada; ações inadequadas ou insuficientes; sugestão do PCMSO; causa apontada na análise de acidentes e doenças.",
+"r": "17.3.2",
+"pag": 2
+},
+{
+"id": "nr17-c34d2a4",
+"n": "NR-17",
+"f": "Quem está dispensado de elaborar a AET?",
+"v": "MEI e as ME e EPP de graus de risco 1 e 2, atendidos os demais requisitos.",
+"r": "17.3.4",
+"pag": 2
+},
+{
+"id": "nr17-c872557",
+"n": "NR-17",
+"f": "Por quanto tempo se guarda o relatório da AET?",
+"v": "20 anos.",
+"r": "17.3.7",
+"pag": 3
+},
+{
+"id": "nr17-c266f55",
+"n": "NR-17",
+"f": "Faixa de temperatura para conforto térmico em ambiente climatizado?",
+"v": "Entre 18 e 25 °C.",
+"r": "17.8.4.2",
+"pag": 8
+},
+{
+"id": "nr17-c4eb467",
+"n": "NR-17",
+"f": "Nível de ruído de fundo aceitável para conforto acústico?",
+"v": "Até 65 dB(A), nos casos sem norma específica.",
+"r": "17.8.4.1.2",
+"pag": 8
+},
+{
+"id": "nr17-ca1c5c5",
+"n": "NR-17",
+"f": "Intervalo máximo para alternar atividades ou dar pausa no transporte manual de cargas?",
+"v": "Períodos não superiores a 2 horas.",
+"r": "17.5.4",
+"pag": 5
+},
+{
+"id": "nr17-cfc3f7b",
+"n": "NR-17",
+"f": "Qual a forma da borda frontal do assento?",
+"v": "Arredondada.",
+"r": "17.6.6",
+"pag": 6
+},
+{
+"id": "nr17-c6ac651",
+"n": "NR-17",
+"f": "O que o encosto do assento deve proteger?",
+"v": "A região lombar.",
+"r": "17.6.6",
+"pag": 6
+},
+{
+"id": "nr17-cd4cc33",
+"n": "NR-17",
+"f": "Jornada máxima em teleatendimento?",
+"v": "6 horas diárias e 30 semanais, incluídas as pausas.",
+"r": "Anexo II, item 6.3",
+"pag": 17
+},
+{
+"id": "nr17-c74eaf7",
+"n": "NR-17",
+"f": "Como são as pausas no teleatendimento?",
+"v": "2 períodos de 10 minutos contínuos, fora do posto de trabalho.",
+"r": "Anexo II, item 6.4.1",
+"pag": 17
+},
+{
+"id": "nr17-c96636a",
+"n": "NR-17",
+"f": "Intervalo de repouso e alimentação no teleatendimento?",
+"v": "20 minutos.",
+"r": "Anexo II, item 6.4.2",
+"pag": 17
+},
+{
+"id": "nr17-c50f895",
+"n": "NR-17",
+"f": "O operador de caixa pode ser premiado pelo número de mercadorias passadas?",
+"v": "Não, é vedado.",
+"r": "Anexo I, item 5.3",
+"pag": 11
+},
+{
+"id": "nr17-c640465",
+"n": "NR-17",
+"f": "Pode-se exigir do operador de checkout tarefa de segurança patrimonial?",
+"v": "Não, é vedado.",
+"r": "Anexo I, item 5.4",
+"pag": 11
+},
+{
+"id": "nr18-cddbc19",
+"n": "NR-18",
+"f": "Quem elabora o PGR do canteiro de obras?",
+"v": "Profissional legalmente habilitado em segurança do trabalho.",
+"r": "18.4.2",
+"pag": 2
+},
+{
+"id": "nr18-c5afac3",
+"n": "NR-18",
+"f": "Quando um profissional qualificado pode elaborar o PGR da obra?",
+"v": "Canteiro com até 7 m de altura e no máximo 10 trabalhadores.",
+"r": "18.4.2.1",
+"pag": 2
+},
+{
+"id": "nr18-c66bc30",
+"n": "NR-18",
+"f": "Proporção de instalação sanitária no canteiro?",
+"v": "1 conjunto para cada 20 trabalhadores ou fração.",
+"r": "18.5.3",
+"pag": 4
+},
+{
+"id": "nr18-cf651a0",
+"n": "NR-18",
+"f": "Distância máxima do posto de trabalho à instalação sanitária no canteiro?",
+"v": "150 m.",
+"r": "18.5.5",
+"pag": 4
+},
+{
+"id": "nr18-cbff392",
+"n": "NR-18",
+"f": "Proporção de bebedouro no canteiro?",
+"v": "1 para cada 25 trabalhadores ou fração.",
+"r": "18.5.6",
+"pag": 4
+},
+{
+"id": "nr18-cb1d863",
+"n": "NR-18",
+"f": "Distância máxima até a água potável no canteiro?",
+"v": "100 m na horizontal e 15 m na vertical.",
+"r": "18.5.6.1",
+"pag": 4
+},
+{
+"id": "nr18-ca0933e",
+"n": "NR-18",
+"f": "Escavação acima de que profundidade precisa de proteção?",
+"v": "Superior a 1,25 m.",
+"r": "18.7.2.8",
+"pag": 8
+},
+{
+"id": "nr18-ca58718",
+"n": "NR-18",
+"f": "Faixa livre de cargas na borda da escavação?",
+"v": "No mínimo 1 m.",
+"r": "18.7.2.7",
+"pag": 8
+},
+{
+"id": "nr18-cca585b",
+"n": "NR-18",
+"f": "Profundidade máxima do tubulão escavado manualmente?",
+"v": "15 m.",
+"r": "18.7.2.16",
+"pag": 9
+},
+{
+"id": "nr18-c79433e",
+"n": "NR-18",
+"f": "É permitido tubulão de ar comprimido na construção?",
+"v": "Não, é proibido.",
+"r": "18.7.2.23",
+"pag": 10
+},
+{
+"id": "nr18-c015f77",
+"n": "NR-18",
+"f": "A partir de que desnível se exige escada ou rampa?",
+"v": "Superior a 0,4 m.",
+"r": "18.8.1",
+"pag": 15
+},
+{
+"id": "nr18-c2ec1b5",
+"n": "NR-18",
+"f": "Escada fixa vertical acima de que altura exige SPIQ?",
+"v": "Superior a 2 m.",
+"r": "18.8.6.3",
+"pag": 17
+},
+{
+"id": "nr18-ca2b200",
+"n": "NR-18",
+"f": "Escada de mão: extensão máxima e quanto ultrapassa o piso superior?",
+"v": "7 m de extensão e pelo menos 1 m acima do piso.",
+"r": "18.8.6.13",
+"pag": 18
+},
+{
+"id": "nr18-cc7e363",
+"n": "NR-18",
+"f": "Alturas do guarda-corpo na construção?",
+"v": "Travessão superior 1,2 m; intermediário 0,7 m; rodapé 0,15 m.",
+"r": "18.9.4.2",
+"pag": 19
+},
+{
+"id": "nr18-cbc24a2",
+"n": "NR-18",
+"f": "Quando começa a proteção na periferia da edificação?",
+"v": "A partir dos serviços necessários à concretagem da primeira laje.",
+"r": "18.9.4",
+"pag": 19
+},
+{
+"id": "nr21-ce2a931",
+"n": "NR-21",
+"f": "O que é obrigatório no trabalho a céu aberto?",
+"v": "Abrigos, ainda que rústicos, contra intempéries.",
+"r": "21.1",
+"pag": 1
+},
+{
+"id": "nr21-ce4a23d",
+"n": "NR-21",
+"f": "Contra o que a NR-21 exige medidas especiais?",
+"v": "Insolação excessiva, calor, frio, umidade e ventos inconvenientes.",
+"r": "21.2",
+"pag": 1
+},
+{
+"id": "nr21-c513075",
+"n": "NR-21",
+"f": "Que medida é imperativa em regiões pantanosas ou alagadiças?",
+"v": "Profilaxia de endemias.",
+"r": "21.4",
+"pag": 1
+},
+{
+"id": "nr21-c2b9ae1",
+"n": "NR-21",
+"f": "A NR-21 permite moradia coletiva da família?",
+"v": "Não, em qualquer hipótese.",
+"r": "21.6.1",
+"pag": 1
+},
+{
+"id": "nr21-ce3be7e",
+"n": "NR-21",
+"f": "Distância mínima da fossa negra até o poço e até a casa?",
+"v": "15 m do poço e 10 m da casa.",
+"r": "21.13",
+"pag": 2
+},
+{
+"id": "nr21-c0dcd02",
+"n": "NR-21",
+"f": "Cômodos mínimos da moradia na NR-21?",
+"v": "Um dormitório, uma cozinha e um compartimento sanitário.",
+"r": "21.12",
+"pag": 2
+},
+{
+"id": "nr24-c3d4ab4",
+"n": "NR-24",
+"f": "Proporção de instalação sanitária na NR-24?",
+"v": "1 para cada 20 trabalhadores ou fração, separadas por sexo.",
+"r": "24.2.2",
+"pag": 2
+},
+{
+"id": "nr24-ce88c90",
+"n": "NR-24",
+"f": "Quando pode haver só um sanitário de uso comum entre os sexos?",
+"v": "Estabelecimento comercial, administrativo ou similar com até 10 trabalhadores, garantida a privacidade.",
+"r": "24.2.2.2",
+"pag": 2
+},
+{
+"id": "nr24-c13360b",
+"n": "NR-24",
+"f": "Proporção de lavatório com material infectante ou substância tóxica?",
+"v": "1 para cada 10 trabalhadores.",
+"r": "24.2.2.1",
+"pag": 2
+},
+{
+"id": "nr24-c904fc0",
+"n": "NR-24",
+"f": "Proporção de chuveiros na NR-24?",
+"v": "1 para 10 com material infectante ou substâncias tóxicas; 1 para 20 com poeira que impregne a pele e a roupa.",
+"r": "24.3.5",
+"pag": 5
+},
+{
+"id": "nr24-c738ada",
+"n": "NR-24",
+"f": "Até quantos trabalhadores o local de refeição pode ser apenas adaptado?",
+"v": "Até 30.",
+"r": "24.5.2",
+"pag": 7
+},
+{
+"id": "nr24-cef1d14",
+"n": "NR-24",
+"f": "Mais de 30 trabalhadores: onde fica o local de refeições?",
+"v": "Em local destinado a esse fim e fora da área de trabalho.",
+"r": "24.5.3",
+"pag": 7
+},
+{
+"id": "nr24-cd45109",
+"n": "NR-24",
+"f": "Capacidade máxima do quarto de dormitório?",
+"v": "8 trabalhadores.",
+"r": "24.7.3",
+"pag": 9
+},
+{
+"id": "nr24-c6a3374",
+"n": "NR-24",
+"f": "Quantas camas podem ficar na mesma vertical?",
+"v": "No máximo 2. São vedadas 3 ou mais.",
+"r": "24.7.3",
+"pag": 9
+},
+{
+"id": "nr24-c5c2e50",
+"n": "NR-24",
+"f": "Área mínima por cama no dormitório?",
+"v": "3,00 m² por cama simples e 4,50 m² por beliche.",
+"r": "24.7.3",
+"pag": 9
+},
+{
+"id": "nr24-cc2969d",
+"n": "NR-24",
+"f": "Distância máxima entre dormitório e instalação sanitária externa?",
+"v": "50 m.",
+"r": "24.7.2.1",
+"pag": 9
+},
+{
+"id": "nr24-c66f496",
+"n": "NR-24",
+"f": "Proporção de bebedouros na NR-24?",
+"v": "1 para cada 50 trabalhadores ou fração.",
+"r": "24.9.1.1",
+"pag": 11
+},
+{
+"id": "nr24-c2a4e1f",
+"n": "NR-24",
+"f": "Pé-direito mínimo na falta de código de obras?",
+"v": "2,50 m, ou 3,00 m em quarto com beliche.",
+"r": "24.9.7.1",
+"pag": 12
+},
+{
+"id": "nr26-c8ad02f",
+"n": "NR-26",
+"f": "Como deve ser o uso de cores na sinalização?",
+"v": "O mais reduzido possível, para não causar distração, confusão e fadiga.",
+"r": "26.3.4",
+"pag": 1
+},
+{
+"id": "nr26-cc1a52c",
+"n": "NR-26",
+"f": "O uso de cores dispensa outras formas de prevenção?",
+"v": "Não.",
+"r": "26.3.3",
+"pag": 1
+},
+{
+"id": "nr26-c2a21d3",
+"n": "NR-26",
+"f": "Segundo qual sistema se classifica o produto químico?",
+"v": "GHS, o sistema globalmente harmonizado.",
+"r": "26.4.1.1",
+"pag": 1
+},
+{
+"id": "nr26-ceb03b1",
+"n": "NR-26",
+"f": "Elementos da rotulagem preventiva do produto perigoso?",
+"v": "Identificação e composição, pictograma, palavra de advertência, frases de perigo, frases de precaução e informações suplementares.",
+"r": "26.4.2.2",
+"pag": 2
+},
+{
+"id": "nr26-cd3f4f9",
+"n": "NR-26",
+"f": "Quem elabora a ficha com dados de segurança?",
+"v": "O fabricante ou, na importação, o fornecedor no mercado nacional.",
+"r": "26.4.3.1",
+"pag": 2
+},
+{
+"id": "nr26-c70f32c",
+"n": "NR-26",
+"f": "Produto não perigoso pelo GHS tem rótulo preventivo?",
+"v": "Sim, simplificado.",
+"r": "26.4.2.3",
+"pag": 2
+},
+{
+"id": "nr26-cffcfbf",
+"n": "NR-26",
+"f": "Sem lista nacional de classificação harmonizada, qual se usa?",
+"v": "Pode ser utilizada lista internacional.",
+"r": "26.4.1.1.1.1",
+"pag": 2
+},
+{
+"id": "nr26-ca27481",
+"n": "NR-26",
+"f": "Sobre o que os trabalhadores devem ser treinados na NR-26?",
+"v": "Rotulagem, ficha com dados de segurança, perigos, riscos, uso seguro e emergências.",
+"r": "26.5.2",
+"pag": 3
+},
+{
+"id": "nr32-c38e85d",
+"n": "NR-32",
+"f": "O que a NR-32 considera serviço de saúde?",
+"v": "Qualquer edificação de assistência à saúde da população e todas as ações de saúde, em qualquer nível de complexidade.",
+"r": "32.1.2",
+"pag": 1
+},
+{
+"id": "nr32-c81ff7e",
+"n": "NR-32",
+"f": "Quem descarta o perfurocortante?",
+"v": "O próprio trabalhador que o utilizou.",
+"r": "32.2.4.14",
+"pag": 5
+},
+{
+"id": "nr32-c58019d",
+"n": "NR-32",
+"f": "É permitido reencapar agulha?",
+"v": "Não. São vedados o reencape e a desconexão manual.",
+"r": "32.2.4.15",
+"pag": 5
+},
+{
+"id": "nr32-c3e54e3",
+"n": "NR-32",
+"f": "Limite de enchimento do coletor de perfurocortante?",
+"v": "5 cm abaixo do bocal.",
+"r": "32.5.3.2",
+"pag": 19
+},
+{
+"id": "nr32-c2b27cf",
+"n": "NR-32",
+"f": "Quais vacinas são citadas na NR-32 como gratuitas?",
+"v": "Tétano, difteria, hepatite B e as estabelecidas no PCMSO.",
+"r": "32.2.4.17.1",
+"pag": 5
+},
+{
+"id": "nr32-c62752a",
+"n": "NR-32",
+"f": "Luvas dispensam lavar as mãos?",
+"v": "Não. Lavar, no mínimo, antes e depois do uso.",
+"r": "32.2.4.3.2",
+"pag": 3
+},
+{
+"id": "nr32-c940eef",
+"n": "NR-32",
+"f": "Trabalhador com ferida no braço pode iniciar a atividade?",
+"v": "Só após avaliação médica com documento de liberação.",
+"r": "32.2.4.4",
+"pag": 3
+},
+{
+"id": "nr32-cd87c0d",
+"n": "NR-32",
+"f": "O que é vedado no posto de trabalho com risco biológico?",
+"v": "Fumar, usar adornos, manusear lentes de contato, comer, beber e usar calçado aberto.",
+"r": "32.2.4.5",
+"pag": 3
+},
+{
+"id": "nr32-cebe7d3",
+"n": "NR-32",
+"f": "O trabalhador pode sair do serviço com a vestimenta de trabalho?",
+"v": "Não, nem com os EPI utilizados.",
+"r": "32.2.4.6.2",
+"pag": 3
+},
+{
+"id": "nr32-c89f20e",
+"n": "NR-32",
+"f": "Distância entre cilindros de gases inflamáveis e oxidantes?",
+"v": "No mínimo 8 metros, ou barreira vedada e resistente ao fogo.",
+"r": "32.3.8.3",
+"pag": 8
+},
+{
+"id": "nr32-cfd3c96",
+"n": "NR-32",
+"f": "Gestante e radiação ionizante: o que fazer?",
+"v": "Afastar assim que a gravidez for confirmada e remanejar para atividade compatível.",
+"r": "32.4.4",
+"pag": 12
+},
+{
+"id": "nr32-c230856",
+"n": "NR-32",
+"f": "Prazo para enviar o dosímetro para leitura após exposição acidental?",
+"v": "No máximo 24 horas.",
+"r": "32.4.5.3",
+"pag": 12
+},
+{
+"id": "nr32-c9844ba",
+"n": "NR-32",
+"f": "Periodicidade da dosimetria individual?",
+"v": "Mensal.",
+"r": "32.4.5.2",
+"pag": 12
+},
+{
+"id": "nr32-cdcf435",
+"n": "NR-32",
+"f": "Por quanto tempo se guarda o registro individual de quem atua com radiação?",
+"v": "30 anos após o término da ocupação.",
+"r": "32.4.7",
+"pag": 13
+},
+{
+"id": "nr32-ca70e9a",
+"n": "NR-32",
+"f": "Gestante ou nutriz pode manipular quimioterápico antineoplásico?",
+"v": "Não, deve ser afastada dessas atividades.",
+"r": "32.3.9.4.6",
+"pag": 10
+},
+{
+"id": "nr32-cde811b",
+"n": "NR-32",
+"f": "Onde se faz a segregação dos resíduos?",
+"v": "No local onde são gerados.",
+"r": "32.5.3",
+"pag": 18
+},
+{
+"id": "nr35-c9b6a30",
+"n": "NR-35",
+"f": "A partir de que altura se aplica a NR-35?",
+"v": "Diferença de nível acima de 2,0 m, com risco de queda.",
+"r": "35.2.1",
+"pag": 1
+},
+{
+"id": "nr35-c495ed0",
+"n": "NR-35",
+"f": "Carga horária mínima do treinamento inicial da NR-35?",
+"v": "8 horas, antes de iniciar a atividade.",
+"r": "35.4.2.1",
+"pag": 2
+},
+{
+"id": "nr35-ccec9d3",
+"n": "NR-35",
+"f": "Periodicidade e carga do treinamento periódico da NR-35?",
+"v": "A cada 2 anos, com no mínimo 8 horas.",
+"r": "35.4.2.2",
+"pag": 3
+},
+{
+"id": "nr35-c0f725e",
+"n": "NR-35",
+"f": "O treinamento da NR-35 pode ser a distância?",
+"v": "Não, deve ser presencial.",
+"r": "35.4.5",
+"pag": 3
+},
+{
+"id": "nr35-cc410f2",
+"n": "NR-35",
+"f": "Hierarquia no planejamento do trabalho em altura?",
+"v": "1º evitar o trabalho em altura; 2º eliminar o risco de queda; 3º minimizar as consequências da queda.",
+"r": "35.5.2",
+"pag": 3
+},
+{
+"id": "nr35-ccaeea1",
+"n": "NR-35",
+"f": "Quando se exige Permissão de Trabalho em altura?",
+"v": "Nas atividades não rotineiras.",
+"r": "35.5.7",
+"pag": 4
+},
+{
+"id": "nr35-cae6b78",
+"n": "NR-35",
+"f": "Validade da Permissão de Trabalho em altura?",
+"v": "A duração da atividade, restrita ao turno ou jornada, podendo ser revalidada.",
+"r": "35.5.8.2",
+"pag": 5
+},
+{
+"id": "nr35-c87f1d5",
+"n": "NR-35",
+"f": "Todo trabalho em altura precisa de Análise de Risco?",
+"v": "Sim. Na atividade rotineira, ela pode estar no procedimento operacional.",
+"r": "35.5.5",
+"pag": 4
+},
+{
+"id": "nr35-cf7d538",
+"n": "NR-35",
+"f": "Onde consta a aptidão para trabalho em altura?",
+"v": "No atestado de saúde ocupacional (ASO).",
+"r": "35.4.4.1",
+"pag": 3
+},
+{
+"id": "nr35-cf98998",
+"n": "NR-35",
+"f": "Força de impacto máxima transmitida ao trabalhador na queda?",
+"v": "6 kN.",
+"r": "35.6.7",
+"pag": 6
+},
+{
+"id": "nr35-ce33b8b",
+"n": "NR-35",
+"f": "Qual cinturão se usa na retenção de queda?",
+"v": "O cinturão de segurança tipo paraquedista.",
+"r": "35.6.9",
+"pag": 6
+},
+{
+"id": "nr35-ce99b7e",
+"n": "NR-35",
+"f": "O talabarte de retenção de queda deve ter o quê?",
+"v": "Absorvedor de energia integrado.",
+"r": "35.6.9.1.1",
+"pag": 6
+},
+{
+"id": "nr35-c520c62",
+"n": "NR-35",
+"f": "Quando se faz a inspeção rotineira do SPIQ?",
+"v": "Antes do início dos trabalhos.",
+"r": "35.6.6.2",
+"pag": 6
+},
+{
+"id": "nr35-c15661b",
+"n": "NR-35",
+"f": "Intervalo máximo da inspeção periódica do SPIQ?",
+"v": "12 meses.",
+"r": "35.6.6.3",
+"pag": 6
+},
+{
+"id": "nr35-ce9450f",
+"n": "NR-35",
+"f": "Quem projeta o sistema de proteção coletiva contra quedas?",
+"v": "Profissional legalmente habilitado.",
+"r": "35.6.3.1",
+"pag": 5
+},
+{
+"id": "nr35-cf96b6d",
+"n": "NR-35",
+"f": "Por quanto tempo se arquiva a documentação da NR-35?",
+"v": "No mínimo 5 anos.",
+"r": "35.3.1",
+"pag": 1
+},
+{
+"id": "nr38-ce0e121",
+"n": "NR-38",
+"f": "Contra quais doenças, principalmente, o PCMSO da limpeza urbana prevê vacina?",
+"v": "Tétano e hepatite B.",
+"r": "38.4.1",
+"pag": 3
+},
+{
+"id": "nr38-c6865d4",
+"n": "NR-38",
+"f": "O coletor pode ficar na plataforma durante a marcha à ré?",
+"v": "Não, é vedado.",
+"r": "38.6.2.2",
+"pag": 5
+},
+{
+"id": "nr38-c4bf7d2",
+"n": "NR-38",
+"f": "O coletor pode ir na parte externa do caminhão da empresa até a área de coleta?",
+"v": "Não, é vedado.",
+"r": "38.6.1",
+"pag": 5
+},
+{
+"id": "nr38-cc7daf8",
+"n": "NR-38",
+"f": "Quantas vestimentas gratuitas o trabalhador recebe no início?",
+"v": "No mínimo 2.",
+"r": "38.10.5",
+"pag": 11
+},
+{
+"id": "nr38-c841c3f",
+"n": "NR-38",
+"f": "De quanto em quanto tempo se troca a vestimenta de trabalho?",
+"v": "A cada 6 meses, ou imediatamente se danificada ou extraviada.",
+"r": "38.10.5.1",
+"pag": 11
+},
+{
+"id": "nr38-ca36781",
+"n": "NR-38",
+"f": "Por quantos dias o novato trabalha com colega experiente?",
+"v": "Nos primeiros 10 dias.",
+"r": "38.9.8",
+"pag": 10
+},
+{
+"id": "nr38-c534aa0",
+"n": "NR-38",
+"f": "Carga horária do treinamento inicial da NR-38?",
+"v": "4 horas teóricas e 4 horas práticas.",
+"r": "38.9.10",
+"pag": 10
+},
+{
+"id": "nr38-c820098",
+"n": "NR-38",
+"f": "Validade máxima da permissão de trabalho para poda de árvore?",
+"v": "24 horas.",
+"r": "38.8.3.2.1",
+"pag": 8
+},
+{
+"id": "nr38-c2219ad",
+"n": "NR-38",
+"f": "O podador pode se ancorar no galho que vai cortar?",
+"v": "Não. Também é proibida a escalada livre.",
+"r": "38.8.4.1",
+"pag": 8
+},
+{
+"id": "nr38-c6dbe35",
+"n": "NR-38",
+"f": "O que o veículo deve oferecer quando a atividade expõe a sujidade?",
+"v": "Água, sabão e material para enxugar as mãos.",
+"r": "38.3.3",
+"pag": 3
+}
+]
+}
